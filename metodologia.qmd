@@ -1,0 +1,15 @@
+---
+title: "Metodologia"
+format:
+  html:
+    toc: false
+---
+
+## Metodologia
+
+Pagina de metodologia. En construccion.
+
+- Definicion de tasa de ganancia
+- Fuentes de datos (CMF, SEC, Cochilco)
+- Esquema canonico de hechos
+- Recetas de indicadores

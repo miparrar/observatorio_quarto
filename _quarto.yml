@@ -1,8 +1,27 @@
 project:
-  type: default
+  type: website
+  output-dir: _site
 
 format:
   html:
     theme: theme.scss
     toc: false
     lang: es
+
+website:
+  navbar:
+    background: "#2D2018"
+    foreground: "#F5F0E8"
+    pinned: true
+    left:
+      - text: "Inicio"
+        href: index.qmd
+      - text: "Dashboard"
+        href: app/index.qmd
+      - text: "Metodologia"
+        href: metodologia.qmd
+      - text: "Quienes somos"
+        href: quienes-somos.qmd
+    right:
+      - icon: github
+        href: https://github.com/mpr-observatorio

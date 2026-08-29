@@ -240,7 +240,7 @@ Minero
 ::: {.veta}
 :::
 
-[Comenzar](rentabilidad.html){.btn-comenzar}
+[Comenzar](app/){.btn-comenzar}
 :::
 
 <svg class="mountains" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">

@@ -1,0 +1,22 @@
+---
+title: "Dashboard"
+format:
+  html:
+    toc: false
+    include-in-header:
+      text: |
+        <style>
+        body { margin: 0; padding: 0; overflow: hidden; }
+        .quarto-title-block { display: none; }
+        main.content { padding: 0; max-width: none; }
+        #obs-frame { width: 100vw; height: calc(100vh - 52px); border: none; }
+        </style>
+---
+
+```{r}
+#| label: iframe-app
+#| echo: false
+#| results: asis
+app_url <- Sys.getenv("OBS_APP_URL", "http://localhost:7777")
+cat(sprintf('<iframe id="obs-frame" src="%s"></iframe>', app_url))
+```
