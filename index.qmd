@@ -115,7 +115,7 @@ main.content { padding: 0; max-width: none; }
   stroke: #8B6B45;
   stroke-width: 1;
   stroke-opacity: 0.3;
-  animation: draw-stroke 2.5s ease-out 0.2s forwards, fade-fill-far 1s ease-out 2.7s forwards;
+  animation: cycle-far 13s ease-in-out infinite;
 }
 .layer-mid {
   fill: #BC5F33;
@@ -123,7 +123,7 @@ main.content { padding: 0; max-width: none; }
   stroke: #BC5F33;
   stroke-width: 1.2;
   stroke-opacity: 0.4;
-  animation: draw-stroke 2.5s ease-out 0.7s forwards, fade-fill-mid 1s ease-out 3.2s forwards;
+  animation: cycle-mid 13s ease-in-out infinite;
 }
 .layer-near {
   fill: #BC5F33;
@@ -131,15 +131,15 @@ main.content { padding: 0; max-width: none; }
   stroke: #BC5F33;
   stroke-width: 1.5;
   stroke-opacity: 0.55;
-  animation: draw-stroke 3s ease-out 1.2s forwards, fade-fill-near 1s ease-out 4.2s forwards;
+  animation: cycle-near 13s ease-in-out infinite;
 }
 .veta-line {
   fill: none;
   stroke: #D4B89A;
   stroke-width: 1.5;
-  stroke-opacity: 0.7;
+  stroke-opacity: 0;
   filter: drop-shadow(0 0 4px rgba(212, 184, 154, 0.4));
-  animation: draw-stroke 2s ease-out 4.7s forwards, veta-pulse 4s ease-in-out 7s infinite;
+  animation: cycle-veta 13s ease-in-out infinite;
 }
 
 /* --- Canvas particulas --- */
@@ -161,21 +161,42 @@ main.content { padding: 0; max-width: none; }
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
 }
-@keyframes draw-stroke {
-  to { stroke-dashoffset: 0; }
+
+/* Ciclo montañas: dibujar → rellenar → mantener → borrar → repetir */
+@keyframes cycle-far {
+  0%, 100% { stroke-dashoffset: 1; fill-opacity: 0; }
+  18%      { stroke-dashoffset: 0; fill-opacity: 0; }
+  25%      { stroke-dashoffset: 0; fill-opacity: 0.06; }
+  72%      { stroke-dashoffset: 0; fill-opacity: 0.06; }
+  80%      { stroke-dashoffset: 0; fill-opacity: 0; }
+  92%      { stroke-dashoffset: 1; fill-opacity: 0; }
 }
-@keyframes fade-fill-far {
-  to { fill-opacity: 0.06; }
+@keyframes cycle-mid {
+  0%, 100% { stroke-dashoffset: 1; fill-opacity: 0; }
+  4%       { stroke-dashoffset: 1; fill-opacity: 0; }
+  22%      { stroke-dashoffset: 0; fill-opacity: 0; }
+  29%      { stroke-dashoffset: 0; fill-opacity: 0.10; }
+  72%      { stroke-dashoffset: 0; fill-opacity: 0.10; }
+  80%      { stroke-dashoffset: 0; fill-opacity: 0; }
+  96%      { stroke-dashoffset: 1; fill-opacity: 0; }
 }
-@keyframes fade-fill-mid {
-  to { fill-opacity: 0.10; }
+@keyframes cycle-near {
+  0%, 100% { stroke-dashoffset: 1; fill-opacity: 0; }
+  8%       { stroke-dashoffset: 1; fill-opacity: 0; }
+  28%      { stroke-dashoffset: 0; fill-opacity: 0; }
+  35%      { stroke-dashoffset: 0; fill-opacity: 0.16; }
+  72%      { stroke-dashoffset: 0; fill-opacity: 0.16; }
+  80%      { stroke-dashoffset: 0; fill-opacity: 0; }
+  100%     { stroke-dashoffset: 1; fill-opacity: 0; }
 }
-@keyframes fade-fill-near {
-  to { fill-opacity: 0.16; }
-}
-@keyframes veta-pulse {
-  0%, 100% { stroke-opacity: 0.6; filter: drop-shadow(0 0 3px rgba(212, 184, 154, 0.3)); }
-  50% { stroke-opacity: 0.9; filter: drop-shadow(0 0 6px rgba(212, 184, 154, 0.55)); }
+@keyframes cycle-veta {
+  0%, 100% { stroke-dashoffset: 1; stroke-opacity: 0; }
+  35%      { stroke-dashoffset: 1; stroke-opacity: 0; }
+  50%      { stroke-dashoffset: 0; stroke-opacity: 0.7; filter: drop-shadow(0 0 4px rgba(212, 184, 154, 0.4)); }
+  60%      { stroke-dashoffset: 0; stroke-opacity: 0.9; filter: drop-shadow(0 0 6px rgba(212, 184, 154, 0.55)); }
+  72%      { stroke-dashoffset: 0; stroke-opacity: 0.6; filter: drop-shadow(0 0 3px rgba(212, 184, 154, 0.3)); }
+  80%      { stroke-dashoffset: 0; stroke-opacity: 0; }
+  92%      { stroke-dashoffset: 1; stroke-opacity: 0; }
 }
 
 /* --- Responsive --- */
@@ -223,10 +244,10 @@ Minero
 :::
 
 <svg class="mountains" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-  <path class="layer-far" pathLength="1" d="M 0,400 L 0,220 L 30,210 L 65,215 L 105,195 L 150,205 L 195,185 L 245,195 L 290,175 L 340,190 L 385,170 L 430,185 L 475,165 L 525,180 L 570,160 L 620,175 L 665,155 L 715,170 L 760,150 L 810,165 L 855,145 L 905,160 L 950,140 L 1000,155 L 1050,135 L 1095,150 L 1140,140 L 1180,155 L 1200,145 L 1200,400 Z" />
-  <path class="layer-mid" pathLength="1" d="M 0,400 L 0,270 L 25,255 L 65,265 L 110,230 L 160,255 L 210,220 L 260,245 L 310,210 L 360,235 L 410,200 L 460,225 L 510,195 L 560,220 L 610,190 L 660,215 L 710,185 L 760,210 L 810,180 L 860,205 L 910,175 L 960,200 L 1010,180 L 1060,210 L 1110,190 L 1160,215 L 1200,200 L 1200,400 Z" />
-  <path class="layer-near" pathLength="1" d="M 0,400 L 0,330 L 20,315 L 55,325 L 95,290 L 140,320 L 185,280 L 235,310 L 280,270 L 330,300 L 375,265 L 425,295 L 470,260 L 520,290 L 565,255 L 615,285 L 660,250 L 710,280 L 755,245 L 805,275 L 850,240 L 900,270 L 945,235 L 995,265 L 1040,245 L 1090,275 L 1135,255 L 1180,285 L 1200,275 L 1200,400 Z" />
-  <path class="veta-line" pathLength="1" d="M 50,340 L 120,310 L 195,325 L 270,295 L 345,315 L 420,285 L 495,305 L 570,275 L 645,300 L 720,265 L 795,290 L 870,260 L 945,285 L 1020,255 L 1095,280 L 1170,260" />
+  <path class="layer-far" pathLength="1" d="M 0,400 L 0,190 L 40,110 L 75,210 L 120,130 L 170,230 L 215,140 L 265,90 L 315,200 L 360,120 L 410,240 L 455,100 L 505,190 L 550,130 L 600,220 L 645,110 L 695,170 L 745,80 L 795,200 L 840,120 L 890,230 L 935,130 L 985,90 L 1035,200 L 1080,130 L 1130,230 L 1175,140 L 1200,180 L 1200,400 Z" />
+  <path class="layer-mid" pathLength="1" d="M 0,400 L 0,260 L 35,190 L 75,280 L 120,210 L 165,300 L 210,220 L 255,160 L 300,270 L 350,200 L 400,290 L 445,210 L 495,170 L 545,280 L 590,210 L 640,150 L 690,260 L 735,190 L 785,290 L 835,220 L 885,160 L 935,270 L 985,200 L 1035,280 L 1080,210 L 1130,290 L 1175,230 L 1200,250 L 1200,400 Z" />
+  <path class="layer-near" pathLength="1" d="M 0,400 L 0,330 L 30,280 L 70,340 L 110,270 L 155,350 L 195,290 L 240,250 L 285,340 L 325,280 L 370,350 L 410,260 L 455,320 L 500,250 L 545,340 L 590,280 L 635,350 L 675,260 L 720,320 L 765,250 L 810,340 L 855,280 L 900,350 L 945,260 L 990,320 L 1035,250 L 1080,340 L 1125,280 L 1170,350 L 1200,300 L 1200,400 Z" />
+  <path class="veta-line" pathLength="1" d="M 60,330 L 130,280 L 200,320 L 270,250 L 345,300 L 420,230 L 495,280 L 570,220 L 645,270 L 720,200 L 795,250 L 870,190 L 945,240 L 1020,180 L 1095,230 L 1170,200" />
 </svg>
 
 <canvas id="particles" aria-hidden="true"></canvas>
