@@ -1,0 +1,3 @@
+# Apunta a la libreria renv del pipeline observatorio_minero (mismo R 4.6).
+# Cuando el Quarto project tenga su propio renv, borrar esta linea.
+R_LIBS_USER=/home/mpr/proyectos/observatorio_minero/renv/library/linux-ubuntu-noble/R-4.6/x86_64-pc-linux-gnu

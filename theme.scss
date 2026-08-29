@@ -1,0 +1,102 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+// --- Paleta altiplano (espejo de src/estetica.yaml) ---
+$alt-fondo:        #F5F0E8;
+$alt-texto:        #2D2820;
+$alt-primario:     #BC5F33;
+$alt-secundario:   #8B6B45;
+$alt-acento:       #1D6A96;
+$alt-tinta-suave:  #5C5240;
+$alt-acento-claro: #D4B89A;
+
+// --- Tipografia combinada (espejo de estetica.yaml roles) ---
+$font-family-sans-serif: "Inter", system-ui, sans-serif;       // texto base
+$headings-font-family:   "Space Grotesk", sans-serif;          // titulos, nav
+$headings-font-weight:   600;
+$body-bg:                $alt-fondo;
+$body-color:             $alt-texto;
+$link-color:              $alt-acento;
+$font-size-base:         0.95rem;
+
+/*-- scss:rules --*/
+
+// Body: Inter para texto
+body { font-family: "Inter", sans-serif; }
+
+// Headings: Space Grotesk
+h1, h2, h3, h4 {
+  font-family: "Space Grotesk", sans-serif;
+  letter-spacing: 0.01em;
+}
+
+// Numeros: IBM Plex Mono
+.numero, td, .data-table {
+  font-family: "IBM Plex Mono", monospace;
+}
+
+// Boton Comenzar: borde cobre, filo sin redondeo, hover invierte
+.btn-comenzar {
+  display: inline-block;
+  padding: 0.8rem 2.5rem;
+  color: #BC5F33;
+  border: 2px solid #BC5F33;
+  border-radius: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 1.05rem;
+  text-decoration: none;
+  transition: all 0.3s;
+
+  &:hover {
+    background-color: #BC5F33;
+    color: #2D2018;
+    text-decoration: none;
+  }
+}
+
+// Link volver
+.link-volver {
+  color: #8B6B45;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.2s;
+  &:hover { color: #BC5F33; }
+}
+
+// Tabla: borde cobre, numeros monoespaciados
+table {
+  th {
+    border-bottom: 2px solid #BC5F33;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+  }
+  td {
+    border-color: #D4B89A;
+    font-family: "IBM Plex Mono", monospace;
+  }
+  tbody tr:hover { background-color: rgba(188, 95, 51, 0.04); }
+}
+
+// Code: IBM Plex Mono
+code {
+  font-family: "IBM Plex Mono", monospace;
+  color: #BC5F33;
+  background-color: #EDE5D8;
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+}
+
+// Links
+a {
+  color: #1D6A96;
+  transition: color 0.2s;
+  &:hover { color: #BC5F33; }
+}
+
+blockquote {
+  border-left: 3px solid #BC5F33;
+  padding-left: 1rem;
+  color: #5C5240;
+}

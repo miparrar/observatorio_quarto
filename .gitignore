@@ -1,0 +1,14 @@
+_site/
+_freeze/
+.Rproj.user/
+*.Rproj
+.Rhistory
+.RData
+
+/.quarto/
+**/*.quarto_ipynb
+
+# Artefactos de render
+*_files/
+*.html
+*.knit.html

@@ -1,0 +1,8 @@
+project:
+  type: default
+
+format:
+  html:
+    theme: theme.scss
+    toc: false
+    lang: es
