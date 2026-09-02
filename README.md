@@ -26,16 +26,14 @@ Después ejecute en este repositorio:
 quarto preview --port 7788
 ```
 
-Por defecto, el iframe usa `http://127.0.0.1:7777/`.
-
 ## Publicación
 
-Configure la URL pública de la app antes de renderizar o publicar el sitio:
+El iframe de `app/index.qmd` apunta a la app Shiny publicada en Connect Cloud.
+El sitio es estático y no ejecuta R durante el render:
 
 ```bash
-OBS_APP_URL=https://<servidor>/<ruta-app>/ quarto render
+quarto render
 ```
 
-`R/lib_datos.R` es código heredado y no participa en las páginas actuales.
-La fuente de datos productiva se configura exclusivamente en
-`observatorio_app`.
+`R/lib_datos.R` es código heredado y no participa en las páginas actuales. La
+fuente de datos productiva se configura exclusivamente en `observatorio_app`.

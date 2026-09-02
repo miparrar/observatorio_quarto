@@ -32,16 +32,10 @@ title-block-banner: false
 }
 </style>
 
-```{r}
-#| label: iframe-app
-#| echo: false
-#| results: asis
-app_url <- Sys.getenv("OBS_APP_URL", "http://127.0.0.1:7777/")
-cat(sprintf(
-  '<iframe class="app-frame" src="%s" title="Observatorio Minero" loading="eager" allow="clipboard-read; clipboard-write"></iframe>',
-  htmltools::htmlEscape(app_url, attribute = TRUE)
-))
-```
+<iframe class="app-frame" src="https://01a05f06-76f7-c840-73c9-172aa62191f4.share.connect.posit.cloud/"
+  title="Observatorio Minero" loading="eager"
+  allow="clipboard-read; clipboard-write">
+</iframe>
 
 <script>
 // Los enlaces del navbar del sitio llegan a /app/?tab=...; se reenvían al
