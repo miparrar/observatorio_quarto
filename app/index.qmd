@@ -9,7 +9,6 @@ title-block-banner: false
 .app-page {
   overflow: hidden;
 }
-.app-page .navbar,
 .app-page .page-footer {
   display: none !important;
 }
@@ -22,17 +21,20 @@ title-block-banner: false
 }
 .app-frame {
   position: fixed;
-  inset: 0;
-  z-index: 1000;
+  top: 52px;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
   display: block;
   width: 100vw;
-  height: 100vh;
+  height: calc(100vh - 52px);
   border: 0;
   background: #fff;
 }
 </style>
 
-<iframe class="app-frame" src="https://01a05f06-76f7-c840-73c9-172aa62191f4.share.connect.posit.cloud/"
+<iframe class="app-frame" src="https://01a05f06-76f7-c840-73c9-172aa62191f4.share.connect.posit.cloud/?embed=1"
   title="Observatorio Minero" loading="eager"
   allow="clipboard-read; clipboard-write">
 </iframe>

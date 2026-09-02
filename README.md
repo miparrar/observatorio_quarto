@@ -6,7 +6,9 @@ metodológica y el acceso al dashboard Shiny.
 ## Arquitectura
 
 El sitio no consulta Parquet, DuckDB ni MotherDuck. La página `app/index.qmd`
-embebe la app Shiny mediante un iframe; la app es quien consulta MotherDuck.
+embebe la app Shiny mediante un iframe; la app es quien consulta MotherDuck. La
+navegación visible pertenece siempre a Quarto y el parámetro `embed=1` oculta
+la barra interna de Shiny dentro del iframe.
 
 ```text
 MotherDuck  ->  observatorio_app  ->  iframe en observatorio_quarto
@@ -14,16 +16,16 @@ MotherDuck  ->  observatorio_app  ->  iframe en observatorio_quarto
 
 ## Uso local
 
-Primero inicie la app Shiny en `../observatorio_app/`:
-
-```bash
-R -e 'shiny::runApp(".", port=7777)'
-```
-
-Después ejecute en este repositorio:
+Para revisar el sitio:
 
 ```bash
 quarto preview --port 7788
+```
+
+La app Shiny puede ejecutarse por separado desde `../observatorio_app/`:
+
+```bash
+R -e 'shiny::runApp(".", port=7777)'
 ```
 
 ## Publicación
