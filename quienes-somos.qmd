@@ -1,10 +1,10 @@
 ---
-title: "Quienes somos"
+title: "Quiénes somos"
 format:
   html:
     toc: false
 ---
 
-## Quienes somos
+## Quiénes somos
 
 Pagina de quienes somos. En construccion.

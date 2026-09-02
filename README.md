@@ -1,28 +1,41 @@
-# Observatorio Minero - Quarto
+# Observatorio Minero - sitio Quarto
 
-Sitio Quarto del Observatorio Minero.
+Sitio público del Observatorio Minero. Contiene la portada, la documentación
+metodológica y el acceso al dashboard Shiny.
 
-## Estructura
+## Arquitectura
+
+El sitio no consulta Parquet, DuckDB ni MotherDuck. La página `app/index.qmd`
+embebe la app Shiny mediante un iframe; la app es quien consulta MotherDuck.
 
 ```text
-_quarto.yml          Config del proyecto
-theme.scss           Tema: Space Grotesk + paleta Atacama
-R/lib_datos.R        Capa de datos (local parquet / Motherduck futuro)
-index.qmd            Landing page (cobre oxidado, boton Comenzar)
-rentabilidad.qmd     Dashboard Shiny (panel interactivo)
+MotherDuck  ->  observatorio_app  ->  iframe en observatorio_quarto
 ```
 
-## Uso
+## Uso local
+
+Primero inicie la app Shiny en `../observatorio_app/`:
+
+```bash
+R -e 'shiny::runApp(".", port=7777)'
+```
+
+Después ejecute en este repositorio:
 
 ```bash
 quarto preview --port 7788
 ```
 
-## Paleta
+Por defecto, el iframe usa `http://127.0.0.1:7777/`.
 
-Geologia de Atacama: atacamita (verde), malaquita (verde), celeste (cielo), azurita (azul), cobre oxidado (fondo landing).
+## Publicación
 
-## Datos
+Configure la URL pública de la app antes de renderizar o publicar el sitio:
 
-LOCAL: lee parquet desde `../observatorio_minero/cache/`.
-MOTHERDUCK (futuro): `OBS_BACKEND=motherduck`.
+```bash
+OBS_APP_URL=https://<servidor>/<ruta-app>/ quarto render
+```
+
+`R/lib_datos.R` es código heredado y no participa en las páginas actuales.
+La fuente de datos productiva se configura exclusivamente en
+`observatorio_app`.

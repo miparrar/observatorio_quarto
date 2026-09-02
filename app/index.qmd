@@ -1,22 +1,58 @@
 ---
-title: "Dashboard"
-format:
-  html:
-    toc: false
-    include-in-header:
-      text: |
-        <style>
-        body { margin: 0; padding: 0; overflow: hidden; }
-        .quarto-title-block { display: none; }
-        main.content { padding: 0; max-width: none; }
-        #obs-frame { width: 100vw; height: calc(100vh - 52px); border: none; }
-        </style>
+page-layout: full
+body-classes: app-page
+pagetitle: Observatorio Minero
+title-block-banner: false
 ---
+
+<style>
+.app-page {
+  overflow: hidden;
+}
+.app-page .navbar,
+.app-page .page-footer {
+  display: none !important;
+}
+.app-page #quarto-content,
+.app-page main.content,
+.app-page .page-columns {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+.app-frame {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  border: 0;
+  background: #fff;
+}
+</style>
 
 ```{r}
 #| label: iframe-app
 #| echo: false
 #| results: asis
-app_url <- Sys.getenv("OBS_APP_URL", "http://localhost:7777")
-cat(sprintf('<iframe id="obs-frame" src="%s"></iframe>', app_url))
+app_url <- Sys.getenv("OBS_APP_URL", "http://127.0.0.1:7777/")
+cat(sprintf(
+  '<iframe class="app-frame" src="%s" title="Observatorio Minero" loading="eager" allow="clipboard-read; clipboard-write"></iframe>',
+  htmltools::htmlEscape(app_url, attribute = TRUE)
+))
 ```
+
+<script>
+// Los enlaces del navbar del sitio llegan a /app/?tab=...; se reenvían al
+// iframe para que Quarto y la navegación interna de Shiny abran lo mismo.
+(() => {
+  const tab = new URLSearchParams(window.location.search).get("tab");
+  if (!['perfil', 'comparador'].includes(tab)) return;
+  const frame = document.querySelector('.app-frame');
+  if (!frame) return;
+  const src = new URL(frame.getAttribute('src'), window.location.href);
+  src.searchParams.set('tab', tab);
+  frame.src = src.toString();
+})();
+</script>

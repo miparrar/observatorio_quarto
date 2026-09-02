@@ -10,28 +10,6 @@ body { background-color: #2D2018; margin: 0; overflow-x: hidden; }
 .quarto-title-block { display: none; }
 main.content { padding: 0; max-width: none; }
 
-/* --- Nav --- */
-.nav-top {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  padding: 1.5rem 2.5rem;
-  display: flex;
-  justify-content: flex-end;
-  gap: 1.75rem;
-  z-index: 100;
-  opacity: 0;
-  animation: fade-in 1s ease-out 0.3s forwards;
-}
-.nav-top a {
-  color: #F5F0E8;
-  text-decoration: none;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 0.85rem;
-  font-weight: 500;
-  transition: color 0.2s;
-}
-.nav-top a:hover { color: #BC5F33; }
-
 /* --- Hero --- */
 .hero {
   position: relative;
@@ -203,8 +181,6 @@ main.content { padding: 0; max-width: none; }
 @media (max-width: 768px) {
   .title-obs, .title-minero { font-size: 2.8rem; }
   .hero { padding: 0 2rem 25vh; }
-  .nav-top { padding: 1rem 1.5rem; gap: 1rem; }
-  .nav-top a { font-size: 0.75rem; }
 }
 
 /* --- Reduced motion --- */
@@ -217,17 +193,13 @@ main.content { padding: 0; max-width: none; }
   .layer-mid { fill-opacity: 0.10 !important; }
   .layer-near { fill-opacity: 0.16 !important; }
   .veta-line { stroke-opacity: 0.7 !important; }
-  .title-obs, .title-minero, .veta, .btn-comenzar, .nav-top {
+  .title-obs, .title-minero, .veta, .btn-comenzar {
     opacity: 1 !important;
     transform: none !important;
     animation: none !important;
   }
 }
 </style>
-
-::: {.nav-top}
-[Quienes Somos](#) · [Artículos](#) · [Blog](#) · [GitHub](https://github.com/mpr/observatorio_minero)
-:::
 
 ::: {.hero}
 ::: {.title-obs}
@@ -240,7 +212,7 @@ Minero
 ::: {.veta}
 :::
 
-[Comenzar](app/){.btn-comenzar}
+[Comenzar](app/?tab=perfil){.btn-comenzar}
 :::
 
 <svg class="mountains" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">

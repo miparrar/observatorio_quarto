@@ -1,0 +1,359 @@
+---
+anchor-sections: true
+body-classes: metodologia-page
+description: Síntesis teórica y metodológica para la estimación de la tasa de ganancia y la renta de la tierra del capital minero en Chile, 2000--2025.
+smooth-scroll: true
+title: Capital extranjero y apropiación de renta de la tierra en Chile
+title-block-banner: true
+toc: true
+toc-depth: 2
+toc-title: En esta página
+---
+
+
+
+```{=html}
+<style>
+.metodologia-page {
+  --met-suave: #5c5240;
+  --met-cobre: #bc5f33;
+  --met-tierra: #8b6b45;
+  --met-borde: #d4b89a;
+}
+
+.met-byline {
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.met-affiliation {
+  color: var(--met-suave);
+  font-size: 0.82rem;
+}
+
+.met-document-meta {
+  margin-bottom: 2.5rem;
+  color: var(--met-tierra);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.met-intro {
+  max-width: 760px;
+  margin: 2rem 0 3rem;
+  color: var(--met-suave);
+  font-size: 1.06rem;
+  line-height: 1.75;
+}
+
+.met-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  margin: 2rem 0 3rem;
+}
+
+.met-summary-card {
+  padding-top: 1rem;
+  border-top: 2px solid var(--met-cobre);
+}
+
+.met-summary-card .met-label {
+  display: block;
+  margin-bottom: 0.7rem;
+  color: var(--met-tierra);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.met-summary-card strong {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.met-summary-card p {
+  margin: 0;
+  color: var(--met-suave);
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.met-formula {
+  margin: 1.75rem 0 2rem;
+  padding: 1.15rem 0;
+  overflow-x: auto;
+  border-top: 1px solid var(--met-borde);
+  border-bottom: 1px solid var(--met-borde);
+}
+
+.met-formula .math.display {
+  margin: 0;
+  text-align: center;
+}
+
+.met-method-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2.25rem;
+  margin: 1.75rem 0 2.25rem;
+  border-top: 1px solid var(--met-borde);
+}
+
+.met-method-step {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid rgb(212 184 154 / 72%);
+}
+
+.met-method-step strong {
+  color: var(--met-cobre);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.met-method-step p {
+  margin: 0.45rem 0 0;
+  color: var(--met-suave);
+  font-size: 0.88rem;
+  line-height: 1.62;
+}
+
+.table-source {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--met-suave);
+  font-size: 0.75rem;
+}
+
+.met-limitations {
+  margin-top: 2rem;
+  padding: 1.1rem 0 1.1rem 1.25rem;
+  color: var(--met-suave);
+  border-left: 2px solid var(--met-cobre);
+}
+
+.met-limitations > :last-child {
+  margin-bottom: 0;
+}
+
+.met-references {
+  color: var(--met-suave);
+  font-size: 0.84rem;
+}
+
+.met-references p {
+  margin-bottom: 0.55rem;
+  padding-left: 1.2rem;
+  text-indent: -1.2rem;
+}
+
+@media (max-width: 760px) {
+  .met-summary-grid,
+  .met-method-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .met-summary-grid {
+    gap: 1.25rem;
+  }
+}
+</style>
+```
+::: met-byline
+**Gabriel Rivas** [Universidad Diego Portales]{.met-affiliation} · **Emiliano Mussi** [UNGS-CIC]{.met-affiliation} · **Matías Parra** [Investigador independiente]{.met-affiliation}
+:::
+
+::: met-document-meta
+Proyecto Fondecyt Postdoctoral N° 3250035 · Versión 1.0
+:::
+
+::: met-intro
+Esta página presenta una síntesis de los criterios usados para convertir registros contables de grandes empresas mineras en estimaciones comparables de tasa de ganancia y renta de la tierra. El documento metodológico de investigación contiene el desarrollo teórico, contable y tributario completo.
+:::
+
+## Alcance de la base
+
+La primera versión comprende a **Codelco, Minera Escondida, Collahuasi y Anglo American Sur**. En conjunto, estas empresas representaron el **61% de la producción chilena de cobre en 2024**, según Cochilco.
+
+::: met-summary-grid
+::: met-summary-card
+[Periodo de análisis]{.met-label}
+
+**2000--2025**
+
+La extensión efectiva de cada serie depende de la disponibilidad documental de cada empresa.
+:::
+
+::: met-summary-card
+[Cobertura productiva]{.met-label}
+
+**61% del cobre chileno**
+
+Participación conjunta de las cuatro empresas analizadas en la producción de 2024.
+:::
+
+::: met-summary-card
+[Unidad de observación]{.met-label}
+
+**Empresa · año**
+
+Las variables se reconstruyen desde estados financieros, memorias y notas contables.
+:::
+:::
+
+  Empresa                 Producción (miles de TM)   Participación nacional
+  --------------------- -------------------------- ------------------------
+  Codelco                                  1.428,7                      26%
+  Minera Escondida                         1.277,5                      23%
+  Collahuasi                                 558,6                      10%
+  Anglo American Sur                         220,6                       4%
+  **Total analizado**                  **3.385,2**                  **61%**
+
+[Fuente: Comisión Chilena del Cobre. Las cifras corresponden a 2024 y se presentan en miles de toneladas métricas.]{.table-source}
+
+::: {.callout-note appearance="simple" title="Carácter de esta versión"}
+La base y esta síntesis metodológica corresponden a una primera versión. La cobertura histórica no es idéntica para todas las empresas y algunos tramos requieren ajustes explícitos para mantener la comparabilidad.
+:::
+
+## Marco conceptual
+
+El capital se entiende aquí como un **proceso de valorización**: un valor inicialmente adelantado bajo la forma de dinero se transforma en medios de producción y fuerza de trabajo, atraviesa el proceso productivo y retorna a la circulación como un valor incrementado.
+
+::: met-formula
+$$
+D \rightarrow C \left(\frac{MP}{L}\right) \rightarrow P \rightarrow C^{\prime} \rightarrow D^{\prime}
+$$
+:::
+
+En esta secuencia, (D) representa el capital dinero; (C), el capital mercancía; (MP), los medios de producción; (L), la fuerza de trabajo; y (P), el proceso de producción y valorización.
+
+### Tasa de ganancia
+
+La tasa de ganancia expresa el grado en que se valoriza el capital total adelantado. Relaciona la ganancia obtenida al final del año con el capital que debió estar disponible al comienzo del ciclo productivo.
+
+::: met-formula
+$$
+TG_i = \frac{G_i}{KTa_i}
+$$
+:::
+
+Donde (TG_i) es la tasa de ganancia del año, (G_i) la ganancia al final del ejercicio y (KTa_i) el capital total adelantado al inicio.
+
+Los estados contables no registran directamente cada momento del proceso de valorización. La metodología, por tanto, identifica en partidas y notas específicas las magnitudes que permiten aproximar sus componentes.
+
+## Fuentes de información
+
+La fuente principal son los **Estados Financieros, Memorias e Informes de Sustentabilidad** de las empresas, obtenidos desde la Comisión para el Mercado Financiero y desde sus sitios institucionales.
+
+Para los tramos documentados en la investigación se utilizaron, entre otros:
+
+-   Codelco: estados financieros y memorias desde 1999.
+-   Minera Escondida: estados financieros desde 2010.
+-   Collahuasi: estados financieros e informes de sustentabilidad desde 2005.
+-   Anglo American Sur: estados financieros y notas contables disponibles para la construcción de las equivalencias.
+
+La metodología considera la transición desde los principios contables chilenos ---PCGA y formato FECU--- hacia las Normas Internacionales de Información Financiera, NIIF o IFRS, ocurrida principalmente entre 2009 y 2010.
+
+Se privilegian **partidas y notas específicas** por sobre agregados generales: los pagos a la fuerza de trabajo provienen del estado de flujos de efectivo; la depreciación, de los movimientos de propiedades, planta y equipo; y el capital fijo se depura de componentes que no participan todavía en la producción.
+
+## Construcción de las variables
+
+El capital total adelantado combina capital circulante y capital fijo. En términos simplificados:
+
+::: met-formula
+$$
+KTa_i =
+\left(
+\frac{Kcvc_i + Kccc_i}{r_i}
+\right)
++ Kcfa_{i-1}
+$$
+:::
+
+::: met-method-grid
+::: met-method-step
+**01 · Capital fijo adelantado**
+
+Se toma la propiedad, planta y equipo neta de depreciación y se excluyen terrenos y obras en curso. Los primeros no son producto del trabajo y las segundas aún no ingresan al proceso productivo.
+:::
+
+::: met-method-step
+**02 · Capital circulante consumido**
+
+Se obtiene desde el costo de ventas, descontando la depreciación del ejercicio y los pagos asociados a la fuerza de trabajo.
+:::
+
+::: met-method-step
+**03 · Rotación**
+
+Se divide el capital circulante constante consumido por el inventario del año anterior, usado como aproximación del stock adelantado al inicio del ciclo.
+:::
+
+::: met-method-step
+**04 · Capital circulante adelantado**
+
+El capital variable y el constante adelantados se obtienen dividiendo sus flujos consumidos por la rotación anual.
+:::
+:::
+
+La rotación se expresa como:
+
+::: met-formula
+$$
+r_i = \frac{Kccc_i}{SInv_{i-1}}
+$$
+:::
+
+El capital variable consumido se reconstruye con partidas diferentes según la empresa. Para Codelco se utilizan los pagos a empleados del estado de flujos; para los años 2000--2008, sin reporte directo, la masa salarial se estima a partir del salario medio de 2009, la dotación propia y el índice de remuneraciones del sector minero del INE. En Escondida y Collahuasi se emplean las partidas de remuneraciones y beneficios disponibles en sus estados e informes.
+
+### Ajustes de comparabilidad
+
+El cambio desde PCGA a NIIF produjo un efecto material en la serie de Codelco. En 2009 la empresa revaluó activos que continuaban en operación, elevando contablemente el capital fijo sin que existiera un nuevo adelanto efectivo de capital.
+
+Para preservar el criterio de costo histórico, la metodología revierte ese efecto mediante una trayectoria de decaimiento geométrico anclada en los valores auditados de 2009. También excluye, desde 2019, los activos por derecho de uso y su depreciación asociados a NIIF 16.
+
+::: {.callout-note appearance="simple" title="Supuestos declarados"}
+La trayectoria posterior al dato auditado es una estimación, no una observación directa. El supuesto se mantiene explícito para que su efecto sobre la tasa de ganancia pueda evaluarse y reproducirse.
+:::
+
+## Estimación de la renta de la tierra
+
+La renta diferencial surge cuando condiciones naturales no reproducibles permiten obtener una ganancia extraordinaria respecto del nivel normal de valorización. La estimación usa como referencia la tasa de ganancia del **capital no minero de la economía chilena**, evitando incluir en el patrón de comparación la propia ganancia extraordinaria que se busca aislar.
+
+La masa de renta apropiada inicialmente por el capital minero se estima como:
+
+::: met-formula
+$$
+Rt_i = KTa_i \times \left(TG_{\mathrm{bruta},i} - TG_{\mathrm{no\ min},i}\right)
+$$
+:::
+
+Aquí, (Rt_i) es la renta de la tierra apropiada primariamente; (KTa_i), el capital total adelantado; (TG\_{bruta,i}), la tasa de ganancia de la empresa minera; y (TG\_{no min,i}), la tasa normal del capital no minero.
+
+::: met-limitations
+**Alcance de esta estimación.** La versión actual se concentra en la apropiación primaria medida por el diferencial de tasas de ganancia. La mediación cambiaria y el desarrollo detallado de las formas secundarias de apropiación ---impuestos, royalty y transferencias al Estado--- quedan fuera de esta síntesis.
+:::
+
+## Referencias metodológicas principales
+
+::: met-references
+Cochilco. (2025). *Anuario de Estadísticas del Cobre y Otros Minerales, ediciones 2000--2024*. Comisión Chilena del Cobre.
+
+Iñigo Carrera, J. (1996). *A Model to Measure the Profit Rate of Specific Industrial Capital by Computing Their Turnover Circuits*.
+
+Iñigo Carrera, J. (2007). *La formación económica de la sociedad argentina*. Imago Mundi.
+
+Marx, K. (1971). *Elementos fundamentales para la crítica de la economía política*, vol. 1. Siglo XXI.
+
+Marx, K. y Engels, F. (2009). *El capital*, tomos II y III. Siglo XXI.
+
+Rivas, G. y Kornblihtt, J. (2024). «La medición de la renta de la tierra minera en Chile y sus cursos de apropiación (1940--2017)». *Revista de Historia Económica -- Journal of Iberian and Latin American Economic History*.
+:::

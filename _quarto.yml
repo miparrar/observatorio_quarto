@@ -5,23 +5,27 @@ project:
 format:
   html:
     theme: theme.scss
+    title-block-banner: true
     toc: false
     lang: es
 
 website:
+  title: "Observatorio de Minería"
   navbar:
+    logo: assets/brand/observatorio-logo.svg
+    logo-alt: "Observatorio de Minería"
+    title: false
     background: "#2D2018"
     foreground: "#F5F0E8"
     pinned: true
-    left:
-      - text: "Inicio"
-        href: index.qmd
-      - text: "Dashboard"
-        href: app/index.qmd
-      - text: "Metodologia"
-        href: metodologia.qmd
-      - text: "Quienes somos"
-        href: quienes-somos.qmd
     right:
+      - text: "Perfil por empresa"
+        href: app/?tab=perfil
+      - text: "Comparador"
+        href: app/?tab=comparador
+      - text: "Metodología"
+        href: metodologia/
+      - text: "Quiénes somos"
+        href: quienes-somos.qmd
       - icon: github
         href: https://github.com/mpr-observatorio

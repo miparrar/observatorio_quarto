@@ -1,7 +1,7 @@
 /*-- scss:defaults --*/
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap");
 
-// --- Paleta altiplano (espejo de src/estetica.yaml) ---
+// Paleta altiplano
 $alt-fondo:        #F5F0E8;
 $alt-texto:        #2D2820;
 $alt-primario:     #BC5F33;
@@ -10,93 +10,321 @@ $alt-acento:       #1D6A96;
 $alt-tinta-suave:  #5C5240;
 $alt-acento-claro: #D4B89A;
 
-// --- Tipografia combinada (espejo de estetica.yaml roles) ---
-$font-family-sans-serif: "Inter", system-ui, sans-serif;       // texto base
-$headings-font-family:   "Space Grotesk", sans-serif;          // titulos, nav
+// Tipografía por rol
+$font-family-sans-serif: "Inter", system-ui, sans-serif;
+$headings-font-family:   "Space Grotesk", sans-serif;
 $headings-font-weight:   600;
-$body-bg:                $alt-fondo;
-$body-color:             $alt-texto;
-$link-color:              $alt-acento;
-$font-size-base:         0.95rem;
+$font-family-monospace:  "IBM Plex Mono", monospace;
+
+$body-bg:            $alt-fondo;
+$body-color:         $alt-texto;
+$link-color:         $alt-acento;
+$font-size-base:     0.95rem;
+$line-height-base:   1.7;
+
+$border-radius:      0;
+$border-radius-sm:   0;
+$border-radius-lg:   0;
+
+$navbar-padding-y:   0;
+$navbar-dark-color:        rgba($alt-fondo, 0.74);
+$navbar-dark-hover-color:  $alt-fondo;
+$navbar-dark-active-color: $alt-fondo;
 
 /*-- scss:rules --*/
 
-// Body: Inter para texto
-body { font-family: "Inter", sans-serif; }
+html {
+  scroll-behavior: smooth;
+}
 
-// Headings: Space Grotesk
-h1, h2, h3, h4 {
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  color: $alt-texto;
+  background: $alt-fondo;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+p,
+li {
+  line-height: 1.72;
+}
+
+// Navegación global
+.navbar {
+  background-color: #2D2018 !important;
+  color: #F5F0E8;
+  min-height: 52px;
+  font-family: "Space Grotesk", sans-serif;
+  border: 0;
+  border-bottom: 1px solid rgba(245, 240, 232, 0.1);
+  box-shadow: none !important;
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-title,
+.navbar .navbar-nav .nav-link {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.navbar .navbar-brand,
+.navbar .navbar-title {
+  font-size: 0.96rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.navbar .navbar-nav .nav-link {
+  position: relative;
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  padding: 0 0.85rem !important;
+  color: rgba(245, 240, 232, 0.72) !important;
+  font-size: 0.8rem;
+  font-weight: 500;
   letter-spacing: 0.01em;
+  transition: color 150ms ease;
 }
 
-// Numeros: IBM Plex Mono
-.numero, td, .data-table {
-  font-family: "IBM Plex Mono", monospace;
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus,
+.navbar .navbar-nav .nav-link.active {
+  color: $alt-fondo !important;
 }
 
-// Boton Comenzar: borde cobre, filo sin redondeo, hover invierte
+.navbar .navbar-nav .nav-link.active::after {
+  position: absolute;
+  right: 0.85rem;
+  bottom: 0;
+  left: 0.85rem;
+  height: 2px;
+  content: "";
+  background: $alt-primario;
+}
+
+.navbar .navbar-toggler {
+  border-color: rgba(245, 240, 232, 0.25);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.navbar .quarto-navbar-tools .quarto-navigation-tool {
+  color: rgba(245, 240, 232, 0.72);
+}
+
+.navbar .quarto-navbar-tools .quarto-navigation-tool:hover {
+  color: $alt-fondo;
+}
+
+// Marca única a la izquierda; la navegación vive en el extremo derecho.
+#quarto-header .navbar-container {
+  display: flex;
+  align-items: center;
+}
+
+#quarto-header .navbar-brand-container {
+  display: flex !important;
+  align-items: center;
+  flex: 0 0 auto;
+  margin-left: 0 !important;
+  margin-right: 1rem !important;
+}
+
+#quarto-header .navbar-brand-logo {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0.5rem 0;
+}
+
+#quarto-header .navbar-logo {
+  display: block !important;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+#quarto-header .navbar-logo.dark-content {
+  display: none !important;
+}
+
+#quarto-header .navbar-collapse {
+  flex: 1 1 auto;
+}
+
+#quarto-header .navbar-nav {
+  margin-left: auto !important;
+}
+
+// Cabeceras editoriales
+.quarto-title-banner {
+  padding-top: clamp(3.25rem, 7vw, 5rem);
+  padding-bottom: clamp(2.25rem, 5vw, 3.5rem);
+  color: $alt-texto;
+  background: transparent;
+  border-bottom: 1px solid rgba(139, 107, 69, 0.28);
+}
+
+.quarto-title-banner .quarto-title .title,
+.quarto-title-block .quarto-title .title {
+  max-width: 860px;
+  margin: 0;
+  color: $alt-texto;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2.35rem, 4.8vw, 4rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.02;
+}
+
+.quarto-title-banner .description,
+.quarto-title-block .description {
+  max-width: 720px;
+  margin-top: 1.2rem;
+  color: $alt-tinta-suave;
+  font-family: "Inter", sans-serif;
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+main.content h2 {
+  margin-top: 3.75rem;
+  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+}
+
+main.content h2::after {
+  display: block;
+  width: 2.5rem;
+  height: 2px;
+  margin-top: 0.75rem;
+  content: "";
+  background: $alt-primario;
+}
+
+main.content h3 {
+  margin-top: 2.35rem;
+  font-size: 1.25rem;
+}
+
+// Enlaces y controles
+a {
+  color: $alt-acento;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+  transition: color 150ms ease;
+}
+
+a:hover {
+  color: $alt-primario;
+}
+
 .btn-comenzar {
   display: inline-block;
-  padding: 0.8rem 2.5rem;
-  color: #BC5F33;
-  border: 2px solid #BC5F33;
-  border-radius: 0;
+  padding: 0.75rem 2rem;
+  color: $alt-primario;
   font-family: "Space Grotesk", sans-serif;
+  font-size: 0.95rem;
   font-weight: 500;
-  font-size: 1.05rem;
   text-decoration: none;
-  transition: all 0.3s;
-
-  &:hover {
-    background-color: #BC5F33;
-    color: #2D2018;
-    text-decoration: none;
-  }
+  border: 1px solid $alt-primario;
+  border-radius: 0;
+  transition: color 150ms ease, background-color 150ms ease;
 }
 
-// Link volver
+.btn-comenzar:hover {
+  color: #2D2018;
+  text-decoration: none;
+  background: $alt-primario;
+}
+
 .link-volver {
-  color: #8B6B45;
+  color: $alt-secundario;
   font-family: "Space Grotesk", sans-serif;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   text-decoration: none;
-  transition: color 0.2s;
-  &:hover { color: #BC5F33; }
 }
 
-// Tabla: borde cobre, numeros monoespaciados
-table {
-  th {
-    border-bottom: 2px solid #BC5F33;
-    font-family: "Space Grotesk", sans-serif;
-    font-weight: 600;
-  }
-  td {
-    border-color: #D4B89A;
-    font-family: "IBM Plex Mono", monospace;
-  }
-  tbody tr:hover { background-color: rgba(188, 95, 51, 0.04); }
+.link-volver:hover {
+  color: $alt-primario;
 }
 
-// Code: IBM Plex Mono
-code {
+// Datos, tablas y código
+.numero,
+.data-table,
+td:nth-child(n + 2) {
   font-family: "IBM Plex Mono", monospace;
-  color: #BC5F33;
-  background-color: #EDE5D8;
-  padding: 0.1rem 0.3rem;
-  border-radius: 3px;
 }
 
-// Links
-a {
-  color: #1D6A96;
-  transition: color 0.2s;
-  &:hover { color: #BC5F33; }
+table {
+  font-size: 0.86rem;
+}
+
+table th {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
+  border-bottom: 2px solid $alt-primario;
+}
+
+table td {
+  border-color: rgba(212, 184, 154, 0.72);
+}
+
+table tbody tr:hover {
+  background: rgba(188, 95, 51, 0.035);
+}
+
+code {
+  padding: 0.1rem 0.28rem;
+  color: $alt-primario;
+  font-family: "IBM Plex Mono", monospace;
+  background: #EDE5D8;
+  border-radius: 0;
 }
 
 blockquote {
-  border-left: 3px solid #BC5F33;
   padding-left: 1rem;
-  color: #5C5240;
+  color: $alt-tinta-suave;
+  border-left: 2px solid $alt-primario;
+}
+
+.callout {
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#TOC {
+  font-family: "Inter", sans-serif;
+  font-size: 0.78rem;
+}
+
+#TOC .active {
+  color: $alt-primario !important;
+  border-left-color: $alt-primario !important;
+}
+
+@media (max-width: 991.98px) {
+  .navbar .navbar-nav .nav-link {
+    min-height: 42px;
+    padding: 0 0.25rem !important;
+  }
+
+  .navbar .navbar-nav .nav-link.active::after {
+    right: auto;
+    bottom: 0.35rem;
+    left: 0.25rem;
+    width: 2rem;
+  }
 }
