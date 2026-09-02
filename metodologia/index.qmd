@@ -223,7 +223,7 @@ Las variables se reconstruyen desde estados financieros, memorias y notas contab
 La base y esta síntesis metodológica corresponden a una primera versión. La cobertura histórica no es idéntica para todas las empresas y algunos tramos requieren ajustes explícitos para mantener la comparabilidad.
 :::
 
-## Marco conceptual
+## Enfoque
 
 El capital se entiende aquí como un **proceso de valorización**: un valor inicialmente adelantado bajo la forma de dinero se transforma en medios de producción y fuerza de trabajo, atraviesa el proceso productivo y retorna a la circulación como un valor incrementado.
 
