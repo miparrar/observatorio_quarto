@@ -1,0 +1,14 @@
+.git
+.Renviron
+.Rproj.user
+.quarto
+.vscode
+_site
+textos_brutos
+index_files
+metodologia_files
+rentabilidad_files
+rentabilidad.knit_files
+rentabilidad.html
+rentabilidad.knit.html
+R
