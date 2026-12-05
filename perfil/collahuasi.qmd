@@ -1,0 +1,14 @@
+---
+title: "Collahuasi · Perfil minero"
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+source("../R/presentacion_perfil.R")
+empresa_id <- "collahuasi"
+```
+
+{{< include _contenido.qmd >}}
