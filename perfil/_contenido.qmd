@@ -171,7 +171,7 @@ presenta_serie(deu, c("deuda_financiera", "deuda_total"), "Deuda financiera disp
 ### 16. Ganancia bruta y curso de apropiación
 
 ```{r}
-presenta_serie(fin, c("ganancia_bruta", "impuesto_renta", "impuesto_especifico", "impuesto_adicional", "impuestos_codelco", "ley_reservada_cobre", "utilidades_pagadas"), "Conceptos contables disponibles", "Miles de USD")
+presenta_serie(fin, c("ganancia_bruta", "impuesto_renta", "impuesto_especifico", "impuesto_adicional", "impuestos_codelco", "ley_reservada_cobre", "utilidades_pagadas"), "Conceptos contables disponibles", "Miles de USD", c(ganancia_bruta = "Ganancia bruta", impuesto_renta = "Impuesto a la renta", impuesto_especifico = "Impuesto específico", impuesto_adicional = "Impuesto adicional", impuestos_codelco = "Impuestos Codelco", ley_reservada_cobre = "Ley reservada del cobre", utilidades_pagadas = "Utilidades pagadas"))
 ```
 
 ::: {.perfil-advertencia}
