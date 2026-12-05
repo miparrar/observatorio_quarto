@@ -28,6 +28,8 @@ jobs:
             any::rmarkdown
             any::htmlwidgets
             any::rsconnect
+            any::cpp11
+            any::progress
       - uses: quarto-dev/quarto-actions/setup@v2
       - name: Validar fuentes y renderizar
         run: |
