@@ -5,9 +5,6 @@ on:
     branches: [main, feat/dashboard-minero]
   pull_request:
 
-permissions:
-  contents: write
-
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -40,21 +37,13 @@ jobs:
           test -f _site/perfil/escondida.html
           test -f _site/perfil/collahuasi.html
           test -f _site/perfil/anglo-sur.html
-      - name: Generar manifiesto de despliegue Git-backed
+      # El manifiesto ya está versionado en main. No regenerarlo en cada push:
+      # en ciertas versiones de Quarto, 'quarto inspect' antepone texto a JSON
+      # y rsconnect::writeManifest() falla aun cuando el manifiesto es válido.
+      - name: Validar manifiesto Git-backed existente
         run: |
-          Rscript -e 'rsconnect::writeManifest(appDir = ".", contentCategory = "site")'
           test -s manifest.json
-          Rscript -e 'x <- jsonlite::fromJSON("manifest.json"); stopifnot(identical(x$metadata$appmode, "quarto-static") || identical(x$metadata$appmode, "rmd-static"), length(x$packages) > 0)'
-      - name: Versionar manifiesto en main para Posit Connect Cloud
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add manifest.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Actualiza manifest.json para Posit Connect Cloud"
-            git push origin HEAD:main
-          fi
+          Rscript -e 'x <- jsonlite::fromJSON("manifest.json"); stopifnot(identical(x$metadata$appmode, "quarto-static"), length(x$packages) > 0, "index.qmd" %in% names(x$files), "R/presentacion_perfil.R" %in% names(x$files))'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
