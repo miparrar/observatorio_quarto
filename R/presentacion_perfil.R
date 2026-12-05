@@ -86,3 +86,21 @@ grafico_produccion <- function(empresa) {
   presenta_serie(df, setdiff(names(df), "anio"),
                  "Producción física: empresa y Chile", "Miles de toneladas de cobre fino")
 }
+
+# Estructura accionaria declarada en src/empresas.yaml del repositorio de procesamiento.
+# Es información de perfil, no una serie anual.
+propiedad <- readr::read_csv("../data/empresas/propiedad.csv", show_col_types = FALSE)
+
+grafico_propiedad <- function(empresa) {
+  df <- propiedad |> filter(.data$empresa == empresa)
+  if (!nrow(df)) {
+    return(knitr::asis_output("*Estructura accionaria aún no documentada para esta empresa.*"))
+  }
+  highcharter::hchart(df, "pie",
+                      highcharter::hcaes(name = accionista, y = porcentaje)) |>
+    highcharter::hc_colors(paleta) |>
+    highcharter::hc_chart(height = 290, backgroundColor = "transparent") |>
+    highcharter::hc_plotOptions(pie = list(dataLabels = list(enabled = TRUE, format = "{point.percentage:.1f}%"))) |>
+    highcharter::hc_title(text = "Estructura de propiedad informada") |>
+    highcharter::hc_tooltip(pointFormat = "{point.name}: {point.y:.1f}%")
+}
