@@ -11,6 +11,7 @@ source("../R/lee_harvard.R")
 tg <- lee_harvard("../data/harvard")
 produccion <- readr::read_csv("../data/cochilco/produccion_cobre_empresa_anual.csv", show_col_types = FALSE)
 precio <- readr::read_csv("../data/cochilco/precio_cobre_anual.csv", show_col_types = FALSE)
+produccion_mundial <- readr::read_csv("../data/cochilco/produccion_mundial_chile_historica.csv", show_col_types = FALSE)
 deuda <- readr::read_csv("../data/financiero/endeudamiento.csv", show_col_types = FALSE)
 
 empresas <- c(
@@ -29,6 +30,7 @@ nombres <- c(
 stopifnot(
   !anyDuplicated(tg[c("empresa", "anio")]),
   !anyDuplicated(produccion[c("item", "anio")]),
+  !anyDuplicated(produccion_mundial["anio"]),
   all(c("empresa", "anio", "deuda_financiera") %in% names(deuda)),
   all(names(empresas) %in% unique(tg$empresa))
 )
@@ -104,4 +106,14 @@ grafico_propiedad <- function(empresa) {
     highcharter::hc_plotOptions(pie = list(dataLabels = list(enabled = TRUE, format = "{point.percentage:.1f}%"))) |>
     highcharter::hc_title(text = "Estructura de propiedad informada") |>
     highcharter::hc_tooltip(pointFormat = "{point.name}: {point.y:.1f}%")
+}
+
+
+# Nivel mundial y chileno: cifras tomadas directamente de la hoja histórica,
+# no se calculan participaciones ni se completan años ausentes.
+grafico_mundo_chile <- function() {
+  presenta_serie(produccion_mundial,
+                 c("produccion_mundial", "produccion_chile"),
+                 "Producción mundial y chilena (serie histórica)", "Miles de toneladas métricas",
+                 c(produccion_mundial = "Mundo", produccion_chile = "Chile"))
 }
