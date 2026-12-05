@@ -73,11 +73,11 @@ produccion_empresa <- function(empresa) {
 
 serie_empresa <- function(empresa) {
   stopifnot(empresa %in% names(empresas))
-  tg |> filter(.data$empresa == empresa)
+  tg |> filter(.data$empresa == .env$empresa)
 }
 
 deuda_empresa <- function(empresa) {
-  deuda |> filter(.data$empresa == empresa)
+  deuda |> filter(.data$empresa == .env$empresa)
 }
 
 # Gráfico físico: compara niveles precalculados; no construye participaciones.
@@ -92,7 +92,7 @@ grafico_produccion <- function(empresa) {
 propiedad <- readr::read_csv("../data/empresas/propiedad.csv", show_col_types = FALSE)
 
 grafico_propiedad <- function(empresa) {
-  df <- propiedad |> filter(.data$empresa == empresa)
+  df <- propiedad |> filter(.data$empresa == .env$empresa)
   if (!nrow(df)) {
     return(knitr::asis_output("*Estructura accionaria aún no documentada para esta empresa.*"))
   }
