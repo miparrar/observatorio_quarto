@@ -1,6 +1,8 @@
 ---
 title: "Perfil financiero por empresa"
 format: html
+params:
+  empresa: "codelco"
 execute:
   echo: false
   warning: false
@@ -11,7 +13,8 @@ execute:
 library(tidyverse)
 library(highcharter)
 source("../R/lee_harvard.R")
-datos <- lee_harvard("../data/harvard")
+datos <- lee_harvard("../data/harvard") |>
+  filter(empresa == params$empresa)
 
 grafico <- function(columnas, titulo, unidad) {
   d <- datos |>
