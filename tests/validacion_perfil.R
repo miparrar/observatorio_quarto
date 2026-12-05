@@ -4,6 +4,9 @@ source("../R/presentacion_perfil.R")
 stopifnot(
   nrow(tg) == 86L,
   nrow(produccion) == 262L,
+  nrow(produccion_mundial) == 74L,
+  min(produccion_mundial$anio) == 1950L,
+  max(produccion_mundial$anio) == 2023L,
   all(names(empresas) %in% unique(tg$empresa)),
   all(unname(empresas) %in% unique(produccion$item))
 )
