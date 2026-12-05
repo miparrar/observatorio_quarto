@@ -17,7 +17,15 @@ anio_financiero <- if (nrow(fin)) max(fin$anio, na.rm = TRUE) else NA_integer_
 
 **Producción reciente:** `r if (is.na(valor_fisico)) 'Sin dato' else paste(format(round(valor_fisico, 1), big.mark = '.', decimal.mark = ','), 'miles TM')` (`r anio_fisico`, COCHILCO).  **Cobertura financiera:** hasta `r anio_financiero` (Harvard).
 
-Los datos del panel corresponden a los últimos años disponibles de **cada fuente**, no necesariamente a un mismo ejercicio. El resto de atributos empresariales se publicará al contar con series verificadas.
+Los datos del panel corresponden a los últimos años disponibles de **cada fuente**, no necesariamente a un mismo ejercicio. La propiedad describe el último perfil documentado en el repositorio de procesamiento y no es una serie temporal.
+:::
+
+```{r}
+grafico_propiedad(empresa_id)
+```
+
+::: {.perfil-advertencia}
+**Fuente de propiedad:** `src/empresas.yaml` del repositorio `observatorio_minero`. No consta un año de vigencia homogéneo; esta composición no debe interpretarse como una serie histórica.
 :::
 
 ## 0. Caracterización y posición en el mercado mundial
