@@ -27,6 +27,7 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
       - name: Validar fuentes y renderizar
         run: |
+          Rscript tests/validacion_perfil.R
           quarto render
           test -f _site/perfil/index.html
           test -f _site/perfil/codelco.html
