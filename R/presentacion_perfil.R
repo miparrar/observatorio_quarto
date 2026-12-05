@@ -11,6 +11,7 @@ source("../R/lee_harvard.R")
 tg <- lee_harvard("../data/harvard")
 produccion <- readr::read_csv("../data/cochilco/produccion_cobre_empresa_anual.csv", show_col_types = FALSE)
 precio <- readr::read_csv("../data/cochilco/precio_cobre_anual.csv", show_col_types = FALSE)
+ley_mineral <- readr::read_csv("../data/cochilco/ley_mineral_por_proceso_2009_2018.csv", show_col_types = FALSE)
 produccion_mundial <- readr::read_csv("../data/cochilco/produccion_mundial_chile_historica.csv", show_col_types = FALSE)
 deuda <- readr::read_csv("../data/financiero/endeudamiento.csv", show_col_types = FALSE)
 
@@ -31,6 +32,7 @@ stopifnot(
   !anyDuplicated(tg[c("empresa", "anio")]),
   !anyDuplicated(produccion[c("item", "anio")]),
   !anyDuplicated(produccion_mundial["anio"]),
+  !anyDuplicated(ley_mineral[c("proceso", "anio")]),
   all(c("empresa", "anio", "deuda_financiera") %in% names(deuda)),
   all(names(empresas) %in% unique(tg$empresa))
 )
@@ -120,4 +122,23 @@ grafico_mundo_chile <- function() {
                  c("produccion_mundial", "produccion_chile"),
                  "Producción mundial y chilena (serie histórica)", "Miles de toneladas métricas",
                  c(produccion_mundial = "Mundo", produccion_chile = "Chile"))
+}
+
+# Ley del mineral (%) publicada por COCHILCO, Anuario 2018, tabla 48.
+# Se limita a Chile por tipo de proceso; no hay ley por empresa en esta tabla.
+grafico_ley_chile <- function() {
+  series <- ley_mineral |>
+    select(proceso, anio, ley_pct) |>
+    pivot_wider(names_from = proceso, values_from = ley_pct)
+  presenta_serie(
+    series,
+    c("promedio_chile", "concentradora", "lixiviacion_heap", "lixiviacion_dump_rom"),
+    "Ley promedio del mineral de cobre en Chile", "Porcentaje (%)",
+    c(
+      promedio_chile = "Promedio Chile",
+      concentradora = "Concentradora",
+      lixiviacion_heap = "Lixiviación en pilas",
+      lixiviacion_dump_rom = "Lixiviación ROM/dump"
+    )
+  )
 }
