@@ -20,7 +20,7 @@ website:
     pinned: true
     right:
       - text: "Perfil por empresa"
-        href: app/?tab=perfil
+        href: perfil/
       - text: "Comparador"
         href: app/?tab=comparador
       - text: "Metodología"
