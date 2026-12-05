@@ -44,11 +44,15 @@ presenta_serie <- function(df, columnas, titulo, unidad, etiquetas = NULL) {
   largo <- df |>
     select(anio, all_of(presentes)) |>
     pivot_longer(all_of(presentes), names_to = "indicador", values_to = "valor") |>
-    tidyr::complete(indicador, anio = seq(min(anio), max(anio))) |>
-    arrange(indicador, anio)
-  if (!any(!is.na(largo$valor))) {
+    group_by(indicador) |>
+    filter(any(!is.na(valor))) |>
+    ungroup()
+  if (!nrow(largo)) {
     return(knitr::asis_output("*Sin observaciones disponibles para esta empresa.*"))
   }
+  largo <- largo |>
+    tidyr::complete(indicador, anio = seq(min(anio), max(anio))) |>
+    arrange(indicador, anio)
   if (!is.null(etiquetas)) {
     largo <- largo |> mutate(indicador = recode(indicador, !!!etiquetas))
   }
