@@ -1,158 +1,50 @@
 ---
-title: "Perfil financiero por empresa"
-format: html
-params:
-  empresa: "codelco"
+title: "Perfiles del Observatorio Minero"
 execute:
   echo: false
   warning: false
   message: false
 ---
 
-```{r}
-library(tidyverse)
-library(highcharter)
-source("../R/lee_harvard.R")
-datos <- lee_harvard("../data/harvard") |>
-  filter(empresa == params$empresa)
+La información se organiza según los **ocho bloques y 21 fichas** de la propuesta metodológica. Las visualizaciones muestran series disponibles y **nunca sustituyen indicadores ausentes por estimaciones**.
 
-grafico <- function(columnas, titulo, unidad) {
-  d <- datos |>
-    select(empresa, anio, all_of(columnas)) |>
-    pivot_longer(all_of(columnas), names_to = "indicador", values_to = "valor")
-  d |>
-    mutate(serie = paste(empresa, indicador, sep = " · ")) |>
-    hchart("line", hcaes(x = anio, y = valor, group = serie),
-           connectNulls = FALSE) |>
-    hc_title(text = titulo) |>
-    hc_xAxis(title = list(text = NULL), allowDecimals = FALSE) |>
-    hc_yAxis(title = list(text = unidad)) |>
-    hc_tooltip(shared = TRUE) |>
-    hc_exporting(enabled = TRUE)
-}
-```
+::: {.perfil-tarjetas}
+::: {.perfil-tarjeta}
+### [Codelco](codelco.qmd)
 
-## 0. Caracterización y posición en el mercado mundial
+Producción COCHILCO y valorización del capital estatal.
+:::
+::: {.perfil-tarjeta}
+### [Escondida](escondida.qmd)
 
-Panel de caracterización: pendiente de incorporar las series originales.
+Producción COCHILCO y resultados financieros.
+:::
+::: {.perfil-tarjeta}
+### [Collahuasi](collahuasi.qmd)
 
-### 1. Participación relativa en la producción mundial por grupos de países
+Producción COCHILCO y resultados financieros.
+:::
+::: {.perfil-tarjeta}
+### [Anglo American Sur](anglo-sur.qmd)
 
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+Producción COCHILCO y resultados financieros.
+:::
+:::
 
-### 2. Ley promedio mundial, nacional y por empresa
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-### 3. Posición en la curva mundial de costos
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-## 1. La valorización del capital individual
-
-### 4. Tasa de ganancia bruta y tasa normal no minera
+## Producción física de las cuatro empresas
 
 ```{r}
-grafico(c("tg_bruta", "tg_industrial"), "Tasa de ganancia bruta y tasa normal no minera", "Razón")
+source("../R/presentacion_perfil.R")
+p <- produccion |>
+  filter(item %in% unname(empresas)) |>
+  select(item, anio, valor) |>
+  pivot_wider(names_from = item, values_from = valor)
+presenta_serie(p, setdiff(names(p), "anio"),
+               "Producción física anual por empresa", "Miles de toneladas de cobre fino")
 ```
 
-*Advertencia: Verificar correspondencia de tg_industrial con anexos D y E.*
+::: {.perfil-advertencia}
+**Nota metodológica.** Se muestran niveles de cobre fino por empresa, no participaciones en la producción mundial. La comparación es de escala y no mide por sí sola productividad, renta ni rentabilidad. Fuente: COCHILCO, serie procesada del Observatorio Minero.
+:::
 
-### 5. Precio del metal y tasa de ganancia
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-## 2. La renta de la tierra
-
-### 6. Ganancia bruta, ganancia normal imputada y brecha
-
-```{r}
-grafico(c("ganancia_bruta", "renta_tierra"), "Ganancia bruta, ganancia normal imputada y brecha", "Miles de USD")
-```
-
-*Advertencia: Vista parcial: falta ganancia normal precalculada.*
-
-### 7. Masa de renta en dólares constantes
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-## 3. Determinantes físicos
-
-### 8. Índices de precio, producción, ley, costo unitario y stock de capital
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-### 9. Producción física comparada en niveles
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-### 10. Costo unitario C1
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-### 11. Productividad del trabajo según dos denominadores
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-## 4. Anatomía del capital adelantado
-
-### 12. Composición del capital adelantado
-
-```{r}
-grafico(c("kcfa", "kcca", "kcva"), "Composición del capital adelantado", "Miles de USD")
-```
-
-*Advertencia: Vista en niveles; faltan participaciones precalculadas.*
-
-### 13. Rotación y variación de inventarios
-
-```{r}
-grafico(c("r"), "Rotación y variación de inventarios", "Rotaciones")
-```
-
-*Advertencia: Falta variación de inventarios precalculada.*
-
-### 14. Capital fijo consumido
-
-```{r}
-grafico(c("kfc"), "Capital fijo consumido", "Miles de USD")
-```
-
-## 5. Financiamiento del adelanto
-
-### 15. Inversión anual y endeudamiento
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-## 6. Destino de la ganancia
-
-### 16. Ganancia bruta y su curso de apropiación
-
-```{r}
-grafico(c("ganancia_bruta", "impuesto_renta", "impuesto_especifico", "impuesto_adicional", "impuestos_codelco", "ley_reservada_cobre", "utilidades_pagadas"), "Ganancia bruta y su curso de apropiación", "Miles de USD")
-```
-
-*Advertencia: Vista parcial: no equivale al desglose normativo completo.*
-
-### 17. Tasa efectiva de captación fiscal
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-### 18. Impuestos mineros como porcentaje del ingreso fiscal
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-### 19. Remesas y utilidades al exterior
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-## 7. Verificación
-
-### 20. Pruebas de tendencia por subperíodos
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
-### 21. Cobertura de datos por empresa y año
-
-Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
-
+Los perfiles incluyen los 21 apartados exigidos por el documento de referencia. Las fichas no implementadas se identifican explícitamente para evitar comparaciones improcedentes.
