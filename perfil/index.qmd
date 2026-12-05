@@ -1,0 +1,56 @@
+---
+title: "Perfil financiero por empresa"
+format: html
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+library(tidyverse)
+library(plotly)
+source("../R/lee_harvard.R")
+datos <- lee_harvard("../data/harvard")
+
+grafico <- function(columnas, titulo, unidad) {
+  d <- datos |>
+    select(empresa, anio, all_of(columnas)) |>
+    pivot_longer(all_of(columnas), names_to = "indicador", values_to = "valor")
+  p <- ggplot(d, aes(anio, valor, colour = indicador)) +
+    geom_line() +
+    facet_wrap(vars(empresa), scales = "fixed") +
+    labs(title = titulo, x = NULL, y = unidad, colour = NULL) +
+    theme_minimal()
+  ggplotly(p)
+}
+```
+
+## Valorización del capital individual
+
+```{r}
+grafico(c("tg_bruta", "tg_neta", "tg_industrial"), "Tasas de ganancia", "Razón")
+```
+
+## Renta de la tierra
+
+```{r}
+grafico("renta_tierra_tasa", "Tasa de renta de la tierra", "Razón")
+grafico("renta_tierra", "Renta de la tierra", "Miles de USD")
+```
+
+## Anatomía del capital adelantado
+
+```{r}
+grafico(c("kcfa", "kcca", "kcva"), "Componentes del capital adelantado", "Miles de USD")
+grafico("kta", "Capital total adelantado", "Miles de USD")
+grafico("r", "Rotación", "Rotaciones")
+```
+
+## Destino de la ganancia
+
+```{r}
+grafico(c("ganancia_bruta", "ganancia_neta", "impuestos_totales"), "Ganancia e impuestos", "Miles de USD")
+```
+
+Fuente: base Harvard versionada en el repositorio. Visualizaciones preliminares; no constituyen aún la serie definitiva de 21 gráficos. No se recalculan indicadores.
