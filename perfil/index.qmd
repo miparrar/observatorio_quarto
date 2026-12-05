@@ -32,31 +32,127 @@ grafico <- function(columnas, titulo, unidad) {
 }
 ```
 
-## Valorización del capital individual
+## 0. Caracterización y posición en el mercado mundial
+
+Panel de caracterización: pendiente de incorporar las series originales.
+
+### 1. Participación relativa en la producción mundial por grupos de países
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+### 2. Ley promedio mundial, nacional y por empresa
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+### 3. Posición en la curva mundial de costos
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+## 1. La valorización del capital individual
+
+### 4. Tasa de ganancia bruta y tasa normal no minera
 
 ```{r}
-grafico(c("tg_bruta", "tg_neta", "tg_industrial"), "Tasas de ganancia", "Razón")
+grafico(c("tg_bruta", "tg_industrial"), "Tasa de ganancia bruta y tasa normal no minera", "Razón")
 ```
 
-## Renta de la tierra
+*Advertencia: Verificar correspondencia de tg_industrial con anexos D y E.*
+
+### 5. Precio del metal y tasa de ganancia
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+## 2. La renta de la tierra
+
+### 6. Ganancia bruta, ganancia normal imputada y brecha
 
 ```{r}
-grafico("renta_tierra_tasa", "Tasa de renta de la tierra", "Razón")
-grafico("renta_tierra", "Renta de la tierra", "Miles de USD")
+grafico(c("ganancia_bruta", "renta_tierra"), "Ganancia bruta, ganancia normal imputada y brecha", "Miles de USD")
 ```
 
-## Anatomía del capital adelantado
+*Advertencia: Vista parcial: falta ganancia normal precalculada.*
+
+### 7. Masa de renta en dólares constantes
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+## 3. Determinantes físicos
+
+### 8. Índices de precio, producción, ley, costo unitario y stock de capital
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+### 9. Producción física comparada en niveles
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+### 10. Costo unitario C1
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+### 11. Productividad del trabajo según dos denominadores
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+## 4. Anatomía del capital adelantado
+
+### 12. Composición del capital adelantado
 
 ```{r}
-grafico(c("kcfa", "kcca", "kcva"), "Componentes del capital adelantado", "Miles de USD")
-grafico("kta", "Capital total adelantado", "Miles de USD")
-grafico("r", "Rotación", "Rotaciones")
+grafico(c("kcfa", "kcca", "kcva"), "Composición del capital adelantado", "Miles de USD")
 ```
 
-## Destino de la ganancia
+*Advertencia: Vista en niveles; faltan participaciones precalculadas.*
+
+### 13. Rotación y variación de inventarios
 
 ```{r}
-grafico(c("ganancia_bruta", "ganancia_neta", "impuestos_totales"), "Ganancia e impuestos", "Miles de USD")
+grafico(c("r"), "Rotación y variación de inventarios", "Rotaciones")
 ```
 
-Fuente: base Harvard versionada en el repositorio. Visualizaciones preliminares; no constituyen aún la serie definitiva de 21 gráficos. No se recalculan indicadores.
+*Advertencia: Falta variación de inventarios precalculada.*
+
+### 14. Capital fijo consumido
+
+```{r}
+grafico(c("kfc"), "Capital fijo consumido", "Miles de USD")
+```
+
+## 5. Financiamiento del adelanto
+
+### 15. Inversión anual y endeudamiento
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+## 6. Destino de la ganancia
+
+### 16. Ganancia bruta y su curso de apropiación
+
+```{r}
+grafico(c("ganancia_bruta", "impuesto_renta", "impuesto_especifico", "impuesto_adicional", "impuestos_codelco", "ley_reservada_cobre", "utilidades_pagadas"), "Ganancia bruta y su curso de apropiación", "Miles de USD")
+```
+
+*Advertencia: Vista parcial: no equivale al desglose normativo completo.*
+
+### 17. Tasa efectiva de captación fiscal
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+### 18. Impuestos mineros como porcentaje del ingreso fiscal
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+### 19. Remesas y utilidades al exterior
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+## 7. Verificación
+
+### 20. Pruebas de tendencia por subperíodos
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
+### 21. Cobertura de datos por empresa y año
+
+Serie original precalculada aún no incorporada. No se presenta una estimación sustitutiva.
+
