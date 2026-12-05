@@ -9,7 +9,7 @@ execute:
 
 ```{r}
 library(tidyverse)
-library(plotly)
+library(highcharter)
 source("../R/lee_harvard.R")
 datos <- lee_harvard("../data/harvard")
 
@@ -17,12 +17,15 @@ grafico <- function(columnas, titulo, unidad) {
   d <- datos |>
     select(empresa, anio, all_of(columnas)) |>
     pivot_longer(all_of(columnas), names_to = "indicador", values_to = "valor")
-  p <- ggplot(d, aes(anio, valor, colour = indicador)) +
-    geom_line() +
-    facet_wrap(vars(empresa), scales = "fixed") +
-    labs(title = titulo, x = NULL, y = unidad, colour = NULL) +
-    theme_minimal()
-  ggplotly(p)
+  d |>
+    mutate(serie = paste(empresa, indicador, sep = " · ")) |>
+    hchart("line", hcaes(x = anio, y = valor, group = serie),
+           connectNulls = FALSE) |>
+    hc_title(text = titulo) |>
+    hc_xAxis(title = list(text = NULL), allowDecimals = FALSE) |>
+    hc_yAxis(title = list(text = unidad)) |>
+    hc_tooltip(shared = TRUE) |>
+    hc_exporting(enabled = TRUE)
 }
 ```
 
