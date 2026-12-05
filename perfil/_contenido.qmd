@@ -32,7 +32,15 @@ grafico_propiedad(empresa_id)
 
 ### 1. Participación relativa en la producción mundial
 
-Falta la serie por país y su clasificación en grupos de países; no se reemplaza por la producción chilena.
+Falta la clasificación de la producción mundial por grupos de países. Como contexto se presenta **la participación chilena ya calculada en la hoja histórica**, que no sustituye el gráfico solicitado.
+
+```{r}
+presenta_serie(produccion_mundial, "participacion_chile", "Participación chilena en el mundo", "Fracción (0–1)")
+```
+
+::: {.perfil-advertencia}
+**Fuente:** planilla histórica COCHILCO / World Metal Statistics disponible en Google Drive (1950–2023). No existe aquí ranking de países o empresas.
+:::
 
 ### 2. Ley promedio mundial, nacional y por empresa
 
@@ -96,8 +104,12 @@ Las fuentes incorporadas tienen niveles de precio y producción; faltan los cinc
 grafico_produccion(empresa_id)
 ```
 
+```{r}
+grafico_mundo_chile()
+```
+
 ::: {.perfil-advertencia}
-**Advertencia metodológica.** La serie disponible compara empresa y Chile. Falta el total mundial para cumplir plenamente la ficha; unidades originales: miles de toneladas de cobre fino.
+**Advertencia metodológica.** Empresa y Chile proceden de COCHILCO (hasta 2025); el total mundial y la serie histórica de Chile proceden de World Metal Statistics en la planilla del proyecto (hasta 2023). Se muestran en gráficos separados para no confundir escalas ni coberturas temporales; unidad: miles de toneladas de cobre fino.
 :::
 
 ### 10. Costo C1 por empresa
