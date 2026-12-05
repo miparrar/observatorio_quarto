@@ -328,3 +328,49 @@ blockquote {
     width: 2rem;
   }
 }
+
+
+// Perfiles Quarto: layout responsive, fichas y advertencias metodológicas.
+.perfil-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin: 1.3rem 0 2rem;
+}
+.perfil-tarjeta, .perfil-ficha {
+  padding: 1.25rem 1.4rem;
+  background: #fffaf5;
+  border: 1px solid rgba(92, 82, 64, .22);
+  border-left: 3px solid #BC5F33;
+}
+.perfil-tarjeta h3 { margin-top: 0; }
+.perfil-tarjeta p:last-child, .perfil-ficha p:last-child { margin-bottom: 0; }
+.perfil-navegacion {
+  padding: .85rem 1rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid #D4B89A;
+  font-size: .88rem;
+  line-height: 1.8;
+}
+.perfil-advertencia {
+  color: #5C5240;
+  border-left: 2px solid #8B6B45;
+  padding: .65rem 1rem;
+  margin: .4rem 0 1.8rem;
+  font-size: .86rem;
+  background: rgba(212, 184, 154, .12);
+}
+.perfil-advertencia p { margin: 0; }
+main.content .highchart, main.content .highcharts-container {
+  max-width: 100% !important;
+}
+main.content h3 {
+  padding-top: .6rem;
+  border-top: 1px solid rgba(92, 82, 64, .18);
+}
+@media (max-width: 720px) {
+  .perfil-tarjetas { grid-template-columns: 1fr; }
+  .perfil-tarjeta, .perfil-ficha { padding: 1rem; }
+  main.content .highchart { min-width: 0; }
+  .perfil-navegacion { font-size: .82rem; }
+}

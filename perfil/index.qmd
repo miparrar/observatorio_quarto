@@ -1,0 +1,50 @@
+---
+title: "Perfiles del Observatorio Minero"
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+La información se organiza según los **ocho bloques y 21 fichas** de la propuesta metodológica. Las visualizaciones muestran series disponibles y **nunca sustituyen indicadores ausentes por estimaciones**.
+
+::: {.perfil-tarjetas}
+::: {.perfil-tarjeta}
+### [Codelco](codelco.qmd)
+
+Producción COCHILCO y valorización del capital estatal.
+:::
+::: {.perfil-tarjeta}
+### [Escondida](escondida.qmd)
+
+Producción COCHILCO y resultados financieros.
+:::
+::: {.perfil-tarjeta}
+### [Collahuasi](collahuasi.qmd)
+
+Producción COCHILCO y resultados financieros.
+:::
+::: {.perfil-tarjeta}
+### [Anglo American Sur](anglo-sur.qmd)
+
+Producción COCHILCO y resultados financieros.
+:::
+:::
+
+## Producción física de las cuatro empresas
+
+```{r}
+source("../R/presentacion_perfil.R")
+p <- produccion |>
+  filter(item %in% unname(empresas)) |>
+  select(item, anio, valor) |>
+  pivot_wider(names_from = item, values_from = valor)
+presenta_serie(p, setdiff(names(p), "anio"),
+               "Producción física anual por empresa", "Miles de toneladas de cobre fino")
+```
+
+::: {.perfil-advertencia}
+**Nota metodológica.** Se muestran niveles de cobre fino por empresa, no participaciones en la producción mundial. La comparación es de escala y no mide por sí sola productividad, renta ni rentabilidad. Fuente: COCHILCO, serie procesada del Observatorio Minero.
+:::
+
+Los perfiles incluyen los 21 apartados exigidos por el documento de referencia. Las fichas no implementadas se identifican explícitamente para evitar comparaciones improcedentes.

@@ -1,0 +1,18 @@
+---
+title: "Anglo American Sur · Perfil minero"
+toc: true
+toc-depth: 3
+toc-location: left
+toc-title: 'Bloques y gráficos'
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+source("../R/presentacion_perfil.R")
+empresa_id <- "anglo_sur"
+```
+
+{{< include _contenido.qmd >}}

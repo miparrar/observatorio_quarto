@@ -1,0 +1,144 @@
+# Visualización del Observatorio: sin cálculos de indicadores.
+suppressPackageStartupMessages({
+  library(dplyr)
+  library(tidyr)
+  library(readr)
+  library(highcharter)
+})
+
+source("../R/lee_harvard.R")
+
+tg <- lee_harvard("../data/harvard")
+produccion <- readr::read_csv("../data/cochilco/produccion_cobre_empresa_anual.csv", show_col_types = FALSE)
+precio <- readr::read_csv("../data/cochilco/precio_cobre_anual.csv", show_col_types = FALSE)
+ley_mineral <- readr::read_csv("../data/cochilco/ley_mineral_por_proceso_2009_2018.csv", show_col_types = FALSE)
+produccion_mundial <- readr::read_csv("../data/cochilco/produccion_mundial_chile_historica.csv", show_col_types = FALSE)
+deuda <- readr::read_csv("../data/financiero/endeudamiento.csv", show_col_types = FALSE)
+
+empresas <- c(
+  codelco = "Total CODELCO",
+  escondida = "Escondida",
+  collahuasi = "Collahuasi",
+  anglo_sur = "Anglo American Sur"
+)
+nombres <- c(
+  codelco = "Codelco",
+  escondida = "Escondida",
+  collahuasi = "Collahuasi",
+  anglo_sur = "Anglo American Sur"
+)
+
+stopifnot(
+  !anyDuplicated(tg[c("empresa", "anio")]),
+  !anyDuplicated(produccion[c("item", "anio")]),
+  !anyDuplicated(produccion_mundial["anio"]),
+  !anyDuplicated(ley_mineral[c("proceso", "anio")]),
+  all(c("empresa", "anio", "deuda_financiera") %in% names(deuda)),
+  all(names(empresas) %in% unique(tg$empresa))
+)
+
+paleta <- c("#BC5F33", "#1D6A96", "#8B6B45", "#7E6C93", "#477D69", "#AD7E35")
+presenta_serie <- function(df, columnas, titulo, unidad, etiquetas = NULL) {
+  presentes <- intersect(columnas, names(df))
+  if (!length(presentes) || !nrow(df)) {
+    return(knitr::asis_output("*Sin serie disponible para esta empresa.*"))
+  }
+  largo <- df |>
+    select(anio, all_of(presentes)) |>
+    pivot_longer(all_of(presentes), names_to = "indicador", values_to = "valor") |>
+    group_by(indicador) |>
+    filter(any(!is.na(valor))) |>
+    ungroup()
+  if (!nrow(largo)) {
+    return(knitr::asis_output("*Sin observaciones disponibles para esta empresa.*"))
+  }
+  largo <- largo |>
+    tidyr::complete(indicador, anio = seq(min(anio), max(anio))) |>
+    arrange(indicador, anio)
+  if (!is.null(etiquetas)) {
+    largo <- largo |> mutate(indicador = recode(indicador, !!!etiquetas))
+  }
+  highcharter::hchart(largo, "line",
+                      highcharter::hcaes(x = anio, y = valor, group = indicador)) |>
+    highcharter::hc_colors(paleta) |>
+    highcharter::hc_chart(height = 360, backgroundColor = "transparent") |>
+    highcharter::hc_plotOptions(line = list(connectNulls = FALSE, marker = list(enabled = FALSE))) |>
+    highcharter::hc_title(text = titulo) |>
+    highcharter::hc_xAxis(title = list(text = NULL), allowDecimals = FALSE) |>
+    highcharter::hc_yAxis(title = list(text = unidad)) |>
+    highcharter::hc_tooltip(shared = TRUE, valueDecimals = 2) |>
+    highcharter::hc_legend(align = "center", verticalAlign = "bottom") |>
+    highcharter::hc_exporting(enabled = TRUE)
+}
+
+produccion_empresa <- function(empresa) {
+  stopifnot(empresa %in% names(empresas))
+  produccion |>
+    filter(item %in% c(empresas[[empresa]], "Total Chile")) |>
+    select(item, anio, valor) |>
+    mutate(item = if_else(item == "Total Chile", "Chile", nombres[[empresa]])) |>
+    pivot_wider(names_from = item, values_from = valor)
+}
+
+serie_empresa <- function(empresa) {
+  stopifnot(empresa %in% names(empresas))
+  tg |> filter(.data$empresa == .env$empresa)
+}
+
+deuda_empresa <- function(empresa) {
+  deuda |> filter(.data$empresa == .env$empresa)
+}
+
+# Gráfico físico: compara niveles precalculados; no construye participaciones.
+grafico_produccion <- function(empresa) {
+  df <- produccion_empresa(empresa)
+  presenta_serie(df, setdiff(names(df), "anio"),
+                 "Producción física: empresa y Chile", "Miles de toneladas de cobre fino")
+}
+
+# Estructura accionaria declarada en src/empresas.yaml del repositorio de procesamiento.
+# Es información de perfil, no una serie anual.
+propiedad <- readr::read_csv("../data/empresas/propiedad.csv", show_col_types = FALSE)
+
+grafico_propiedad <- function(empresa) {
+  df <- propiedad |> filter(.data$empresa == .env$empresa)
+  if (!nrow(df)) {
+    return(knitr::asis_output("*Estructura accionaria aún no documentada para esta empresa.*"))
+  }
+  highcharter::hchart(df, "pie",
+                      highcharter::hcaes(name = accionista, y = porcentaje)) |>
+    highcharter::hc_colors(paleta) |>
+    highcharter::hc_chart(height = 290, backgroundColor = "transparent") |>
+    highcharter::hc_plotOptions(pie = list(dataLabels = list(enabled = TRUE, format = "{point.percentage:.1f}%"))) |>
+    highcharter::hc_title(text = "Estructura de propiedad informada") |>
+    highcharter::hc_tooltip(pointFormat = "{point.name}: {point.y:.1f}%")
+}
+
+
+# Nivel mundial y chileno: cifras tomadas directamente de la hoja histórica,
+# no se calculan participaciones ni se completan años ausentes.
+grafico_mundo_chile <- function() {
+  presenta_serie(produccion_mundial,
+                 c("produccion_mundial", "produccion_chile"),
+                 "Producción mundial y chilena (serie histórica)", "Miles de toneladas métricas",
+                 c(produccion_mundial = "Mundo", produccion_chile = "Chile"))
+}
+
+# Ley del mineral (%) publicada por COCHILCO, Anuario 2018, tabla 48.
+# Se limita a Chile por tipo de proceso; no hay ley por empresa en esta tabla.
+grafico_ley_chile <- function() {
+  series <- ley_mineral |>
+    select(proceso, anio, ley_pct) |>
+    pivot_wider(names_from = proceso, values_from = ley_pct)
+  presenta_serie(
+    series,
+    c("promedio_chile", "concentradora", "lixiviacion_heap", "lixiviacion_dump_rom"),
+    "Ley promedio del mineral de cobre en Chile", "Porcentaje (%)",
+    c(
+      promedio_chile = "Promedio Chile",
+      concentradora = "Concentradora",
+      lixiviacion_heap = "Lixiviación en pilas",
+      lixiviacion_dump_rom = "Lixiviación ROM/dump"
+    )
+  )
+}
