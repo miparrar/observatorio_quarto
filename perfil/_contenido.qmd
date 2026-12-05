@@ -44,7 +44,15 @@ presenta_serie(produccion_mundial, "participacion_chile", "Participación chilen
 
 ### 2. Ley promedio mundial, nacional y por empresa
 
-No se han encontrado todavía las series homologadas de ley de mineral tratado.
+La serie **nacional por tipo de proceso** está disponible en la tabla 48 del Anuario 2018 de COCHILCO (2009–2018). Se presenta a continuación:
+
+```{r}
+grafico_ley_chile()
+```
+
+::: {.perfil-advertencia}
+**Advertencia metodológica.** Esta serie describe la ley media del mineral tratado **en Chile**, por proceso y promedio nacional; no corresponde a la ley de cada empresa ni a un promedio mundial. Falta incorporar esas dos series para completar la ficha. Unidad: porcentaje de cobre en mineral; fuente: COCHILCO, Anuario 2018, Tabla 48.
+:::
 
 ### 3. Posición en la curva mundial de costos
 
