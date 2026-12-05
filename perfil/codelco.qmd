@@ -1,0 +1,14 @@
+---
+title: "Codelco · Perfil minero"
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+source("../R/presentacion_perfil.R")
+empresa_id <- "codelco"
+```
+
+{{< include _contenido.qmd >}}
