@@ -11,7 +11,10 @@
   },
   "quarto": {
     "version": "1.11.9",
-    "engines": ["knitr", "markdown"]
+    "engines": [
+      "knitr",
+      "markdown"
+    ]
   },
   "packages": {
     "Matrix": {
@@ -2517,7 +2520,7 @@
       "checksum": "ac0647e3b0bf122ad34ef1bcc2892257"
     },
     "perfil/_contenido.qmd": {
-      "checksum": "34e9da351ce71be3ed2ffb2a88e37947"
+      "checksum": "36777860d21cd0ae6a88f6b23209e69c"
     },
     "perfil/anglo-sur.qmd": {
       "checksum": "0848047a196d09fed8791cfa232bf96f"
@@ -2544,7 +2547,7 @@
       "checksum": "19c880701caa06ccf745899861cacfbd"
     },
     "R/presentacion_perfil.R": {
-      "checksum": "64216ec1887b426cdf7094cddf4700e8"
+      "checksum": "7182a4f2ccb7f378ca5835c6d0481ad3"
     },
     "README.md": {
       "checksum": "408e7c764a1b20807c6ef1672fcfe610"
