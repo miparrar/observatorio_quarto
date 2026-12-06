@@ -38,7 +38,7 @@ stopifnot(
 )
 
 paleta <- c("#BC5F33", "#1D6A96", "#8B6B45", "#7E6C93", "#477D69", "#AD7E35")
-presenta_serie <- function(df, columnas, titulo, unidad, etiquetas = NULL, porcentaje = FALSE) {
+presenta_serie <- function(df, columnas, titulo, unidad, etiquetas = NULL, porcentaje = FALSE, valores_en_porcentaje = FALSE) {
   presentes <- intersect(columnas, names(df))
   if (!length(presentes) || !nrow(df)) {
     return(knitr::asis_output("*Sin serie disponible para esta empresa.*"))
@@ -71,9 +71,9 @@ presenta_serie <- function(df, columnas, titulo, unidad, etiquetas = NULL, porce
     highcharter::hc_title(text = titulo) |>
     highcharter::hc_xAxis(title = list(text = NULL), allowDecimals = FALSE) |>
     highcharter::hc_yAxis(title = list(text = unidad),
-                          labels = if (porcentaje) list(format = "{value}%") else list()) |>
+                          labels = if (porcentaje || valores_en_porcentaje) list(format = "{value}%") else list()) |>
     highcharter::hc_tooltip(shared = TRUE, valueDecimals = 2,
-                            valueSuffix = if (porcentaje) "%" else "") |>
+                            valueSuffix = if (porcentaje || valores_en_porcentaje) "%" else "") |>
     highcharter::hc_legend(align = "center", verticalAlign = "bottom") |>
     highcharter::hc_exporting(enabled = TRUE)
 }
@@ -146,6 +146,7 @@ grafico_ley_chile <- function() {
       concentradora = "Concentradora",
       lixiviacion_heap = "Lixiviación en pilas",
       lixiviacion_dump_rom = "Lixiviación ROM/dump"
-    )
+    ),
+    valores_en_porcentaje = TRUE
   )
 }
