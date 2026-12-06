@@ -38,17 +38,12 @@ Los dos primeros gráficos reúnen los indicadores actualmente disponibles. Se p
 ### 1. Participación relativa en la producción mundial
 
 ```{r}
-presenta_serie(
-  produccion_mundial,
-  "participacion_chile",
-  "Chile en la producción mundial",
-  "Porcentaje (%)",
-  porcentaje = TRUE
-)
+grafico_participacion_mundial(empresa_id)
 ```
 
 ::: {.perfil-advertencia}
-**Cobertura: Chile, 1950–2023.** Participación nacional en la producción mundial de cobre de mina. Fuente: serie histórica COCHILCO / World Metal Statistics. Falta desagregar los demás países en grupos clásicos dominantes, clásicos y emergentes; no es la participación de la empresa seleccionada.
+**Cobertura: años comunes hasta 2023.** Se muestran la participación de Chile y de la empresa seleccionada en la producción mundial de cobre de mina. Ambas series utilizan la producción mundial como denominador. Mundo y Chile: COCHILCO / World Metal Statistics; empresa: COCHILCO. Falta aún la desagregación por grupos de países.
+
 :::
 
 :::
