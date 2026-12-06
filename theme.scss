@@ -374,3 +374,29 @@ main.content h3 {
   main.content .highchart { min-width: 0; }
   .perfil-navegacion { font-size: .82rem; }
 }
+
+// Primer módulo: dos gráficos alineados y apilados en pantallas estrechas.
+.perfil-graficos-pareados {
+  align-items: start;
+  column-gap: 1.5rem;
+  margin-top: 1.4rem;
+}
+.perfil-graficos-pareados > .column {
+  min-width: 0;
+}
+.perfil-graficos-pareados h3 {
+  margin-top: 0.7rem;
+  min-height: 3.2rem;
+}
+@media (max-width: 900px) {
+  .perfil-graficos-pareados {
+    display: block;
+  }
+  .perfil-graficos-pareados > .column {
+    width: 100% !important;
+    margin-bottom: 2rem;
+  }
+  .perfil-graficos-pareados h3 {
+    min-height: 0;
+  }
+}
