@@ -30,7 +30,7 @@ grafico_propiedad(empresa_id)
 
 ## 0. Caracterización y posición en el mercado mundial
 
-Los dos primeros gráficos reúnen los indicadores actualmente disponibles. Se presentan lado a lado para comparar la posición productiva de Chile y las condiciones naturales de producción, sin confundir los niveles nacional y empresarial.
+Los dos primeros gráficos se presentan lado a lado; debajo se muestra cómo cambia año a año la participación mundial de Chile y la empresa seleccionada.
 
 ::: {.columns .perfil-graficos-pareados}
 ::: {.column width="50%"}
@@ -60,6 +60,16 @@ grafico_ley_chile()
 :::
 
 :::
+:::
+
+### Evolución de la participación mundial de Chile y la empresa
+
+```{r}
+grafico_variacion_participacion_mundial(empresa_id)
+```
+
+::: {.perfil-advertencia}
+**Lectura:** cada valor es la diferencia entre la participación del año y la del año anterior, en **puntos porcentuales (pp)**. Un resultado positivo indica que aumentó la cuota mundial; uno negativo, que disminuyó. No mide la tasa de crecimiento de las toneladas producidas. Los años no consecutivos no se comparan.
 :::
 
 ### 3. Posición en la curva mundial de costos
