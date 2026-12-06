@@ -35,7 +35,7 @@ grafico_propiedad(empresa_id)
 Falta la clasificación de la producción mundial por grupos de países. Como contexto se presenta **la participación chilena ya calculada en la hoja histórica**, que no sustituye el gráfico solicitado.
 
 ```{r}
-presenta_serie(produccion_mundial, "participacion_chile", "Participación chilena en el mundo", "Fracción (0–1)")
+presenta_serie(produccion_mundial, "participacion_chile", "Participación chilena en el mundo", "Porcentaje (%)", porcentaje = TRUE)
 ```
 
 ::: {.perfil-advertencia}
@@ -63,7 +63,7 @@ Pendiente C1 por empresa y la referencia de 405 minas indicada por la investigac
 ### 4. Tasa de ganancia bruta y referencia normal
 
 ```{r}
-presenta_serie(fin, c("tg_bruta", "tg_industrial"), "Tasas de ganancia disponibles", "Razón", c(tg_bruta = "Bruta", tg_industrial = "Industrial de referencia"))
+presenta_serie(fin, c("tg_bruta", "tg_industrial"), "Tasas de ganancia disponibles", "Porcentaje (%)", c(tg_bruta = "Bruta", tg_industrial = "Industrial de referencia"), porcentaje = TRUE)
 ```
 
 ::: {.perfil-advertencia}
