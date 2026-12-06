@@ -126,6 +126,27 @@ grafico_participacion_mundial <- function(empresa) {
   )
 }
 
+# Variación interanual de la cuota mundial, en puntos porcentuales.
+# Los saltos entre años no consecutivos se mantienen como NA.
+variacion_participacion_mundial <- function(empresa) {
+  participacion_mundial_empresa(empresa) |>
+    arrange(anio) |>
+    mutate(
+      Chile = if_else(anio - lag(anio) == 1L, Chile - lag(Chile), NA_real_),
+      Empresa = if_else(anio - lag(anio) == 1L, Empresa - lag(Empresa), NA_real_)
+    )
+}
+
+grafico_variacion_participacion_mundial <- function(empresa) {
+  presenta_serie(
+    variacion_participacion_mundial(empresa),
+    c("Chile", "Empresa"),
+    "Cambio anual en la participación mundial",
+    "Puntos porcentuales (pp)",
+    etiquetas = c(Empresa = nombres[[empresa]])
+  )
+}
+
 # Gráfico físico: compara niveles precalculados; no construye participaciones.
 grafico_produccion <- function(empresa) {
   df <- produccion_empresa(empresa)
