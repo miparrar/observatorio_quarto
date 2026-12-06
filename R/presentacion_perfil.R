@@ -96,6 +96,36 @@ deuda_empresa <- function(empresa) {
   deuda |> filter(.data$empresa == .env$empresa)
 }
 
+# Participación minera mundial de Chile y la empresa, con denominador común.
+participacion_mundial_empresa <- function(empresa) {
+  stopifnot(empresa %in% names(empresas))
+  empresa_fisica <- produccion |>
+    filter(item == empresas[[empresa]]) |>
+    transmute(anio, produccion_empresa = valor)
+
+  produccion_mundial |>
+    inner_join(empresa_fisica, by = "anio") |>
+    filter(!is.na(produccion_mundial), produccion_mundial > 0,
+           !is.na(produccion_chile), !is.na(produccion_empresa)) |>
+    transmute(
+      anio,
+      Chile = 100 * participacion_chile,
+      Empresa = 100 * produccion_empresa / produccion_mundial
+    ) |>
+    arrange(anio)
+}
+
+grafico_participacion_mundial <- function(empresa) {
+  datos <- participacion_mundial_empresa(empresa)
+  presenta_serie(
+    datos, c("Chile", "Empresa"),
+    "Chile y empresa en la producción mundial",
+    "Porcentaje (%)",
+    etiquetas = c(Empresa = nombres[[empresa]]),
+    valores_en_porcentaje = TRUE
+  )
+}
+
 # Gráfico físico: compara niveles precalculados; no construye participaciones.
 grafico_produccion <- function(empresa) {
   df <- produccion_empresa(empresa)
