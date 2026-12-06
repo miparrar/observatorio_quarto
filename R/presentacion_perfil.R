@@ -38,7 +38,7 @@ stopifnot(
 )
 
 paleta <- c("#BC5F33", "#1D6A96", "#8B6B45", "#7E6C93", "#477D69", "#AD7E35")
-presenta_serie <- function(df, columnas, titulo, unidad, etiquetas = NULL) {
+presenta_serie <- function(df, columnas, titulo, unidad, etiquetas = NULL, porcentaje = FALSE) {
   presentes <- intersect(columnas, names(df))
   if (!length(presentes) || !nrow(df)) {
     return(knitr::asis_output("*Sin serie disponible para esta empresa.*"))
@@ -55,6 +55,11 @@ presenta_serie <- function(df, columnas, titulo, unidad, etiquetas = NULL) {
   largo <- largo |>
     tidyr::complete(indicador, anio = seq(min(anio), max(anio))) |>
     arrange(indicador, anio)
+  if (porcentaje) {
+    # Las tasas y participaciones llegan como fracciones (0–1) desde la fuente.
+    # Transformación exclusiva de presentación: los CSV no se modifican.
+    largo <- largo |> mutate(valor = valor * 100)
+  }
   if (!is.null(etiquetas)) {
     largo <- largo |> mutate(indicador = recode(indicador, !!!etiquetas))
   }
@@ -65,8 +70,10 @@ presenta_serie <- function(df, columnas, titulo, unidad, etiquetas = NULL) {
     highcharter::hc_plotOptions(line = list(connectNulls = FALSE, marker = list(enabled = FALSE))) |>
     highcharter::hc_title(text = titulo) |>
     highcharter::hc_xAxis(title = list(text = NULL), allowDecimals = FALSE) |>
-    highcharter::hc_yAxis(title = list(text = unidad)) |>
-    highcharter::hc_tooltip(shared = TRUE, valueDecimals = 2) |>
+    highcharter::hc_yAxis(title = list(text = unidad),
+                          labels = if (porcentaje) list(format = "{value}%") else list()) |>
+    highcharter::hc_tooltip(shared = TRUE, valueDecimals = 2,
+                            valueSuffix = if (porcentaje) "%" else "") |>
     highcharter::hc_legend(align = "center", verticalAlign = "bottom") |>
     highcharter::hc_exporting(enabled = TRUE)
 }
