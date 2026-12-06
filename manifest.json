@@ -2520,7 +2520,7 @@
       "checksum": "ac0647e3b0bf122ad34ef1bcc2892257"
     },
     "perfil/_contenido.qmd": {
-      "checksum": "36777860d21cd0ae6a88f6b23209e69c"
+      "checksum": "fffec0b58c6ff2df48853d2a1484a221"
     },
     "perfil/anglo-sur.qmd": {
       "checksum": "0848047a196d09fed8791cfa232bf96f"
@@ -2556,7 +2556,7 @@
       "checksum": "c9f1b2d8fe23daa999040fe87798f01d"
     },
     "theme.scss": {
-      "checksum": "0425a400ffc5c314f5c0f0ec831d5449"
+      "checksum": "535f3ba4e86c068da387b970f8d31959"
     }
   },
   "users": null
