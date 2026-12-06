@@ -30,28 +30,41 @@ grafico_propiedad(empresa_id)
 
 ## 0. Caracterización y posición en el mercado mundial
 
+Los dos primeros gráficos reúnen los indicadores actualmente disponibles. Se presentan lado a lado para comparar la posición productiva de Chile y las condiciones naturales de producción, sin confundir los niveles nacional y empresarial.
+
+::: {.columns .perfil-graficos-pareados}
+::: {.column width="50%"}
+
 ### 1. Participación relativa en la producción mundial
 
-Falta la clasificación de la producción mundial por grupos de países. Como contexto se presenta **la participación chilena ya calculada en la hoja histórica**, que no sustituye el gráfico solicitado.
-
 ```{r}
-presenta_serie(produccion_mundial, "participacion_chile", "Participación chilena en el mundo", "Porcentaje (%)", porcentaje = TRUE)
+presenta_serie(
+  produccion_mundial,
+  "participacion_chile",
+  "Chile en la producción mundial",
+  "Porcentaje (%)",
+  porcentaje = TRUE
+)
 ```
 
 ::: {.perfil-advertencia}
-**Fuente:** planilla histórica COCHILCO / World Metal Statistics disponible en Google Drive (1950–2023). No existe aquí ranking de países o empresas.
+**Cobertura: Chile, 1950–2023.** Participación nacional en la producción mundial de cobre de mina. Fuente: serie histórica COCHILCO / World Metal Statistics. Falta desagregar los demás países en grupos clásicos dominantes, clásicos y emergentes; no es la participación de la empresa seleccionada.
 :::
 
-### 2. Ley promedio mundial, nacional y por empresa
+:::
+::: {.column width="50%"}
 
-La serie **nacional por tipo de proceso** está disponible en la tabla 48 del Anuario 2018 de COCHILCO (2009–2018). Se presenta a continuación:
+### 2. Ley promedio mundial, nacional y por empresa
 
 ```{r}
 grafico_ley_chile()
 ```
 
 ::: {.perfil-advertencia}
-**Advertencia metodológica.** Esta serie describe la ley media del mineral tratado **en Chile**, por proceso y promedio nacional; no corresponde a la ley de cada empresa ni a un promedio mundial. Falta incorporar esas dos series para completar la ficha. Unidad: porcentaje de cobre en mineral; fuente: COCHILCO, Anuario 2018, Tabla 48.
+**Cobertura: Chile, 2009–2018.** Ley del mineral tratado, promedio nacional y tipos de proceso. Fuente: COCHILCO, Anuario 2018, tabla 48. Aún faltan las series mundial y de la empresa seleccionada; no deben inferirse de los promedios nacionales.
+:::
+
+:::
 :::
 
 ### 3. Posición en la curva mundial de costos
