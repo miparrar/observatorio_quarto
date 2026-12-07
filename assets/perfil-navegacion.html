@@ -1,0 +1,45 @@
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const toc = document.querySelector("body.perfil-empresa #TOC");
+  const main = document.querySelector("main.content");
+  const title = document.querySelector("h1.title");
+  if (!toc || !main || !title) return;
+
+  const label = document.createElement("p");
+  label.className = "perfil-indice-titulo";
+  label.textContent = title.textContent;
+  toc.prepend(label);
+
+  const footer = document.createElement("div");
+  footer.className = "perfil-lectura";
+  footer.innerHTML = '<div class="perfil-avance"><progress max="100" value="0" aria-label="Avance de lectura"></progress><span aria-hidden="true">00%</span></div><p class="perfil-tiempo"></p>';
+  toc.append(footer);
+
+  const text = Array.from(main.querySelectorAll("p, h2, h3, li"))
+    .filter(node => !node.closest(".cell, .perfil-navegacion"))
+    .map(node => node.textContent).join(" ");
+  const minutes = Math.max(1, Math.ceil(text.trim().split(/\s+/).length / 200));
+  footer.querySelector(".perfil-tiempo").textContent = `${minutes} min de lectura`;
+
+  const progress = footer.querySelector("progress");
+  const value = footer.querySelector(".perfil-avance span");
+  let pending = false;
+  const update = () => {
+    const start = window.scrollY + main.getBoundingClientRect().top;
+    const distance = Math.max(1, main.offsetHeight - window.innerHeight);
+    const percent = Math.round(Math.min(1, Math.max(0, (window.scrollY - start) / distance)) * 100);
+    progress.value = percent;
+    value.textContent = `${String(percent).padStart(2, "0")}%`;
+    pending = false;
+  };
+  const scheduleUpdate = () => {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(update);
+  };
+  window.addEventListener("scroll", scheduleUpdate, { passive: true });
+  window.addEventListener("resize", scheduleUpdate);
+  window.addEventListener("load", scheduleUpdate);
+  update();
+});
+</script>

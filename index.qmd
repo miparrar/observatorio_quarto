@@ -212,7 +212,7 @@ Minero
 ::: {.veta}
 :::
 
-[Comenzar](app/?tab=perfil){.btn-comenzar}
+[Comenzar](perfil/){.btn-comenzar}
 :::
 
 <svg class="mountains" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">

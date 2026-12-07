@@ -2453,14 +2453,119 @@
     }
   },
   "files": {
+    "R/ficha_perfil.R": {
+      "checksum": "c34d44e6ec006c1303f25b79b97bf093"
+    },
+    "R/estilo_graficos.R": {
+      "checksum": "3654dd63f4d3cdd8f5e9e9d4288ba80e"
+    },
+    "R/renta_tierra.R": {
+      "checksum": "acd91eba406aeae8a37675fec5f2b942"
+    },
+    "R/series_financieras.R": {
+      "checksum": "15fac23a59a645cb37cefe5dfde25e68"
+    },
+    "tests/validacion_series_financieras.R": {
+      "checksum": "23958a9d36c0cb5b73a9170256f04538"
+    },
+    "tests/validacion_ganancia_normal.R": {
+      "checksum": "088dd2635ec2fd8372257f69b843619f"
+    },
+    "data/cochilco/produccion_empresas_2000_2025.csv": {
+      "checksum": "d6031802408474a302df2e4f619d6360"
+    },
+    "data/cochilco/ley_mineral_2000_2025.csv": {
+      "checksum": "8f93179c018d1125aeaf2d72879a37e2"
+    },
+    "data/cochilco/inversion_empresa_2001_2025.csv": {
+      "checksum": "9091d4e101a64fb2d74c266fb0140769"
+    },
+    "data/cochilco/productividad_empresa_2005_2025.csv": {
+      "checksum": "5b7e365c38324b784939b164af58719f"
+    },
+    "data/referencias/extraccion_tg_industrial.json": {
+      "checksum": "2adbb0301ae5946d5b064ba42170ef13"
+    },
+    "data/referencias/tg_industrial_1999_2024.csv": {
+      "checksum": "7a9a14f3fe221253e05cd897e4a410aa"
+    },
+    "data_raw/referencias/fuente_tg_industrial.json": {
+      "checksum": "3aee0b9db62dff167da8eb99068fac0d"
+    },
+    "data_raw/referencias/TG Codelco.xlsx": {
+      "checksum": "1855265b6ff6e85827cc178df401a1eb"
+    },
+    "tests/validacion_tg_industrial.R": {
+      "checksum": "83760a2f2db5e4c0c237e5b24e860b06"
+    },
+    "tests/test_tg_industrial.py": {
+      "checksum": "39c1aaaba7112bac21c32745b402edfd"
+    },
+    "scripts/extrae_tg_industrial.py": {
+      "checksum": "3b631ef767267da9982c41ee15688dc8"
+    },
+    "R/tg_industrial.R": {
+      "checksum": "c38eb926ddc9b0e2ef7db4456491b463"
+    },
+    "data/cochilco/precio_cobre_anual_2000_2025.csv": {
+      "checksum": "1067e22ab91ab0cbd1898fa27ed9ef8c"
+    },
+    "tests/validacion_precio_tg.R": {
+      "checksum": "d28d16f440b4c4c2f6f954821fce3a3f"
+    },
+    "R/precio_tg.R": {
+      "checksum": "1318a748495e434760a93f366562e692"
+    },
+    "data/cochilco/costo_unitario_empresa_2005_2025.csv": {
+      "checksum": "0840123b48df95a8d5ba6cb2d57af4ba"
+    },
+    "R/costo_unitario.R": {
+      "checksum": "c13d6fcd946492e0a28e4b7f34682d72"
+    },
+    "data/cochilco/extraccion_anuario_2000_2025.json": {
+      "checksum": "3ebbeed8a192f434410a77c2e2e19762"
+    },
+    "data/cochilco/produccion_faenas_2000_2025.csv": {
+      "checksum": "b4671401592f2066265f9b10f9dd1646"
+    },
+    "data/cochilco/produccion_mundial_chile_2000_2025.csv": {
+      "checksum": "9d8336fa9712c89c14c33f0ff7abe4a0"
+    },
+    "scripts/extrae_cochilco.py": {
+      "checksum": "d8e14656d044bc39d0ee6b55da2e63c5"
+    },
+    "tests/test_extraccion_cochilco.py": {
+      "checksum": "09474d6bf526177ae42aa5b685464465"
+    },
+    "data_raw/cochilco/fuente_anuario_2000_2025.json": {
+      "checksum": "0361ace5be66d4dba7c6b4ebac00d498"
+    },
+    "data_raw/cochilco/Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx": {
+      "checksum": "dab1669ee1b567353489ceaaac2b8199"
+    },
+    "tests/validacion_produccion_codelco.R": {
+      "checksum": "ccd8b7a7ce2d023e1fd510e199fc0c25"
+    },
+    "perfil/_produccion_codelco.qmd": {
+      "checksum": "745c9d46357244da9d9367269909d670"
+    },
+    "perfil/_produccion_actual.qmd": {
+      "checksum": "6435d341e28da1c8e846e792c8c00cb4"
+    },
+    "R/produccion_codelco.R": {
+      "checksum": "9ec54f7558841f9ec012d4add1d05408"
+    },
     "_quarto.yml": {
       "checksum": "3366ec0682e55edeb6effe0c4265c52d"
     },
     ".github/workflows/render-perfil.yml": {
-      "checksum": "072520d4d525ab0cee47d1ad68cbc4d0"
+      "checksum": "e5c1b31f0f0f9389b19f1e3bd6d51fa7"
     },
     "app/index.qmd": {
       "checksum": "cb008a417f42877d82b07de16f90859b"
+    },
+    "assets/perfil-navegacion.html": {
+      "checksum": "571a9f9f7961ccfa3c7c70b34a1af7ea"
     },
     "assets/brand/observatorio-logo.svg": {
       "checksum": "fbd0a853dab6b571e60f153a907fed5b"
@@ -2508,34 +2613,34 @@
       "checksum": "680839ab660b4959677e9a090f7ca7ed"
     },
     "data/README.md": {
-      "checksum": "06060d5169170d8482cee0657e169b60"
+      "checksum": "b0f394c6e7c513f34784149f23e3e1d1"
     },
     "docs/correspondencia-graficos.md": {
-      "checksum": "688d77e167f10ea4902248e04a8b7b7c"
+      "checksum": "fd518e1055be99a3292434ca486e9189"
     },
     "index.qmd": {
-      "checksum": "94e3bef36d985b26df95f10c3e141cca"
+      "checksum": "a15965c28fec94a18702f2bbbeccd628"
     },
     "metodologia/index.qmd": {
       "checksum": "ac0647e3b0bf122ad34ef1bcc2892257"
     },
     "perfil/_contenido.qmd": {
-      "checksum": "d29453ebeb57b6dae178f57ecb8c2ef3"
+      "checksum": "9d25331d02030e53788614f1c548ddbd"
     },
     "perfil/anglo-sur.qmd": {
-      "checksum": "0848047a196d09fed8791cfa232bf96f"
+      "checksum": "6f0b39f52ee60a595133731e78540035"
     },
     "perfil/codelco.qmd": {
-      "checksum": "6054b91b63345b49bda8c5e98a6f5c7a"
+      "checksum": "8aad7156e91e51d19f68871e390a2990"
     },
     "perfil/collahuasi.qmd": {
-      "checksum": "70a7932db4135ea2719d42cd5d0f043a"
+      "checksum": "c7ca93b65a0dd329631d768049a621cd"
     },
     "perfil/escondida.qmd": {
-      "checksum": "c7c883a2448092bf139adc0bf26ecf60"
+      "checksum": "8ce4330f360d9ffaa821bc514721f6c7"
     },
     "perfil/index.qmd": {
-      "checksum": "2122dea82888ccf47e9af26b86260808"
+      "checksum": "e7da37b6416e7400a6290fbf5c09e229"
     },
     "quienes-somos.qmd": {
       "checksum": "960c6c05af74dfd69ede76f6ecdce197"
@@ -2547,16 +2652,16 @@
       "checksum": "19c880701caa06ccf745899861cacfbd"
     },
     "R/presentacion_perfil.R": {
-      "checksum": "f72d9a8a2b799b89dd1fb548c760adec"
+      "checksum": "464c51ddadc579928fddcc475982c802"
     },
     "README.md": {
-      "checksum": "408e7c764a1b20807c6ef1672fcfe610"
+      "checksum": "d1ed18b7393c728ad33408c0a03b0511"
     },
     "tests/validacion_perfil.R": {
-      "checksum": "c9f1b2d8fe23daa999040fe87798f01d"
+      "checksum": "e90b6e4f8d791757c4f88dedb3edc4a1"
     },
     "theme.scss": {
-      "checksum": "535f3ba4e86c068da387b970f8d31959"
+      "checksum": "450a97d66fb917177d82207ec9629f84"
     }
   },
   "users": null

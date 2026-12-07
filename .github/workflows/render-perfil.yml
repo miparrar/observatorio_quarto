@@ -30,7 +30,15 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
       - name: Validar fuentes y renderizar
         run: |
+          python3 -m unittest discover -s tests -p 'test_*.py'
+          python3 scripts/extrae_cochilco.py --check
+          python3 scripts/extrae_tg_industrial.py --check
           Rscript tests/validacion_perfil.R
+          Rscript tests/validacion_produccion_codelco.R
+          Rscript tests/validacion_precio_tg.R
+          Rscript tests/validacion_tg_industrial.R
+          Rscript tests/validacion_series_financieras.R
+          Rscript tests/validacion_ganancia_normal.R
           quarto render
           test -f _site/perfil/index.html
           test -f _site/perfil/codelco.html

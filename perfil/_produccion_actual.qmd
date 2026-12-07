@@ -1,0 +1,26 @@
+::: {.columns .perfil-graficos-pareados}
+::: {.column width="50%"}
+
+### Participación relativa en la producción mundial
+
+```{r}
+grafico_participacion_mundial(empresa_id)
+```
+
+:::
+::: {.column width="50%"}
+
+### Ley del mineral en Chile
+
+```{r}
+grafico_ley_chile()
+```
+
+:::
+:::
+
+### Evolución de la participación mundial
+
+```{r}
+grafico_variacion_participacion_mundial(empresa_id)
+```

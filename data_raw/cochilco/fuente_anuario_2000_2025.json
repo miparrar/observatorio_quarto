@@ -1,0 +1,84 @@
+{
+  "titulo": "Base de Datos del Anuario de Estadísticas COCHILCO 2000–2025",
+  "organismo": "Comisión Chilena del Cobre (COCHILCO)",
+  "archivo": "Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx",
+  "fuente_canonica": true,
+  "fecha_incorporacion": "2026-12-06",
+  "procedencia_local": "/home/mpr/Downloads/Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx",
+  "url_descarga": null,
+  "cobertura_declarada": {
+    "desde": 2000,
+    "hasta": 2025
+  },
+  "numero_hojas": 112,
+  "tamano_bytes": 911313,
+  "sha256": "80d620da33f59f5913802b9eea924fd895c6e4f4534103afad7107e8c26c1b45",
+  "integridad": "Copia binaria idéntica al archivo de Descargas; sin editar ni recalcular celdas.",
+  "alcance": "Fuente canónica para las series COCHILCO contenidas en esta edición. La extracción de las tablas 8.1 y 2.3 alimenta los gráficos de producción de Codelco; la tabla 2.5 alimenta el índice de costo total unitario real por empresa. Las demás series y perfiles conservan sus versiones anteriores hasta su migración.",
+  "tablas_identificadas": [
+    {
+      "hoja": "Tabla 8.1",
+      "contenido": "Producción mundial de cobre de mina",
+      "unidad": "Miles de TM de fino",
+      "fuentes_declaradas": "WBMS para todos los países excepto Chile; COCHILCO para Chile"
+    },
+    {
+      "hoja": "Tabla 2.3",
+      "contenido": "Producción chilena de cobre por faena",
+      "unidad": "Miles de TM de cobre fino",
+      "nota_codelco": "Producción propia de sus divisiones; excluye participaciones en El Abra, Anglo American Sur y Quebrada Blanca."
+    },
+    {
+      "hoja": "Tabla 2.4",
+      "contenido": "Ley promedio del mineral de cobre procesado en Chile, por tipo de proceso"
+    },
+    {
+      "hoja": "Tabla 2.5",
+      "contenido": "Índice de costos totales unitarios de cobre en Chile para empresas GMP-10 y Codelco",
+      "unidad": "Índice, base real 2005 = 100",
+      "cobertura": "2005–2025",
+      "fuentes_declaradas": "COCHILCO, sobre memorias e informes anuales de las empresas; deflactor PPI All Commodities (EE.UU.)",
+      "nota_ceros": "Los agregados GMP-10 y GMP-10 + Codelco vienen en 0 para 2019–2022; se conserva el valor publicado y el índice se trata como faltante."
+    },
+    {
+      "hoja": "Tabla 8.21",
+      "contenido": "Precio del cobre refinado y de otros metales",
+      "serie_extraida": "BML: promedio anual, fila 12",
+      "unidad": "Centavos de dólar por libra",
+      "fuente_declarada": "COCHILCO, a partir de London Metal Exchange; cobre Grado A, precio contado de cierre."
+    }
+  ],
+  "reglas_extraccion": [
+    "Leer siempre esta copia en data_raw; no depender de la carpeta Descargas.",
+    "Conservar el Excel sin modificaciones; escribir tablas derivadas en data/cochilco.",
+    "Registrar hoja, celdas, unidades, cobertura y notas de cada extracción.",
+    "Preservar faltantes y ceros informados; no interpolar.",
+    "Actualizar coherentemente el período cubierto por esta edición; no añadir solo años finales a otra versión sin conciliar las series.",
+    "Documentar por separado cualquier empalme con series anteriores a 2000."
+  ],
+  "extraccion_produccion": {
+    "script": "scripts/extrae_cochilco.py",
+    "informe": "data/cochilco/extraccion_anuario_2000_2025.json",
+    "derivados": [
+      "data/cochilco/produccion_mundial_chile_2000_2025.csv",
+      "data/cochilco/produccion_faenas_2000_2025.csv"
+    ],
+    "perfil_actualizado": "Codelco",
+    "cobertura": [
+      2000,
+      2025
+    ]
+  },
+  "extraccion_precio": {
+    "script": "scripts/extrae_cochilco.py",
+    "derivado": "data/cochilco/precio_cobre_anual_2000_2025.csv",
+    "hoja": "Tabla 8.21",
+    "celdas": "B12:AA12",
+    "cobertura": [
+      2000,
+      2025
+    ],
+    "serie": "bml_c_us_lb",
+    "unidad": "cUS$/lb"
+  }
+}

@@ -1,230 +1,173 @@
-<!-- Fragmento compartido por los perfiles. No ejecuta cálculos económicos. -->
 ::: {.perfil-navegacion}
 [Codelco](codelco.qmd) · [Escondida](escondida.qmd) · [Collahuasi](collahuasi.qmd) · [Anglo American Sur](anglo-sur.qmd) · [Índice](index.qmd)
 :::
 
 ```{r}
+#| results: asis
+ficha_perfil(empresa_id)
+```
+
+```{r}
 fin <- serie_empresa(empresa_id)
 deu <- deuda_empresa(empresa_id)
-observaciones_prod <- produccion |> filter(item == empresas[[empresa_id]]) |> arrange(desc(anio))
-anio_fisico <- if (nrow(observaciones_prod)) observaciones_prod$anio[[1]] else NA_integer_
-valor_fisico <- if (nrow(observaciones_prod)) observaciones_prod$valor[[1]] else NA_real_
-anio_financiero <- if (nrow(fin)) max(fin$anio, na.rm = TRUE) else NA_integer_
 ```
 
-::: {.perfil-ficha}
-**Perfil** · `r nombres[[empresa_id]]`
-
-**Producción reciente:** `r if (is.na(valor_fisico)) 'Sin dato' else paste(format(round(valor_fisico, 1), big.mark = '.', decimal.mark = ','), 'miles TM')` (`r anio_fisico`, COCHILCO).  **Cobertura financiera:** hasta `r anio_financiero` (Harvard).
-
-Los datos del panel corresponden a los últimos años disponibles de **cada fuente**, no necesariamente a un mismo ejercicio. La propiedad describe el último perfil documentado en el repositorio de procesamiento y no es una serie temporal.
-:::
+## 1. Caracterización y posición en el mercado mundial
 
 ```{r}
-grafico_propiedad(empresa_id)
+#| results: asis
+cat(knitr::knit_child("_produccion_codelco.qmd", quiet = TRUE), sep = "\n")
 ```
 
-::: {.perfil-advertencia}
-**Fuente de propiedad:** `src/empresas.yaml` del repositorio `observatorio_minero`. No consta un año de vigencia homogéneo; esta composición no debe interpretarse como una serie histórica.
-:::
-
-## 0. Caracterización y posición en el mercado mundial
-
-Los dos primeros gráficos se presentan lado a lado; debajo se muestra cómo cambia año a año la participación mundial de Chile y la empresa seleccionada.
-
-::: {.columns .perfil-graficos-pareados}
-::: {.column width="50%"}
-
-### 1. Participación relativa en la producción mundial
+### Costos unitarios reales
 
 ```{r}
-grafico_participacion_mundial(empresa_id)
+grafico_costo_unitario(empresa_id)
 ```
-
-::: {.perfil-advertencia}
-**Cobertura: años comunes hasta 2023.** Se muestran la participación de Chile y de la empresa seleccionada en la producción mundial de cobre de mina. Ambas series utilizan la producción mundial como denominador. Mundo y Chile: COCHILCO / World Metal Statistics; empresa: COCHILCO. Falta aún la desagregación por grupos de países.
-
-:::
-
-:::
-::: {.column width="50%"}
-
-### 2. Ley promedio mundial, nacional y por empresa
 
 ```{r}
-grafico_ley_chile()
+tabla_costo_unitario(empresa_id)
 ```
 
-::: {.perfil-advertencia}
-**Cobertura: Chile, 2009–2018.** Ley del mineral tratado, promedio nacional y tipos de proceso. Fuente: COCHILCO, Anuario 2018, tabla 48. Aún faltan las series mundial y de la empresa seleccionada; no deben inferirse de los promedios nacionales.
-:::
+## 2. Valorización del capital individual
 
-:::
-:::
-
-### Evolución de la participación mundial de Chile y la empresa
+### Tasa de ganancia y referencia industrial
 
 ```{r}
-grafico_variacion_participacion_mundial(empresa_id)
+grafico_tasas_ganancia(empresa_id)
 ```
 
-::: {.perfil-advertencia}
-**Lectura:** cada valor es la diferencia entre la participación del año y la del año anterior, en **puntos porcentuales (pp)**. Un resultado positivo indica que aumentó la cuota mundial; uno negativo, que disminuyó. No mide la tasa de crecimiento de las toneladas producidas. Los años no consecutivos no se comparan.
-:::
-
-### 3. Posición en la curva mundial de costos
-
-Pendiente C1 por empresa y la referencia de 405 minas indicada por la investigación.
-
-## 1. Valorización del capital individual
-
-### 4. Tasa de ganancia bruta y referencia normal
+### Precio del cobre y rentabilidad
 
 ```{r}
-presenta_serie(fin, c("tg_bruta", "tg_industrial"), "Tasas de ganancia disponibles", "Porcentaje (%)", c(tg_bruta = "Bruta", tg_industrial = "Industrial de referencia"), porcentaje = TRUE)
+grafico_precio_tg(empresa_id)
 ```
 
-::: {.perfil-advertencia}
-**Advertencia metodológica.** La serie `tg_industrial` es la referencia disponible en Harvard; antes de llamarla tasa normal no minera debe confirmarse su correspondencia con los anexos D y E.
-:::
+## 3. Renta de la tierra
 
-### 5. Precio de realización y tasa de ganancia
-
-No consta el precio de realización por empresa ni el índice precalculado de ambas series. Se presenta únicamente el precio nominal BML como contexto.
+### Ganancia bruta y ganancia normal imputada
 
 ```{r}
-presenta_serie(precio |> filter(serie == "bml_c_us_lb") |> select(anio, valor), "valor", "Precio nominal BML (contexto)", "Centavos de USD/libra")
+grafico_ganancia_normal(empresa_id)
 ```
 
-::: {.perfil-advertencia}
-**Advertencia metodológica.** El precio BML de COCHILCO no es el precio de realización de cada empresa; este gráfico es contextual y no sustituye la ficha 5.
-:::
+<details class="perfil-notas">
+<summary>Masa de renta en dólares constantes</summary>
 
-## 2. Renta de la tierra
+Pendiente la serie en dólares constantes y la agregación sectorial precalculada.
 
-### 6. Ganancia bruta, ganancia normal y brecha
+</details>
 
-Solo están disponibles ganancia bruta y renta de la tierra precalculada. Falta la ganancia normal imputada como serie explícita.
+## 4. Determinaciones físicas
 
-```{r}
-presenta_serie(fin, c("ganancia_bruta", "renta_tierra"), "Ganancia bruta y renta precalculada", "Miles de USD", c(ganancia_bruta = "Ganancia bruta", renta_tierra = "Renta de la tierra"))
-```
+<details class="perfil-notas">
+<summary>Índices de precio, producción, ley, costo y capital</summary>
 
-::: {.perfil-advertencia}
-**Advertencia metodológica.** El gráfico no representa todavía la ganancia normal ni la brecha con columnas previstas en la ficha.
-:::
+Pendientes los cinco índices precalculados con base común.
 
-### 7. Masa de renta en dólares constantes
+</details>
 
-La serie Harvard `renta_tierra` no está deflactada en el archivo incorporado; falta la versión en dólares constantes y la agregación sectorial precalculada.
-
-## 3. Determinaciones físicas
-
-### 8. Índices de precio, producción, ley, costo y capital
-
-Las fuentes incorporadas tienen niveles de precio y producción; faltan los cinco índices precalculados con base común.
-
-### 9. Producción física comparada
+### Producción física comparada
 
 ```{r}
 grafico_produccion(empresa_id)
 ```
 
 ```{r}
-grafico_mundo_chile()
+grafico_mundo_chile(empresa_id)
 ```
 
-::: {.perfil-advertencia}
-**Advertencia metodológica.** Empresa y Chile proceden de COCHILCO (hasta 2025); el total mundial y la serie histórica de Chile proceden de World Metal Statistics en la planilla del proyecto (hasta 2023). Se muestran en gráficos separados para no confundir escalas ni coberturas temporales; unidad: miles de toneladas de cobre fino.
-:::
+<details class="perfil-notas">
+<summary>Costo C1 por empresa</summary>
 
-### 10. Costo C1 por empresa
+Pendientes los valores publicados de C1 o su serie de imputación.
 
-Faltan los valores publicados de C1 o su serie de imputación ya calculada.
+</details>
 
-### 11. Productividad del trabajo
+### Productividad del trabajo propio
 
-Faltan los cocientes precalculados con trabajadores propios y con propios más contratistas de operación.
+```{r}
+presenta_serie(datos_productividad(empresa_id), "indice", "Productividad del trabajo propio", "Índice (2005 = 100)", c(indice = "Productividad"))
+```
 
-## 4. Anatomía del capital adelantado
+## 5. Anatomía del capital adelantado
 
-### 12. Composición del capital adelantado
+### Composición del capital adelantado
 
 ```{r}
 presenta_serie(fin, c("kcfa", "kcca", "kcva"), "Componentes adelantados: niveles", "Miles de USD", c(kcfa = "Fijo", kcca = "Circulante constante", kcva = "Variable"))
 ```
 
-::: {.perfil-advertencia}
-**Advertencia metodológica.** Hay niveles disponibles; faltan las participaciones precalculadas que exige la ficha.
-:::
-
-### 13. Rotación y variación de inventarios
+### Rotación y variación de inventarios
 
 ```{r}
 presenta_serie(fin, "r", "Rotación del circulante", "Veces", c(r = "Rotación"))
 ```
 
-::: {.perfil-advertencia}
-**Advertencia metodológica.** Se presenta únicamente la rotación. La variación de inventarios precalculada aún no está disponible.
-:::
+```{r}
+presenta_serie(datos_inventarios(empresa_id), c("inventarios", "variacion_inventarios"), "Inventarios y variación anual", "Miles de USD", c(inventarios = "Inventarios", variacion_inventarios = "Variación anual"))
+```
 
-### 14. Capital fijo consumido
+### Capital fijo consumido
 
 ```{r}
 presenta_serie(fin, "kfc", "Capital fijo consumido", "Miles de USD", c(kfc = "Depreciación"))
 ```
 
-::: {.perfil-advertencia}
-**Advertencia metodológica.** Según la fuente, `kfc` procede de depreciación contable del ejercicio; revisar los cambios de criterio por empresa y año.
-:::
+## 6. Financiamiento del adelanto
 
-## 5. Financiamiento del adelanto
-
-### 15. Inversión anual, endeudamiento y capitalizaciones
-
-Se presenta la deuda financiera disponible, si existe, sin sustituir la serie de inversión ni el cociente pasivos/activos.
+### Inversión anual
 
 ```{r}
-presenta_serie(deu, c("deuda_financiera", "deuda_total"), "Deuda financiera disponible", "Miles de USD", c(deuda_financiera = "Deuda financiera", deuda_total = "Deuda total"))
+presenta_serie(datos_inversion(empresa_id), "inversion", "Adquisición de activos fijos", "Millones de USD", c(inversion = "Inversión"))
 ```
 
-::: {.perfil-advertencia}
-**Advertencia metodológica.** Para Codelco faltan los aportes extraordinarios estatales. Esta vista no equivale al indicador pasivos/activos exigido.
-:::
-
-## 6. Destino de la ganancia
-
-### 16. Ganancia bruta y curso de apropiación
+### Endeudamiento
 
 ```{r}
-presenta_serie(fin, c("ganancia_bruta", "impuesto_renta", "impuesto_especifico", "impuesto_adicional", "impuestos_codelco", "ley_reservada_cobre", "utilidades_pagadas"), "Conceptos contables disponibles", "Miles de USD", c(ganancia_bruta = "Ganancia bruta", impuesto_renta = "Impuesto a la renta", impuesto_especifico = "Impuesto específico", impuesto_adicional = "Impuesto adicional", impuestos_codelco = "Impuestos Codelco", ley_reservada_cobre = "Ley reservada del cobre", utilidades_pagadas = "Utilidades pagadas"))
+presenta_serie(deu, c("deuda_financiera", "deuda_total"), "Deuda financiera", "Miles de USD", c(deuda_financiera = "Deuda financiera", deuda_total = "Deuda total"))
 ```
 
-::: {.perfil-advertencia}
-**Advertencia metodológica.** Los conceptos disponibles pueden superponerse. No se suman ni se presentan como categorías mutuamente excluyentes del reparto de plusvalía.
-:::
+## 7. Destino de la ganancia
 
-### 17. Tasa efectiva de captación fiscal
+### Ganancia bruta y curso de apropiación
 
-Falta la razón precalculada entre provisión corriente y ganancia bruta.
+```{r}
+presenta_serie(fin, c("ganancia_bruta", "impuesto_renta", "impuesto_especifico", "impuesto_adicional", "impuestos_codelco", "ley_reservada_cobre", "utilidades_pagadas"), "Ganancia bruta y apropiación", "Miles de USD", c(ganancia_bruta = "Ganancia bruta", impuesto_renta = "Impuesto a la renta", impuesto_especifico = "Impuesto específico", impuesto_adicional = "Impuesto adicional", impuestos_codelco = "Impuestos Codelco", ley_reservada_cobre = "Ley reservada del cobre", utilidades_pagadas = "Utilidades pagadas"))
+```
 
-### 18. Impuestos mineros sobre ingresos fiscales
+<details class="perfil-notas">
+<summary>Tasa efectiva de captación fiscal</summary>
 
-Faltan los porcentajes precalculados con fuente DIPRES/COCHILCO.
+Pendiente la razón entre provisión corriente y ganancia bruta.
 
-### 19. Remesas y utilidades al exterior
+</details>
 
-Faltan remesas y dividendos por destino de los flujos, precalculados y comparables.
+<details class="perfil-notas">
+<summary>Impuestos mineros sobre ingresos fiscales</summary>
 
-## 7. Verificación
+Pendientes los porcentajes precalculados con fuente DIPRES/COCHILCO.
 
-### 20. Pruebas de tendencia por subperíodos
+</details>
 
-Faltan los resultados ya calculados de regresiones y Kendall para los subperíodos indicados en el documento.
+<details class="perfil-notas">
+<summary>Remesas y utilidades al exterior</summary>
 
-### 21. Cobertura de datos
+Pendientes las remesas y dividendos por destino de los flujos.
 
-Falta la matriz de cobertura predefinida para series, empresas y años. No se imputan períodos ausentes.
+</details>
 
+## 8. Verificación
 
-*Fuente de las fichas: `serie_graficos_observatorio_minero.txt` (Drive). Valores de series: depósito Harvard y COCHILCO a través de la base del proyecto. No se recalculan indicadores.*
+<details class="perfil-notas">
+<summary>Pruebas de tendencia por subperíodos</summary>
+
+Pendientes las regresiones y pruebas de Kendall por subperíodo.
+
+</details>
+
+### Cobertura de datos
+
+```{r}
+grafico_cobertura(empresa_id)
+```

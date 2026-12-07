@@ -1,0 +1,192 @@
+{
+  "fuente": "data_raw/cochilco/Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx",
+  "sha256_fuente": "80d620da33f59f5913802b9eea924fd895c6e4f4534103afad7107e8c26c1b45",
+  "script": "scripts/extrae_cochilco.py",
+  "desde": 2000,
+  "hasta": 2025,
+  "unidades_publicadas": {
+    "Tabla 2.3": "(Miles de TM de cobre fino) / (kMT copper content)",
+    "Tabla 2.4": "(%)",
+    "Tabla 2.5": "(Base real 2005 = 100) / (Real base 2005 = 100)",
+    "Tabla 2.6": "(Base 2005 = 100) / (Base year 2005 = 100)",
+    "Tabla 5.1": "(Millones de US$ corrientes) / (Millions of current US$)",
+    "Tabla 8.1": "(Miles de TM de fino) / (kMT copper content)",
+    "Tabla 8.21": "Centavos de dólar por libra / US cents per lb"
+  },
+  "derivados": {
+    "produccion_mundial_chile_2000_2025.csv": {
+      "filas": 26,
+      "sha256": "bb9789985f5007cadb4178c27a4842713f004d98c097276758513c5584ed29d6"
+    },
+    "produccion_faenas_2000_2025.csv": {
+      "filas": 962,
+      "sha256": "d0a2f60be891388697410aac9d5a29502d2ae7f4fa8fc7a3bfb31febfef3f257"
+    },
+    "costo_unitario_empresa_2005_2025.csv": {
+      "filas": 273,
+      "sha256": "de9065cadd4258742d30de3ca43412fef057276b75cfdb0a644a26e8962c2110"
+    },
+    "precio_cobre_anual_2000_2025.csv": {
+      "filas": 26,
+      "sha256": "8236ce7706f464227816ba39c2faba5c869b740ed09a54c6690ca4c024c04760"
+    },
+    "produccion_empresas_2000_2025.csv": {
+      "filas": 130,
+      "sha256": "f43cbd3f61ef091db9f8016cf38c53b0791806df555e2446010c4866bbe74c8f"
+    },
+    "ley_mineral_2000_2025.csv": {
+      "filas": 104,
+      "sha256": "046baa3ddd6e927ffb8f10777f5be6ddf17ac6ad00a1859fed65582259950d4f"
+    },
+    "inversion_empresa_2001_2025.csv": {
+      "filas": 100,
+      "sha256": "5a2ea4b54cc84f2c82a6c206aee38b7c972a0f48537d912395ca982e341019b6"
+    },
+    "productividad_empresa_2005_2025.csv": {
+      "filas": 84,
+      "sha256": "8b33dbd834e8f3aadcebcdc27c99027d15262bff980efe0e28ee4f1479cf3354"
+    }
+  },
+  "notas_tabla_8_21": [
+    "(1) LME: Cobre Grado A, precio contado de cierre. / LME: Grade A copper, closing cash price.",
+    "(2) COMEX: Contrato High Grade, precio de cierre de la primera posición. / COMEX: High Grade contract, closing price of the first nearby contract.",
+    "(3) SHFE: Precio de cierre del contrato más transado, convertido a US¢/lb utilizando el tipo de cambio diario. La cotización de Shanghái incluye el IVA de China (17% hasta abril de 2018, 16% hasta marzo de 2019 y 13% desde abril de 2019), por lo que no es estrictamente comparable con las cotizaciones del LME y COMEX, que se transan libres de impuestos. / SHFE: Closing price of the most actively traded contract, converted to US¢/lb using the daily exchange rate. Shanghai quotations include China's VAT (17% until April 2018, 16% until March 2019 and 13% since April 2019), therefore they are not strictly comparable with LME and COMEX quotations, which are traded tax-free.",
+    "(4) Todas las series corresponden al precio contado de cierre de la Bolsa de Metales de Londres. / All series correspond to the London Metal Exchange closing cash price.",
+    "Fuente / Source:",
+    "Elaboración propia a partir de información de London Metal Exchange, COMEX y Shanghai Futures Exchange. / Prepared by COCHILCO based on information from the London Metal Exchange, COMEX and Shanghai Futures Exchange."
+  ],
+  "notas_tabla_8_1": [
+    "n.d.: Datos no disponibles / Data not available",
+    "Fuente / Source:",
+    "World Bureau of Metal Statistics (WBMS), para todos los países, excepto Chile / for all countries, except Chile",
+    "Comisión Chilena del Cobre (COCHILCO), para Chile / for Chile"
+  ],
+  "notas_tabla_2_3": [
+    "(1) La producción de Codelco considera únicamente la producción propia de sus divisiones, sin incluir su participación en las operaciones El Abra, Anglo American Sur y Quebrada Blanca / Codelco’s production considers only its own divisional production, excluding its ownership interests in El Abra, Anglo American Sur and Quebrada Blanca operations",
+    "(2) Desde noviembre de 2007, la División Radomiro Tomic inició la producción de sulfuros, los cuales fueron procesados por la División Chuquicamata e incorporados a su producción hasta 2009. Por lo tanto, durante dicho período, la producción reportada por Radomiro Tomic considera únicamente minerales oxidados. A partir de 2010, incluye la producción de óxidos y sulfuros / Since November 2007, Radomiro Tomic Division began producing sulfide ore, which was processed by Chuquicamata Division and included in its production figures until 2009. Therefore, during this period, Radomiro Tomic’s reported production includes only oxide ore. From 2010 onwards, it includes both oxide and sulfide ore production",
+    "(3) Centinela considera la producción conjunta de sus operaciones de sulfuros y óxidos, denominadas originalmente Esperanza y El Tesoro, respectivamente / Centinela includes the combined production from its sulfide and oxide operations, originally named Esperanza and El Tesoro, respectively",
+    "Fuente / Source:",
+    "Comisión Chilena del Cobre (COCHILCO), en base a información reportada por las empresas productoras. / Chilean Copper Commission (COCHILCO), based on information reported by producing companies."
+  ],
+  "tabla_2_5": {
+    "titulo": "ÍNDICE DE COSTOS TOTALES UNITARIOS DE COBRE EN CHILE PARA EMPRESAS GMP-10 Y CODELCO (1)(2)",
+    "base": "2005 = 100",
+    "notas": [
+      "(1) Costos y gastos totales asociados a la producción vendida, según estados de resultados individuales. Incluyen costos de explotación, gastos de administración y ventas, otros gastos operacionales, gastos financieros y otros gastos no operacionales. Los costos unitarios se calculan utilizando volúmenes de producción de cobre fino (no de venta). La canasta de productos (cátodos, concentrados, entre otros) difiere entre las empresas. / Total costs and expenses associated with production sold, according to individual financial statements. Includes operating costs, selling, general and administrative expenses, financial expenses, and other non-operating expenses. Unit costs are calculated using refined copper production volumes (rather than sales volumes). The product mix (cathodes, concentrates, among others) differs among companies.",
+      "(2) Deflactor utilizado: Índice de Precios al Productor de Estados Unidos (Producer Price Index, PPI, All Commodities). / Deflator used: United States Producer Price Index (PPI, All Commodities) (Producer Price Index, PPI, All Commodities).",
+      "(3) Sin información de estados financieros ni memoria anual para el período 2019-2022. / No information is available from financial statements or annual reports for the 2019-2022 period.",
+      "(4) A contar de octubre de 2015, la continuadora de la operación es Cía. Minera Zaldívar SpA. Para fines comparativos, el indicador de 2015 incluye cifras de la sociedad anterior (Cía. Minera Zaldívar Ltda.). / Since October 2015, the continuing company of the operation is Cía. Minera Zaldívar SpA. For comparison purposes, the 2015 indicator includes figures from the previous company (Cía. Minera Zaldívar Ltda.).",
+      "(5) GMP-10: Corresponde al grupo de las diez empresas de la Gran Minería Privada del Cobre que, al año 2001, tenían suscrito un contrato de inversión extranjera vía DL-600 y que, a esa fecha, eran las principales productoras de cobre. Estas empresas representaban el 90% de la producción de la minería privada y aportaban la mayor parte de la tributación minera de este sector. / GMP-10: Group of the ten large copper mining companies that had subscribed a foreign investment contract under Decree Law 600 in 2001 and were the main copper producers at that time. These companies accounted for 90% of private mining production and the largest share of mining taxation from this sector.",
+      "n.d. Información no disponible. / Data not available.",
+      "Fuente / Source:",
+      "Elaborado por la Comisión Chilena del Cobre (COCHILCO), sobre la base de memorias e informes anuales de las empresas y sus casas matrices. / Prepared by the Chilean Copper Commission (COCHILCO), based on annual reports from companies and their head offices."
+    ],
+    "ceros_tratados_como_faltantes": [
+      "P18",
+      "Q18",
+      "R18",
+      "S18",
+      "P20",
+      "Q20",
+      "R20",
+      "S20"
+    ],
+    "criterio_ceros": "Valor publicado 0 se conserva en valor_publicado; el índice se deja vacío cuando el agregado no tiene observación."
+  },
+  "produccion_empresas": {
+    "unidad": "miles TM cobre fino",
+    "desde": 2000,
+    "hasta": 2025,
+    "filas_tabla_2_3": {
+      "codelco": [
+        8
+      ],
+      "escondida": [
+        18
+      ],
+      "collahuasi": [
+        19
+      ],
+      "anglo_sur": [
+        25,
+        35
+      ],
+      "chile": [
+        47
+      ]
+    },
+    "anglo_sur": {
+      "metodo": "Suma derivada de Los Bronces y El Soldado, sin ponderar por propiedad; no incluye producción de fundición. Si falta un componente, la suma es faltante.",
+      "evidencia_registro_local": "observatorio_minero/src/empresas_cmf.yaml, líneas 93-102; RUT 77762940, ANGLO AMERICAN SUR S.A. (EX MINERA SUR ANDES LTDA.); operaciones: Los Bronces, El Soldado, Chagres.",
+      "alcance_evidencia": "Registro local inspeccionado al definir el mapping; no se consulta el repositorio hermano durante la extracción."
+    },
+    "denominador_chile": "Fila 47 de Tabla 2.3 para empresa/Chile; fila 16 de Tabla 8.1 para Chile/mundo. Se conservan las diferencias publicadas entre tablas."
+  },
+  "tabla_2_4": {
+    "titulo": "LEY PROMEDIO DEL MINERAL DE COBRE PROCESADO EN CHILE, POR TIPO DE PROCESO (1)",
+    "unidad": "%",
+    "desde": 2000,
+    "hasta": 2025,
+    "alcance": "Ley nacional por proceso, no por empresa; porcentaje publicado sin multiplicar por 100.",
+    "notas": [
+      "(1) Calculado como promedio ponderado según el mineral procesado en cada operación. / Calculated as weighted average based on ore processed at each operation.",
+      "Fuente / Source:",
+      "Elaborado por la Comisión Chilena del Cobre (COCHILCO), en base a información reportada por las empresas mediante la Encuesta Minera de Producción, Agua y Energía (EMPAE). / Prepared by the Chilean Copper Commission (COCHILCO), based on information reported by mining companies through the Mining Production, Water and Energy Survey (EMPAE)."
+    ],
+    "faltantes": [
+      "B10",
+      "C10",
+      "D10",
+      "E10",
+      "F10",
+      "G10",
+      "H10"
+    ]
+  },
+  "tabla_5_1": {
+    "titulo": "INVERSIÓN EN LA GRAN MINERÍA DEL COBRE Y DEL ORO EN CHILE (1)",
+    "unidad": "millones USD corrientes",
+    "desde": 2001,
+    "hasta": 2025,
+    "conversion": "Ninguna; conserva millones de US$ corrientes.",
+    "notas": [
+      "(1) Flujo de efectivo asociado a incorporación de activos fijos (adquisiciones de propiedades, planta y equipo) / Cash flow from capital expenditures (acquisition of property, plant and equipment)",
+      "(2) A contar de octubre de 2015, la continuadora de la operación es Compañía Minera Zaldívar SpA. Para fines comparativos, en 2015 se incluye la inversión realizada por la sociedad anterior (Compañía Minera Zaldívar Ltda.) / Since October 2015, continuation of operations is Cia. Minera Zaldivar SpA. For comparison purposes, the investment made by the previous company is included in 2015 (Cia. Minera Zaldivar Ltda.).",
+      "(3) GMP-10: Corresponde al grupo de las diez empresas de la Gran Minería Privada del cobre en razón que al año 2001 tenían suscrito un contrato de inversión extranjera mediante DL N°600, y a esa fecha eran las principales productoras de cobre.  Ellas representaban el 90% de la producción de la minería privada  y aportaban la mayor parte de la tributación minera de este sector./ GMP-10: Group of the ten large copper companies that had subscribed a Foreign Investment Contract under Decree Law 600 in 2001 and were the largest copper producers at that time. These companies accounted for 90% of private sector mining production and the bulk of mining taxation from this sector.",
+      "(4) En noviembre de 2014, Minera El Tesoro se fusionó con Minera Esperanza, permaneciendo esta última como sociedad continuadora y modificando su razón social a Minera Centinela / In November 2014, Minera El Tesoro merged with Minera Esperanza, with the latter remaining as the surviving company and changing its name to Minera Centinela",
+      "(5) GMP-20: Corresponde a las veinte principales empresas de la Gran Minería Privada del cobre, por su significación en la producción de cobre y en la tributación minera privada actual. Ello incluye a las GMP-10, más otras 10 empresas en razón de que también están afectas al Impuesto Específico a la Minería / Royalty Minero, y a informar sus estados financieros a la “Superintendencia de Valores y Seguros / Comisión para el Mercado Financiero” / GMP-20: Group of 20-largest private copper producers and mining taxpayers.It includes the GMP-10 and ten other companies, subject to Specific Mining Tax / Mining Royalty and to submit financial statements to the Superintendency of Securities and Insurance (SVS) / Financial Market Commission (CMF)",
+      "n.d. Información no disponible / Not available",
+      "Fuente / Source:",
+      "Superintendencia de Valores y Seguros (SVS) / Comisión para el Mercado Financiero (CMF): Estados financieros individuales de empresas afectas al Impuesto Específico a la Minería (Royalty Minero).",
+      "Codelco y Enami: estados financieros / Codelco and Enami: financial statements"
+    ]
+  },
+  "tabla_2_6": {
+    "titulo": "ÍNDICE DE PRODUCTIVIDAD LABORAL DE LA DOTACIÓN PROPIA EN CHILE, EMPRESAS GMP-10 Y CODELCO (1)",
+    "base": "2005 = 100",
+    "desde": 2005,
+    "hasta": 2025,
+    "alcance": "Productividad laboral de dotación propia; no incluye contratistas. Anglo American Sur conserva sus faltantes 2005-2007, sin empalmar Anglo American Chile.",
+    "notas": [
+      "(1) Calculado por COCHILCO a partir del cociente entre la producción de cobre mina (fino contenido) y la dotación promedio de personal propio. Este promedio se obtiene a partir de las dotaciones informadas por cada una de las empresas en sus reportes anuales al 31 de diciembre de cada año. Algunas empresas reportan directamente su dotación promedio anual. / Calculated by COCHILCO as the ratio between copper mine production (contained copper) and average own workforce. This average is obtained from the workforce figures reported by each company in their annual reports as of December 31 of each year. Some companies directly report their annual average workforce.",
+      "(2) Anglo American Chile incluye Anglo American Norte, posteriormente denominada Mantos Copper, y Anglo American Sur. Por esta razón, la serie se divide a partir de 2008. / Anglo American Chile includes Anglo American Norte, later renamed Mantos Copper, and Anglo American Sur. For this reason, the series is divided from 2008 onwards.",
+      "(3) Sin información de estados financieros ni memoria anual para el período 2019-2022. / No information is available from financial statements or annual reports for the 2019-2022 period.",
+      "(4) A contar de octubre de 2015, la continuadora de la operación es Cía. Minera Zaldívar SpA. Para fines comparativos, el indicador de 2015 incluye cifras de la sociedad anterior (Cía. Minera Zaldívar Ltda.). / Since October 2015, the continuing company of the operation is Cía. Minera Zaldívar SpA. For comparison purposes, the 2015 indicator includes figures from the previous company (Cía. Minera Zaldívar Ltda.).",
+      "(5) GMP-10: Corresponde al grupo de las diez empresas de la Gran Minería Privada del Cobre que, al año 2001, tenían suscrito un contrato de inversión extranjera vía DL-600 y que, a esa fecha, eran las principales productoras de cobre. Estas empresas representaban el 90% de la producción de la minería privada y aportaban la mayor parte de la tributación minera de este sector. / GMP-10: Group of the ten large copper mining companies that had subscribed a foreign investment contract under Decree Law 600 in 2001 and were the main copper producers at that time. These companies accounted for 90% of private mining production and the largest share of mining taxation from this sector.",
+      "n.d. Información no disponible. / Data not available.",
+      "Fuente / Source:",
+      "Elaborado por la Comisión Chilena del Cobre (COCHILCO), sobre la base de memorias e informes anuales de las empresas y sus casas matrices. / Prepared by the Chilean Copper Commission (COCHILCO), based on annual reports from companies and their head offices."
+    ],
+    "faltantes": [
+      "B9",
+      "C9",
+      "D9"
+    ]
+  },
+  "criterios": [
+    "Valores publicados; no se evalúan fórmulas del Excel.",
+    "Faltantes conservados y ceros preservados; sin interpolación.",
+    "Filas publicadas de empresa, divisiones y total nacional se conservan separadas; la suma derivada de Anglo American Sur se documenta en su archivo empresarial.",
+    "Sin empalme con las ediciones históricas anteriores."
+  ]
+}

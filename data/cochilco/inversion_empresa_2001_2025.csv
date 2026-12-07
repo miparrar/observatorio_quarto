@@ -1,0 +1,101 @@
+empresa,anio,inversion,unidad,fuente,fuente_archivo,fuente_hoja,fuente_celda,etiqueta_fuente,valor_publicado,metodo
+codelco,2001,585.8,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,B46,Codelco,585.79999999999995,publicado
+codelco,2002,844.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,C46,Codelco,844,publicado
+codelco,2003,895.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,D46,Codelco,895,publicado
+codelco,2004,893.1,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,E46,Codelco,893.1,publicado
+codelco,2005,1844.7,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,F46,Codelco,1844.7,publicado
+codelco,2006,1218.7,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,G46,Codelco,1218.7,publicado
+codelco,2007,1605.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,H46,Codelco,1605,publicado
+codelco,2008,1975.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,I46,Codelco,1975,publicado
+codelco,2009,1681.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,J46,Codelco,1681,publicado
+codelco,2010,2309.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,K46,Codelco,2309,publicado
+codelco,2011,2252.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,L46,Codelco,2252,publicado
+codelco,2012,3687.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,M46,Codelco,3687,publicado
+codelco,2013,4437.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,N46,Codelco,4437,publicado
+codelco,2014,3800.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,O46,Codelco,3800,publicado
+codelco,2015,4261.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,P46,Codelco,4261,publicado
+codelco,2016,3014.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Q46,Codelco,3014,publicado
+codelco,2017,3411.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,R46,Codelco,3411,publicado
+codelco,2018,3894.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,S46,Codelco,3894,publicado
+codelco,2019,4102.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,T46,Codelco,4102,publicado
+codelco,2020,2383.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,U46,Codelco,2383,publicado
+codelco,2021,2822.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,V46,Codelco,2822,publicado
+codelco,2022,3480.4,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,W46,Codelco,3480.4,publicado
+codelco,2023,4368.7,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,X46,Codelco,4368.7,publicado
+codelco,2024,4792.2,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Y46,Codelco,4792.2,publicado
+codelco,2025,5072.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Z46,Codelco,5072.6000000000004,publicado
+escondida,2001,643.8,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,B14,Escondida,643.79999999999995,publicado
+escondida,2002,379.8,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,C14,Escondida,379.8,publicado
+escondida,2003,146.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,D14,Escondida,146.6,publicado
+escondida,2004,398.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,E14,Escondida,398.6,publicado
+escondida,2005,735.7,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,F14,Escondida,735.7,publicado
+escondida,2006,497.9,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,G14,Escondida,497.9,publicado
+escondida,2007,539.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,H14,Escondida,539.6,publicado
+escondida,2008,416.9,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,I14,Escondida,416.9,publicado
+escondida,2009,494.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,J14,Escondida,494.6,publicado
+escondida,2010,512.2,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,K14,Escondida,512.20000000000005,publicado
+escondida,2011,959.5,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,L14,Escondida,959.5,publicado
+escondida,2012,1889.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,M14,Escondida,1889.6,publicado
+escondida,2013,3211.1,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,N14,Escondida,3211.1,publicado
+escondida,2014,3297.8,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,O14,Escondida,3297.8,publicado
+escondida,2015,2935.7,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,P14,Escondida,2935.7,publicado
+escondida,2016,1525.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Q14,Escondida,1525.6,publicado
+escondida,2017,874.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,R14,Escondida,874,publicado
+escondida,2018,1006.5,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,S14,Escondida,1006.5,publicado
+escondida,2019,1081.5,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,T14,Escondida,1081.5,publicado
+escondida,2020,726.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,U14,Escondida,726.6,publicado
+escondida,2021,757.2,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,V14,Escondida,757.2,publicado
+escondida,2022,1045.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,W14,Escondida,1045.5999999999999,publicado
+escondida,2023,1599.3,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,X14,Escondida,1599.3,publicado
+escondida,2024,2120.4,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Y14,Escondida,2120.4,publicado
+escondida,2025,2307.9,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Z14,Escondida,2307.9,publicado
+collahuasi,2001,43.1,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,B12,Collahuasi,43.1,publicado
+collahuasi,2002,123.5,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,C12,Collahuasi,123.5,publicado
+collahuasi,2003,339.8,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,D12,Collahuasi,339.8,publicado
+collahuasi,2004,180.9,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,E12,Collahuasi,180.9,publicado
+collahuasi,2005,69.3,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,F12,Collahuasi,69.3,publicado
+collahuasi,2006,56.5,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,G12,Collahuasi,56.5,publicado
+collahuasi,2007,181.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,H12,Collahuasi,181,publicado
+collahuasi,2008,427.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,I12,Collahuasi,427,publicado
+collahuasi,2009,509.2,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,J12,Collahuasi,509.2,publicado
+collahuasi,2010,584.1,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,K12,Collahuasi,584.1,publicado
+collahuasi,2011,788.1,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,L12,Collahuasi,788.1,publicado
+collahuasi,2012,661.9,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,M12,Collahuasi,661.9,publicado
+collahuasi,2013,478.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,N12,Collahuasi,478.6,publicado
+collahuasi,2014,260.8,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,O12,Collahuasi,260.8,publicado
+collahuasi,2015,196.5,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,P12,Collahuasi,196.5,publicado
+collahuasi,2016,266.4,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Q12,Collahuasi,266.39999999999998,publicado
+collahuasi,2017,438.7,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,R12,Collahuasi,438.7,publicado
+collahuasi,2018,513.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,S12,Collahuasi,513,publicado
+collahuasi,2019,419.1,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,T12,Collahuasi,419.1,publicado
+collahuasi,2020,446.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,U12,Collahuasi,446.6,publicado
+collahuasi,2021,503.3,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,V12,Collahuasi,503.3,publicado
+collahuasi,2022,924.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,W12,Collahuasi,924,publicado
+collahuasi,2023,1432.7,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,X12,Collahuasi,1432.7,publicado
+collahuasi,2024,1827.9,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Y12,Collahuasi,1827.9,publicado
+collahuasi,2025,1456.9,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Z12,Collahuasi,1456.9,publicado
+anglo_sur,2001,115.7,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,B9,Anglo American Sur,115.7,publicado
+anglo_sur,2002,90.3,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,C9,Anglo American Sur,90.3,publicado
+anglo_sur,2003,60.7,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,D9,Anglo American Sur,60.7,publicado
+anglo_sur,2004,93.9,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,E9,Anglo American Sur,93.9,publicado
+anglo_sur,2005,102.8,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,F9,Anglo American Sur,102.8,publicado
+anglo_sur,2006,158.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,G9,Anglo American Sur,158.6,publicado
+anglo_sur,2007,141.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,H9,Anglo American Sur,141,publicado
+anglo_sur,2008,460.9,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,I9,Anglo American Sur,460.9,publicado
+anglo_sur,2009,669.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,J9,Anglo American Sur,669,publicado
+anglo_sur,2010,1123.2,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,K9,Anglo American Sur,1123.2,publicado
+anglo_sur,2011,1027.3,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,L9,Anglo American Sur,1027.3,publicado
+anglo_sur,2012,465.2,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,M9,Anglo American Sur,465.2,publicado
+anglo_sur,2013,302.3,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,N9,Anglo American Sur,302.3,publicado
+anglo_sur,2014,317.8,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,O9,Anglo American Sur,317.8,publicado
+anglo_sur,2015,335.0,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,P9,Anglo American Sur,335,publicado
+anglo_sur,2016,306.8,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Q9,Anglo American Sur,306.8,publicado
+anglo_sur,2017,301.8,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,R9,Anglo American Sur,301.8,publicado
+anglo_sur,2018,246.3,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,S9,Anglo American Sur,246.3,publicado
+anglo_sur,2019,295.2,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,T9,Anglo American Sur,295.2,publicado
+anglo_sur,2020,325.6,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,U9,Anglo American Sur,325.60000000000002,publicado
+anglo_sur,2021,594.4,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,V9,Anglo American Sur,594.4,publicado
+anglo_sur,2022,790.5,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,W9,Anglo American Sur,790.5,publicado
+anglo_sur,2023,590.5,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,X9,Anglo American Sur,590.5,publicado
+anglo_sur,2024,321.4,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Y9,Anglo American Sur,321.39999999999998,publicado
+anglo_sur,2025,369.9,millones USD corrientes,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 5.1,Z9,Anglo American Sur,369.9,publicado

@@ -352,6 +352,57 @@ blockquote {
   font-size: .88rem;
   line-height: 1.8;
 }
+body.perfil-empresa .perfil-identidad {
+  margin: 1.5rem 0 2.5rem;
+  padding: 1.75rem 2rem;
+  color: $alt-fondo;
+  background: $alt-texto;
+  border-left: 3px solid $alt-primario;
+}
+.perfil-identidad-cabecera {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba($alt-fondo, .18);
+}
+.perfil-identidad-nombre {
+  font-family: $headings-font-family;
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  line-height: 1.1;
+}
+.perfil-identidad-periodo,
+.perfil-kpi-etiqueta,
+.perfil-kpi-nota {
+  font-family: $font-family-monospace;
+  font-size: .72rem;
+  color: $alt-acento-claro;
+}
+.perfil-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding-top: 1.3rem;
+}
+.perfil-kpi {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0;
+}
+.perfil-kpi-valor {
+  font-family: $headings-font-family;
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  font-weight: 500;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 620px) {
+  body.perfil-empresa .perfil-identidad { padding: 1.35rem; }
+  .perfil-kpis { grid-template-columns: 1fr; gap: 1.1rem; }
+}
 .perfil-advertencia {
   color: #5C5240;
   border-left: 2px solid #8B6B45;
@@ -361,8 +412,26 @@ blockquote {
   background: rgba(212, 184, 154, .12);
 }
 .perfil-advertencia p { margin: 0; }
-main.content .highchart, main.content .highcharts-container {
-  max-width: 100% !important;
+.perfil-notas {
+  margin: .75rem 0 1.5rem;
+  color: $alt-tinta-suave;
+  font-size: .82rem;
+  border-top: 1px solid rgba($alt-secundario, .22);
+}
+.perfil-notas > summary {
+  padding: .55rem 0;
+  font-family: $font-family-monospace;
+  font-size: .72rem;
+  cursor: pointer;
+}
+.perfil-notas[open] > summary {
+  margin-bottom: .4rem;
+}
+main.content .highchart {
+  display: block;
+  width: 100% !important;
+  max-width: 100%;
+  margin-inline: auto;
 }
 main.content h3 {
   padding-top: .6rem;
@@ -377,11 +446,155 @@ main.content h3 {
 
 // Primer módulo: dos gráficos alineados y apilados en pantallas estrechas.
 .perfil-graficos-pareados {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
-  column-gap: 1.5rem;
+  gap: 1.5rem;
   margin-top: 1.4rem;
 }
+
+// Tabla de costos: la fila de la empresa del perfil se destaca en marrón.
+.perfil-tabla-costos {
+  width: 100%;
+  max-width: 620px;
+  margin-inline: auto;
+  border-collapse: collapse;
+  font-size: .84rem;
+  line-height: 1.4;
+}
+.perfil-tabla-costos caption {
+  caption-side: top;
+  text-align: left;
+  font-family: $headings-font-family;
+  font-size: 1rem;
+  font-weight: 600;
+  color: inherit;
+  padding-bottom: .55rem;
+}
+.perfil-tabla-costos th,
+.perfil-tabla-costos td {
+  padding: .34rem .5rem;
+  border-bottom: 1px solid rgba(92, 82, 64, .12);
+  font-weight: 400;
+  text-align: right;
+}
+.perfil-tabla-costos thead th {
+  font-family: $font-family-monospace;
+  font-size: .72rem;
+  letter-spacing: .04em;
+  color: #5C5240;
+}
+.perfil-tabla-costos thead th.perfil-tabla-empresa,
+.perfil-tabla-costos tbody th { text-align: left; }
+.perfil-tabla-costos td { font-variant-numeric: tabular-nums; }
+// Quarto añade table-striped: se anula el rayado para no competir con la fila destacada.
+.perfil-tabla-costos.table-striped > tbody > tr > * { box-shadow: none !important; }
+.perfil-tabla-costos tbody tr.perfil-tabla-destacada th,
+.perfil-tabla-costos tbody tr.perfil-tabla-destacada td {
+  background: rgba(139, 107, 69, .14);
+  color: #2D2820;
+  font-weight: 600;
+  border-bottom-color: rgba(139, 107, 69, .35);
+}
+.perfil-tabla-costos tbody tr.perfil-tabla-destacada th {
+  border-left: 3px solid #8B6B45;
+  padding-left: .5rem;
+}
+
+// Índice de los perfiles: árbol editorial y avance de lectura.
+body.perfil-empresa main.content p {
+  text-align: justify;
+  hyphens: auto;
+}
+body.perfil-empresa main.content .perfil-navegacion p {
+  text-align: left;
+}
+body.perfil-empresa #TOC {
+  font-family: $font-family-monospace;
+  font-size: .75rem;
+  line-height: 1.6;
+}
+body.perfil-empresa #TOC .perfil-indice-titulo {
+  margin: 0 0 1.6rem;
+  color: $alt-texto;
+  font-family: $font-family-sans-serif;
+  font-size: .95rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+body.perfil-empresa #TOC #toc-title {
+  margin-bottom: .75rem;
+  color: $alt-tinta-suave;
+  font-family: inherit;
+  font-size: .7rem;
+  font-weight: 400;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+body.perfil-empresa #TOC ul {
+  padding-left: 0;
+  font-size: inherit;
+  list-style: none;
+}
+body.perfil-empresa #TOC ul ul {
+  padding-left: 1rem;
+}
+body.perfil-empresa #TOC .nav-link {
+  position: relative;
+  padding: .18rem 0 .18rem 1.4rem;
+  color: $alt-tinta-suave;
+  line-height: 1.5;
+  border: 0;
+}
+body.perfil-empresa #TOC .nav-link::before {
+  position: absolute;
+  left: 0;
+  content: "└─";
+  color: rgba($alt-tinta-suave, .55);
+}
+body.perfil-empresa #TOC .nav-link.active,
+body.perfil-empresa #TOC .nav-link:hover {
+  color: $alt-texto !important;
+}
+body.perfil-empresa #TOC .nav-link.active::before {
+  color: $alt-primario;
+}
+.perfil-lectura {
+  margin-top: 1.8rem;
+  color: $alt-tinta-suave;
+  font-size: .7rem;
+}
+.perfil-avance {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+.perfil-avance progress {
+  appearance: none;
+  width: 100%;
+  height: .7rem;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: rgba($alt-tinta-suave, .15);
+}
+.perfil-avance progress::-webkit-progress-bar {
+  background: rgba($alt-tinta-suave, .15);
+}
+.perfil-avance progress::-webkit-progress-value {
+  background: $alt-primario;
+}
+.perfil-avance progress::-moz-progress-bar {
+  background: $alt-primario;
+}
+.perfil-tiempo {
+  margin: .75rem 0 0;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
 .perfil-graficos-pareados > .column {
+  width: auto !important;
+  margin: 0 !important;
   min-width: 0;
 }
 .perfil-graficos-pareados h3 {
@@ -390,7 +603,7 @@ main.content h3 {
 }
 @media (max-width: 900px) {
   .perfil-graficos-pareados {
-    display: block;
+    grid-template-columns: minmax(0, 1fr);
   }
   .perfil-graficos-pareados > .column {
     width: 100% !important;
@@ -398,5 +611,30 @@ main.content h3 {
   }
   .perfil-graficos-pareados h3 {
     min-height: 0;
+  }
+}
+body.perfil-empresa .cell,
+body.perfil-empresa .cell-output-display { min-width: 0; width: 100%; }
+body.perfil-empresa .perfil-sin-datos {
+  padding: 1.4rem;
+  margin: 1rem auto;
+  text-align: center;
+  color: $alt-tinta-suave;
+  border: 1px solid rgba($alt-secundario, .25);
+}
+@media (min-width: 992px) {
+  body.perfil-empresa #quarto-content {
+    grid-template-columns:
+      [screen-start] 24px
+      [screen-start-inset page-start page-start-inset] 260px
+      [body-start-outset] 32px
+      [body-start body-content-start] minmax(0, 1100px)
+      [body-content-end body-end body-end-outset page-end-inset page-end] minmax(24px, 1fr)
+      [screen-end-inset screen-end];
+  }
+  body.perfil-empresa #quarto-sidebar {
+    width: 260px;
+    max-width: 100%;
+    padding-inline: 0;
   }
 }

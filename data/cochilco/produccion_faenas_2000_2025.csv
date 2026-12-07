@@ -1,0 +1,963 @@
+item,anio,valor,unidad,fuente,fuente_archivo,fuente_hoja,fuente_celda
+CODELCO (1),2000,1515.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B8
+CODELCO (1),2001,1592.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C8
+CODELCO (1),2002,1519.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D8
+CODELCO (1),2003,1562.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E8
+CODELCO (1),2004,1733.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F8
+CODELCO (1),2005,1728.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G8
+CODELCO (1),2006,1676.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H8
+CODELCO (1),2007,1583.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I8
+CODELCO (1),2008,1466.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J8
+CODELCO (1),2009,1701.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K8
+CODELCO (1),2010,1689.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L8
+CODELCO (1),2011,1735.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M8
+CODELCO (1),2012,1646.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N8
+CODELCO (1),2013,1621.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O8
+CODELCO (1),2014,1671.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P8
+CODELCO (1),2015,1731.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q8
+CODELCO (1),2016,1707.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R8
+CODELCO (1),2017,1733.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S8
+CODELCO (1),2018,1677.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T8
+CODELCO (1),2019,1588.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U8
+CODELCO (1),2020,1618.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V8
+CODELCO (1),2021,1618.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W8
+CODELCO (1),2022,1445.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X8
+CODELCO (1),2023,1324.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y8
+CODELCO (1),2024,1328.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z8
+CODELCO (1),2025,1307.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA8
+División El Teniente,2000,355.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B9
+División El Teniente,2001,355.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C9
+División El Teniente,2002,334.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D9
+División El Teniente,2003,339.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E9
+División El Teniente,2004,435.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F9
+División El Teniente,2005,437.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G9
+División El Teniente,2006,418.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H9
+División El Teniente,2007,404.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I9
+División El Teniente,2008,381.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J9
+División El Teniente,2009,404.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K9
+División El Teniente,2010,403.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L9
+División El Teniente,2011,400.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M9
+División El Teniente,2012,417.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N9
+División El Teniente,2013,450.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O9
+División El Teniente,2014,455.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P9
+División El Teniente,2015,471.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q9
+División El Teniente,2016,475.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R9
+División El Teniente,2017,464.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S9
+División El Teniente,2018,465.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T9
+División El Teniente,2019,459.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U9
+División El Teniente,2020,443.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V9
+División El Teniente,2021,459.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W9
+División El Teniente,2022,405.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X9
+División El Teniente,2023,351.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y9
+División El Teniente,2024,356.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z9
+División El Teniente,2025,310.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA9
+División Radomiro Tomic (2),2000,191.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B10
+División Radomiro Tomic (2),2001,260.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C10
+División Radomiro Tomic (2),2002,297.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D10
+División Radomiro Tomic (2),2003,306.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E10
+División Radomiro Tomic (2),2004,291.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F10
+División Radomiro Tomic (2),2005,288.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G10
+División Radomiro Tomic (2),2006,306.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H10
+División Radomiro Tomic (2),2007,281.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I10
+División Radomiro Tomic (2),2008,285.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J10
+División Radomiro Tomic (2),2009,300.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K10
+División Radomiro Tomic (2),2010,307.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L10
+División Radomiro Tomic (2),2011,470.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M10
+División Radomiro Tomic (2),2012,427.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N10
+División Radomiro Tomic (2),2013,379.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O10
+División Radomiro Tomic (2),2014,327.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P10
+División Radomiro Tomic (2),2015,315.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q10
+División Radomiro Tomic (2),2016,318.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R10
+División Radomiro Tomic (2),2017,318.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S10
+División Radomiro Tomic (2),2018,332.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T10
+División Radomiro Tomic (2),2019,266.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U10
+División Radomiro Tomic (2),2020,260.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V10
+División Radomiro Tomic (2),2021,326.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W10
+División Radomiro Tomic (2),2022,301.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X10
+División Radomiro Tomic (2),2023,314.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y10
+División Radomiro Tomic (2),2024,270.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z10
+División Radomiro Tomic (2),2025,295.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA10
+División Chuquicamata,2000,630.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B11
+División Chuquicamata,2001,641.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C11
+División Chuquicamata,2002,596.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D11
+División Chuquicamata,2003,601.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E11
+División Chuquicamata,2004,691.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F11
+División Chuquicamata,2005,676.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G11
+División Chuquicamata,2006,634.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H11
+División Chuquicamata,2007,615.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I11
+División Chuquicamata,2008,469.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J11
+División Chuquicamata,2009,574.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K11
+División Chuquicamata,2010,595.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L11
+División Chuquicamata,2011,443.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M11
+División Chuquicamata,2012,355.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N11
+División Chuquicamata,2013,339.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O11
+División Chuquicamata,2014,340.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P11
+División Chuquicamata,2015,308.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q11
+División Chuquicamata,2016,302.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R11
+División Chuquicamata,2017,330.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S11
+División Chuquicamata,2018,320.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T11
+División Chuquicamata,2019,385.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U11
+División Chuquicamata,2020,400.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V11
+División Chuquicamata,2021,319.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W11
+División Chuquicamata,2022,268.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X11
+División Chuquicamata,2023,248.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y11
+División Chuquicamata,2024,289.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z11
+División Chuquicamata,2025,245.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA11
+División Andina,2000,258.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B12
+División Andina,2001,253.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C12
+División Andina,2002,218.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D12
+División Andina,2003,235.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E12
+División Andina,2004,239.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F12
+División Andina,2005,248.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G12
+División Andina,2006,236.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H12
+División Andina,2007,218.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I12
+División Andina,2008,219.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J12
+División Andina,2009,209.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K12
+División Andina,2010,188.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L12
+División Andina,2011,234.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M12
+División Andina,2012,249.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N12
+División Andina,2013,236.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O12
+División Andina,2014,232.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P12
+División Andina,2015,224.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q12
+División Andina,2016,193.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R12
+División Andina,2017,220.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S12
+División Andina,2018,195.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T12
+División Andina,2019,170.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U12
+División Andina,2020,184.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V12
+División Andina,2021,177.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W12
+División Andina,2022,177.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X12
+División Andina,2023,164.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y12
+División Andina,2024,181.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z12
+División Andina,2025,181.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA12
+División Ministro Hales,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B13
+División Ministro Hales,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C13
+División Ministro Hales,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D13
+División Ministro Hales,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E13
+División Ministro Hales,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F13
+División Ministro Hales,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G13
+División Ministro Hales,2006,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H13
+División Ministro Hales,2007,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I13
+División Ministro Hales,2008,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J13
+División Ministro Hales,2009,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K13
+División Ministro Hales,2010,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L13
+División Ministro Hales,2011,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M13
+División Ministro Hales,2012,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N13
+División Ministro Hales,2013,33.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O13
+División Ministro Hales,2014,141.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P13
+División Ministro Hales,2015,238.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q13
+División Ministro Hales,2016,237.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R13
+División Ministro Hales,2017,215.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S13
+División Ministro Hales,2018,195.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T13
+División Ministro Hales,2019,151.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U13
+División Ministro Hales,2020,170.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V13
+División Ministro Hales,2021,181.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W13
+División Ministro Hales,2022,152.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X13
+División Ministro Hales,2023,126.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y13
+División Ministro Hales,2024,122.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z13
+División Ministro Hales,2025,146.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA13
+División Gabriela Mistral,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B14
+División Gabriela Mistral,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C14
+División Gabriela Mistral,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D14
+División Gabriela Mistral,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E14
+División Gabriela Mistral,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F14
+División Gabriela Mistral,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G14
+División Gabriela Mistral,2006,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H14
+División Gabriela Mistral,2007,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I14
+División Gabriela Mistral,2008,67.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J14
+División Gabriela Mistral,2009,148.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K14
+División Gabriela Mistral,2010,117.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L14
+División Gabriela Mistral,2011,118.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M14
+División Gabriela Mistral,2012,133.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N14
+División Gabriela Mistral,2013,128.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O14
+División Gabriela Mistral,2014,121.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P14
+División Gabriela Mistral,2015,125.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q14
+División Gabriela Mistral,2016,121.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R14
+División Gabriela Mistral,2017,122.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S14
+División Gabriela Mistral,2018,107.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T14
+División Gabriela Mistral,2019,104.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U14
+División Gabriela Mistral,2020,102.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V14
+División Gabriela Mistral,2021,100.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W14
+División Gabriela Mistral,2022,109.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X14
+División Gabriela Mistral,2023,105.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y14
+División Gabriela Mistral,2024,103.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z14
+División Gabriela Mistral,2025,81.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA14
+División Salvador,2000,80.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B15
+División Salvador,2001,81.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C15
+División Salvador,2002,72.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D15
+División Salvador,2003,80.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E15
+División Salvador,2004,74.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F15
+División Salvador,2005,77.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G15
+División Salvador,2006,80.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H15
+División Salvador,2007,63.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I15
+División Salvador,2008,42.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J15
+División Salvador,2009,65.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K15
+División Salvador,2010,76.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L15
+División Salvador,2011,69.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M15
+División Salvador,2012,62.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N15
+División Salvador,2013,54.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O15
+División Salvador,2014,54.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P15
+División Salvador,2015,48.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q15
+División Salvador,2016,59.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R15
+División Salvador,2017,61.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S15
+División Salvador,2018,60.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T15
+División Salvador,2019,50.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U15
+División Salvador,2020,56.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V15
+División Salvador,2021,52.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W15
+División Salvador,2022,32.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X15
+División Salvador,2023,13.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y15
+División Salvador,2024,5.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z15
+División Salvador,2025,47.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA15
+Escondida,2000,916.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B18
+Escondida,2001,794.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C18
+Escondida,2002,758.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D18
+Escondida,2003,994.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E18
+Escondida,2004,1195.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F18
+Escondida,2005,1271.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G18
+Escondida,2006,1255.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H18
+Escondida,2007,1483.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I18
+Escondida,2008,1254.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J18
+Escondida,2009,1103.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K18
+Escondida,2010,1086.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L18
+Escondida,2011,817.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M18
+Escondida,2012,1075.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N18
+Escondida,2013,1193.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O18
+Escondida,2014,1165.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P18
+Escondida,2015,1152.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q18
+Escondida,2016,1002.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R18
+Escondida,2017,925.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S18
+Escondida,2018,1242.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T18
+Escondida,2019,1187.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U18
+Escondida,2020,1187.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V18
+Escondida,2021,1011.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W18
+Escondida,2022,1054.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X18
+Escondida,2023,1101.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y18
+Escondida,2024,1277.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z18
+Escondida,2025,1345.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA18
+Collahuasi,2000,436.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B19
+Collahuasi,2001,452.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C19
+Collahuasi,2002,433.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D19
+Collahuasi,2003,394.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E19
+Collahuasi,2004,481.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F19
+Collahuasi,2005,427.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G19
+Collahuasi,2006,440.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H19
+Collahuasi,2007,452.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I19
+Collahuasi,2008,464.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J19
+Collahuasi,2009,535.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K19
+Collahuasi,2010,504.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L19
+Collahuasi,2011,453.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M19
+Collahuasi,2012,282.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N19
+Collahuasi,2013,444.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O19
+Collahuasi,2014,470.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P19
+Collahuasi,2015,455.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q19
+Collahuasi,2016,506.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R19
+Collahuasi,2017,524.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S19
+Collahuasi,2018,559.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T19
+Collahuasi,2019,565.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U19
+Collahuasi,2020,629.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V19
+Collahuasi,2021,630.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W19
+Collahuasi,2022,570.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X19
+Collahuasi,2023,573.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y19
+Collahuasi,2024,558.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z19
+Collahuasi,2025,406.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA19
+Los Pelambres,2000,308.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B20
+Los Pelambres,2001,373.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C20
+Los Pelambres,2002,335.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D20
+Los Pelambres,2003,337.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E20
+Los Pelambres,2004,362.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F20
+Los Pelambres,2005,333.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G20
+Los Pelambres,2006,335.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H20
+Los Pelambres,2007,300.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I20
+Los Pelambres,2008,351.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J20
+Los Pelambres,2009,322.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K20
+Los Pelambres,2010,398.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L20
+Los Pelambres,2011,426.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M20
+Los Pelambres,2012,417.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N20
+Los Pelambres,2013,419.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O20
+Los Pelambres,2014,404.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P20
+Los Pelambres,2015,375.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q20
+Los Pelambres,2016,367.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R20
+Los Pelambres,2017,356.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S20
+Los Pelambres,2018,370.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T20
+Los Pelambres,2019,375.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U20
+Los Pelambres,2020,372.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V20
+Los Pelambres,2021,336.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W20
+Los Pelambres,2022,284.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X20
+Los Pelambres,2023,310.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y20
+Los Pelambres,2024,331.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z20
+Los Pelambres,2025,305.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA20
+Spence,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B21
+Spence,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C21
+Spence,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D21
+Spence,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E21
+Spence,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F21
+Spence,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G21
+Spence,2006,4.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H21
+Spence,2007,128.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I21
+Spence,2008,164.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J21
+Spence,2009,162.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K21
+Spence,2010,178.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L21
+Spence,2011,181.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M21
+Spence,2012,166.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N21
+Spence,2013,151.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O21
+Spence,2014,176.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P21
+Spence,2015,175.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q21
+Spence,2016,167.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R21
+Spence,2017,198.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S21
+Spence,2018,176.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T21
+Spence,2019,193.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U21
+Spence,2020,146.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V21
+Spence,2021,203.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W21
+Spence,2022,245.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X21
+Spence,2023,249.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y21
+Spence,2024,255.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z21
+Spence,2025,254.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA21
+Centinela (3),2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B22
+Centinela (3),2001,43.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C22
+Centinela (3),2002,84.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D22
+Centinela (3),2003,92.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E22
+Centinela (3),2004,97.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F22
+Centinela (3),2005,98.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G22
+Centinela (3),2006,94.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H22
+Centinela (3),2007,93.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I22
+Centinela (3),2008,90.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J22
+Centinela (3),2009,90.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K22
+Centinela (3),2010,95.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L22
+Centinela (3),2011,193.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M22
+Centinela (3),2012,278.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N22
+Centinela (3),2013,279.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O22
+Centinela (3),2014,274.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P22
+Centinela (3),2015,221.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q22
+Centinela (3),2016,236.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R22
+Centinela (3),2017,228.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S22
+Centinela (3),2018,248.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T22
+Centinela (3),2019,276.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U22
+Centinela (3),2020,246.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V22
+Centinela (3),2021,274.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W22
+Centinela (3),2022,247.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X22
+Centinela (3),2023,242.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y22
+Centinela (3),2024,223.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z22
+Centinela (3),2025,240.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA22
+Quebrada Blanca,2000,68.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B23
+Quebrada Blanca,2001,74.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C23
+Quebrada Blanca,2002,73.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D23
+Quebrada Blanca,2003,80.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E23
+Quebrada Blanca,2004,76.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F23
+Quebrada Blanca,2005,81.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G23
+Quebrada Blanca,2006,82.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H23
+Quebrada Blanca,2007,82.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I23
+Quebrada Blanca,2008,85.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J23
+Quebrada Blanca,2009,87.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K23
+Quebrada Blanca,2010,86.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L23
+Quebrada Blanca,2011,63.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M23
+Quebrada Blanca,2012,62.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N23
+Quebrada Blanca,2013,56.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O23
+Quebrada Blanca,2014,48.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P23
+Quebrada Blanca,2015,39.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q23
+Quebrada Blanca,2016,34.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R23
+Quebrada Blanca,2017,23.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S23
+Quebrada Blanca,2018,25.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T23
+Quebrada Blanca,2019,21.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U23
+Quebrada Blanca,2020,13.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V23
+Quebrada Blanca,2021,11.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W23
+Quebrada Blanca,2022,9.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X23
+Quebrada Blanca,2023,64.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y23
+Quebrada Blanca,2024,207.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z23
+Quebrada Blanca,2025,190.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA23
+Sierra Gorda,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B24
+Sierra Gorda,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C24
+Sierra Gorda,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D24
+Sierra Gorda,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E24
+Sierra Gorda,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F24
+Sierra Gorda,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G24
+Sierra Gorda,2006,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H24
+Sierra Gorda,2007,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I24
+Sierra Gorda,2008,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J24
+Sierra Gorda,2009,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K24
+Sierra Gorda,2010,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L24
+Sierra Gorda,2011,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M24
+Sierra Gorda,2012,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N24
+Sierra Gorda,2013,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O24
+Sierra Gorda,2014,12.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P24
+Sierra Gorda,2015,87.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q24
+Sierra Gorda,2016,98.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R24
+Sierra Gorda,2017,101.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S24
+Sierra Gorda,2018,102.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T24
+Sierra Gorda,2019,114.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U24
+Sierra Gorda,2020,156.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V24
+Sierra Gorda,2021,198.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W24
+Sierra Gorda,2022,172.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X24
+Sierra Gorda,2023,150.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y24
+Sierra Gorda,2024,154.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z24
+Sierra Gorda,2025,165.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA24
+Los Bronces,2000,181.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B25
+Los Bronces,2001,182.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C25
+Los Bronces,2002,181.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D25
+Los Bronces,2003,207.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E25
+Los Bronces,2004,231.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F25
+Los Bronces,2005,227.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G25
+Los Bronces,2006,226.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H25
+Los Bronces,2007,229.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I25
+Los Bronces,2008,233.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J25
+Los Bronces,2009,235.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K25
+Los Bronces,2010,217.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L25
+Los Bronces,2011,217.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M25
+Los Bronces,2012,362.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N25
+Los Bronces,2013,415.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O25
+Los Bronces,2014,404.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P25
+Los Bronces,2015,401.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q25
+Los Bronces,2016,307.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R25
+Los Bronces,2017,308.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S25
+Los Bronces,2018,369.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T25
+Los Bronces,2019,335.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U25
+Los Bronces,2020,324.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V25
+Los Bronces,2021,327.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W25
+Los Bronces,2022,270.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X25
+Los Bronces,2023,215.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y25
+Los Bronces,2024,172.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z25
+Los Bronces,2025,164.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA25
+Caserones,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B26
+Caserones,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C26
+Caserones,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D26
+Caserones,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E26
+Caserones,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F26
+Caserones,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G26
+Caserones,2006,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H26
+Caserones,2007,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I26
+Caserones,2008,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J26
+Caserones,2009,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K26
+Caserones,2010,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L26
+Caserones,2011,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M26
+Caserones,2012,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N26
+Caserones,2013,16.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O26
+Caserones,2014,44.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P26
+Caserones,2015,74.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q26
+Caserones,2016,117.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R26
+Caserones,2017,122.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S26
+Caserones,2018,136.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T26
+Caserones,2019,145.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U26
+Caserones,2020,126.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V26
+Caserones,2021,109.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W26
+Caserones,2022,124.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X26
+Caserones,2023,137.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y26
+Caserones,2024,124.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z26
+Caserones,2025,132.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA26
+Candelaria,2000,203.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B27
+Candelaria,2001,220.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C27
+Candelaria,2002,199.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D27
+Candelaria,2003,212.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E27
+Candelaria,2004,200.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F27
+Candelaria,2005,162.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G27
+Candelaria,2006,169.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H27
+Candelaria,2007,181.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I27
+Candelaria,2008,173.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J27
+Candelaria,2009,134.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K27
+Candelaria,2010,136.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L27
+Candelaria,2011,148.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M27
+Candelaria,2012,122.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N27
+Candelaria,2013,168.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O27
+Candelaria,2014,134.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P27
+Candelaria,2015,150.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q27
+Candelaria,2016,135.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R27
+Candelaria,2017,150.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S27
+Candelaria,2018,101.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T27
+Candelaria,2019,111.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U27
+Candelaria,2020,94.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V27
+Candelaria,2021,118.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W27
+Candelaria,2022,126.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X27
+Candelaria,2023,130.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y27
+Candelaria,2024,142.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z27
+Candelaria,2025,125.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA27
+Mantoverde,2000,53.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B28
+Mantoverde,2001,55.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C28
+Mantoverde,2002,57.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D28
+Mantoverde,2003,60.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E28
+Mantoverde,2004,60.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F28
+Mantoverde,2005,62.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G28
+Mantoverde,2006,60.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H28
+Mantoverde,2007,61.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I28
+Mantoverde,2008,62.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J28
+Mantoverde,2009,61.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K28
+Mantoverde,2010,61.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L28
+Mantoverde,2011,58.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M28
+Mantoverde,2012,62.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N28
+Mantoverde,2013,56.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O28
+Mantoverde,2014,51.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P28
+Mantoverde,2015,49.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q28
+Mantoverde,2016,49.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R28
+Mantoverde,2017,42.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S28
+Mantoverde,2018,41.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T28
+Mantoverde,2019,42.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U28
+Mantoverde,2020,36.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V28
+Mantoverde,2021,49.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W28
+Mantoverde,2022,47.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X28
+Mantoverde,2023,35.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y28
+Mantoverde,2024,57.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z28
+Mantoverde,2025,95.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA28
+El Abra,2000,197.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B29
+El Abra,2001,217.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C29
+El Abra,2002,225.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D29
+El Abra,2003,226.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E29
+El Abra,2004,218.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F29
+El Abra,2005,210.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G29
+El Abra,2006,218.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H29
+El Abra,2007,166.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I29
+El Abra,2008,165.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J29
+El Abra,2009,164.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K29
+El Abra,2010,145.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L29
+El Abra,2011,123.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M29
+El Abra,2012,153.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N29
+El Abra,2013,155.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O29
+El Abra,2014,166.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P29
+El Abra,2015,147.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q29
+El Abra,2016,99.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R29
+El Abra,2017,78.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S29
+El Abra,2018,91.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T29
+El Abra,2019,81.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U29
+El Abra,2020,71.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V29
+El Abra,2021,72.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W29
+El Abra,2022,91.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X29
+El Abra,2023,98.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y29
+El Abra,2024,99.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z29
+El Abra,2025,91.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA29
+Antucoya,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B30
+Antucoya,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C30
+Antucoya,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D30
+Antucoya,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E30
+Antucoya,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F30
+Antucoya,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G30
+Antucoya,2006,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H30
+Antucoya,2007,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I30
+Antucoya,2008,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J30
+Antucoya,2009,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K30
+Antucoya,2010,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L30
+Antucoya,2011,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M30
+Antucoya,2012,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N30
+Antucoya,2013,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O30
+Antucoya,2014,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P30
+Antucoya,2015,12.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q30
+Antucoya,2016,66.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R30
+Antucoya,2017,80.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S30
+Antucoya,2018,72.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T30
+Antucoya,2019,71.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U30
+Antucoya,2020,79.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V30
+Antucoya,2021,78.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W30
+Antucoya,2022,79.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X30
+Antucoya,2023,77.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y30
+Antucoya,2024,80.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z30
+Antucoya,2025,81.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA30
+Zaldívar,2000,147.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B31
+Zaldívar,2001,140.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C31
+Zaldívar,2002,147.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D31
+Zaldívar,2003,150.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E31
+Zaldívar,2004,147.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F31
+Zaldívar,2005,123.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G31
+Zaldívar,2006,146.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H31
+Zaldívar,2007,142.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I31
+Zaldívar,2008,133.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J31
+Zaldívar,2009,137.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K31
+Zaldívar,2010,144.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L31
+Zaldívar,2011,132.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M31
+Zaldívar,2012,131.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N31
+Zaldívar,2013,126.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O31
+Zaldívar,2014,100.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P31
+Zaldívar,2015,103.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q31
+Zaldívar,2016,103.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R31
+Zaldívar,2017,103.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S31
+Zaldívar,2018,94.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T31
+Zaldívar,2019,116.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U31
+Zaldívar,2020,96.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V31
+Zaldívar,2021,88.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W31
+Zaldívar,2022,88.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X31
+Zaldívar,2023,80.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y31
+Zaldívar,2024,82.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z31
+Zaldívar,2025,75.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA31
+Mantos Blancos,2000,101.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B32
+Mantos Blancos,2001,101.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C32
+Mantos Blancos,2002,96.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D32
+Mantos Blancos,2003,86.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E32
+Mantos Blancos,2004,94.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F32
+Mantos Blancos,2005,87.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G32
+Mantos Blancos,2006,91.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H32
+Mantos Blancos,2007,90.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I32
+Mantos Blancos,2008,86.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J32
+Mantos Blancos,2009,90.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K32
+Mantos Blancos,2010,78.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L32
+Mantos Blancos,2011,72.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M32
+Mantos Blancos,2012,52.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N32
+Mantos Blancos,2013,54.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O32
+Mantos Blancos,2014,52.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P32
+Mantos Blancos,2015,56.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q32
+Mantos Blancos,2016,49.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R32
+Mantos Blancos,2017,45.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S32
+Mantos Blancos,2018,41.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T32
+Mantos Blancos,2019,43.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U32
+Mantos Blancos,2020,42.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V32
+Mantos Blancos,2021,45.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W32
+Mantos Blancos,2022,50.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X32
+Mantos Blancos,2023,50.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y32
+Mantos Blancos,2024,44.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z32
+Mantos Blancos,2025,61.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA32
+Lomas Bayas,2000,51.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B33
+Lomas Bayas,2001,56.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C33
+Lomas Bayas,2002,59.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D33
+Lomas Bayas,2003,60.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E33
+Lomas Bayas,2004,62.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F33
+Lomas Bayas,2005,63.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G33
+Lomas Bayas,2006,64.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H33
+Lomas Bayas,2007,61.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I33
+Lomas Bayas,2008,59.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J33
+Lomas Bayas,2009,73.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K33
+Lomas Bayas,2010,71.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L33
+Lomas Bayas,2011,73.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M33
+Lomas Bayas,2012,73.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N33
+Lomas Bayas,2013,74.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O33
+Lomas Bayas,2014,66.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P33
+Lomas Bayas,2015,70.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q33
+Lomas Bayas,2016,80.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R33
+Lomas Bayas,2017,78.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S33
+Lomas Bayas,2018,72.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T33
+Lomas Bayas,2019,78.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U33
+Lomas Bayas,2020,73.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V33
+Lomas Bayas,2021,64.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W33
+Lomas Bayas,2022,72.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X33
+Lomas Bayas,2023,65.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y33
+Lomas Bayas,2024,74.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z33
+Lomas Bayas,2025,60.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA33
+Carmen de Andacollo,2000,22.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B34
+Carmen de Andacollo,2001,21.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C34
+Carmen de Andacollo,2002,22.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D34
+Carmen de Andacollo,2003,21.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E34
+Carmen de Andacollo,2004,20.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F34
+Carmen de Andacollo,2005,23.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G34
+Carmen de Andacollo,2006,18.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H34
+Carmen de Andacollo,2007,18.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I34
+Carmen de Andacollo,2008,21.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J34
+Carmen de Andacollo,2009,17.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K34
+Carmen de Andacollo,2010,45.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L34
+Carmen de Andacollo,2011,72.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M34
+Carmen de Andacollo,2012,79.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N34
+Carmen de Andacollo,2013,81.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O34
+Carmen de Andacollo,2014,71.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P34
+Carmen de Andacollo,2015,73.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q34
+Carmen de Andacollo,2016,73.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R34
+Carmen de Andacollo,2017,76.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S34
+Carmen de Andacollo,2018,67.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T34
+Carmen de Andacollo,2019,54.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U34
+Carmen de Andacollo,2020,57.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V34
+Carmen de Andacollo,2021,44.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W34
+Carmen de Andacollo,2022,39.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X34
+Carmen de Andacollo,2023,39.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y34
+Carmen de Andacollo,2024,39.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z34
+Carmen de Andacollo,2025,50.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA34
+El Soldado,2000,72.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B35
+El Soldado,2001,68.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C35
+El Soldado,2002,68.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D35
+El Soldado,2003,70.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E35
+El Soldado,2004,69.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F35
+El Soldado,2005,66.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G35
+El Soldado,2006,68.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H35
+El Soldado,2007,72.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I35
+El Soldado,2008,49.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J35
+El Soldado,2009,41.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K35
+El Soldado,2010,40.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L35
+El Soldado,2011,46.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M35
+El Soldado,2012,53.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N35
+El Soldado,2013,51.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O35
+El Soldado,2014,32.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P35
+El Soldado,2015,36.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q35
+El Soldado,2016,47.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R35
+El Soldado,2017,40.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S35
+El Soldado,2018,52.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T35
+El Soldado,2019,54.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U35
+El Soldado,2020,45.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V35
+El Soldado,2021,42.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W35
+El Soldado,2022,40.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X35
+El Soldado,2023,39.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y35
+El Soldado,2024,48.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z35
+El Soldado,2025,42.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA35
+Las Cenizas,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B36
+Las Cenizas,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C36
+Las Cenizas,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D36
+Las Cenizas,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E36
+Las Cenizas,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F36
+Las Cenizas,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G36
+Las Cenizas,2006,2.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H36
+Las Cenizas,2007,3.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I36
+Las Cenizas,2008,9.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J36
+Las Cenizas,2009,2.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K36
+Las Cenizas,2010,2.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L36
+Las Cenizas,2011,2.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M36
+Las Cenizas,2012,4.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N36
+Las Cenizas,2013,8.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O36
+Las Cenizas,2014,4.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P36
+Las Cenizas,2015,9.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q36
+Las Cenizas,2016,7.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R36
+Las Cenizas,2017,9.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S36
+Las Cenizas,2018,5.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T36
+Las Cenizas,2019,2.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U36
+Las Cenizas,2020,3.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V36
+Las Cenizas,2021,8.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W36
+Las Cenizas,2022,10.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X36
+Las Cenizas,2023,11.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y36
+Las Cenizas,2024,32.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z36
+Las Cenizas,2025,29.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA36
+Michilla,2000,52.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B37
+Michilla,2001,49.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C37
+Michilla,2002,51.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D37
+Michilla,2003,52.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E37
+Michilla,2004,50.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F37
+Michilla,2005,46.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G37
+Michilla,2006,47.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H37
+Michilla,2007,45.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I37
+Michilla,2008,47.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J37
+Michilla,2009,40.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K37
+Michilla,2010,41.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L37
+Michilla,2011,41.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M37
+Michilla,2012,37.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N37
+Michilla,2013,38.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O37
+Michilla,2014,47.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P37
+Michilla,2015,29.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q37
+Michilla,2016,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R37
+Michilla,2017,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S37
+Michilla,2018,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T37
+Michilla,2019,12.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U37
+Michilla,2020,19.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V37
+Michilla,2021,21.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W37
+Michilla,2022,16.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X37
+Michilla,2023,19.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y37
+Michilla,2024,19.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z37
+Michilla,2025,16.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA37
+Ojos del Salado,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B38
+Ojos del Salado,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C38
+Ojos del Salado,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D38
+Ojos del Salado,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E38
+Ojos del Salado,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F38
+Ojos del Salado,2005,28.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G38
+Ojos del Salado,2006,24.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H38
+Ojos del Salado,2007,24.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I38
+Ojos del Salado,2008,28.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J38
+Ojos del Salado,2009,33.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K38
+Ojos del Salado,2010,29.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L38
+Ojos del Salado,2011,26.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M38
+Ojos del Salado,2012,24.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N38
+Ojos del Salado,2013,23.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O38
+Ojos del Salado,2014,22.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P38
+Ojos del Salado,2015,24.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q38
+Ojos del Salado,2016,25.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R38
+Ojos del Salado,2017,27.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S38
+Ojos del Salado,2018,28.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T38
+Ojos del Salado,2019,29.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U38
+Ojos del Salado,2020,27.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V38
+Ojos del Salado,2021,27.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W38
+Ojos del Salado,2022,20.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X38
+Ojos del Salado,2023,15.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y38
+Ojos del Salado,2024,14.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z38
+Ojos del Salado,2025,15.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA38
+Atacama Kozán,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B39
+Atacama Kozán,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C39
+Atacama Kozán,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D39
+Atacama Kozán,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E39
+Atacama Kozán,2004,23.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F39
+Atacama Kozán,2005,21.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G39
+Atacama Kozán,2006,16.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H39
+Atacama Kozán,2007,18.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I39
+Atacama Kozán,2008,13.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J39
+Atacama Kozán,2009,8.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K39
+Atacama Kozán,2010,8.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L39
+Atacama Kozán,2011,13.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M39
+Atacama Kozán,2012,12.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N39
+Atacama Kozán,2013,12.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O39
+Atacama Kozán,2014,13.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P39
+Atacama Kozán,2015,14.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q39
+Atacama Kozán,2016,13.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R39
+Atacama Kozán,2017,10.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S39
+Atacama Kozán,2018,12.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T39
+Atacama Kozán,2019,12.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U39
+Atacama Kozán,2020,13.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V39
+Atacama Kozán,2021,12.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W39
+Atacama Kozán,2022,13.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X39
+Atacama Kozán,2023,13.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y39
+Atacama Kozán,2024,11.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z39
+Atacama Kozán,2025,11.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA39
+Franke,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B40
+Franke,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C40
+Franke,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D40
+Franke,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E40
+Franke,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F40
+Franke,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G40
+Franke,2006,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H40
+Franke,2007,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I40
+Franke,2008,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J40
+Franke,2009,6.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K40
+Franke,2010,16.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L40
+Franke,2011,15.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M40
+Franke,2012,17.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N40
+Franke,2013,19.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O40
+Franke,2014,19.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P40
+Franke,2015,20.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q40
+Franke,2016,17.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R40
+Franke,2017,19.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S40
+Franke,2018,20.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T40
+Franke,2019,19.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U40
+Franke,2020,12.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V40
+Franke,2021,10.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W40
+Franke,2022,10.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X40
+Franke,2023,13.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y40
+Franke,2024,12.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z40
+Franke,2025,10.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA40
+Cerro Negro,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B41
+Cerro Negro,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C41
+Cerro Negro,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D41
+Cerro Negro,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E41
+Cerro Negro,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F41
+Cerro Negro,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G41
+Cerro Negro,2006,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H41
+Cerro Negro,2007,4.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I41
+Cerro Negro,2008,6.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J41
+Cerro Negro,2009,7.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K41
+Cerro Negro,2010,9.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L41
+Cerro Negro,2011,8.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M41
+Cerro Negro,2012,9.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N41
+Cerro Negro,2013,8.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O41
+Cerro Negro,2014,6.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P41
+Cerro Negro,2015,5.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q41
+Cerro Negro,2016,5.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R41
+Cerro Negro,2017,3.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S41
+Cerro Negro,2018,5.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T41
+Cerro Negro,2019,5.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U41
+Cerro Negro,2020,4.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V41
+Cerro Negro,2021,4.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W41
+Cerro Negro,2022,4.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X41
+Cerro Negro,2023,4.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y41
+Cerro Negro,2024,4.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z41
+Cerro Negro,2025,4.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA41
+Pampa Camarones,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B42
+Pampa Camarones,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C42
+Pampa Camarones,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D42
+Pampa Camarones,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E42
+Pampa Camarones,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F42
+Pampa Camarones,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G42
+Pampa Camarones,2006,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H42
+Pampa Camarones,2007,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I42
+Pampa Camarones,2008,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J42
+Pampa Camarones,2009,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K42
+Pampa Camarones,2010,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L42
+Pampa Camarones,2011,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M42
+Pampa Camarones,2012,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N42
+Pampa Camarones,2013,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O42
+Pampa Camarones,2014,2.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P42
+Pampa Camarones,2015,5.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q42
+Pampa Camarones,2016,1.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R42
+Pampa Camarones,2017,0.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S42
+Pampa Camarones,2018,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T42
+Pampa Camarones,2019,2.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U42
+Pampa Camarones,2020,7.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V42
+Pampa Camarones,2021,6.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W42
+Pampa Camarones,2022,6.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X42
+Pampa Camarones,2023,5.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y42
+Pampa Camarones,2024,4.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z42
+Pampa Camarones,2025,3.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA42
+Tres Valles,2000,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B43
+Tres Valles,2001,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C43
+Tres Valles,2002,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D43
+Tres Valles,2003,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E43
+Tres Valles,2004,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F43
+Tres Valles,2005,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G43
+Tres Valles,2006,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H43
+Tres Valles,2007,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I43
+Tres Valles,2008,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J43
+Tres Valles,2009,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K43
+Tres Valles,2010,0.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L43
+Tres Valles,2011,8.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M43
+Tres Valles,2012,13.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N43
+Tres Valles,2013,12.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O43
+Tres Valles,2014,8.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P43
+Tres Valles,2015,5.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q43
+Tres Valles,2016,5.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R43
+Tres Valles,2017,6.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S43
+Tres Valles,2018,5.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T43
+Tres Valles,2019,7.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U43
+Tres Valles,2020,4.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V43
+Tres Valles,2021,4.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W43
+Tres Valles,2022,2.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X43
+Tres Valles,2023,1.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y43
+Tres Valles,2024,1.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z43
+Tres Valles,2025,1.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA43
+Cerro Colorado,2000,119.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B44
+Cerro Colorado,2001,134.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C44
+Cerro Colorado,2002,128.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D44
+Cerro Colorado,2003,131.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E44
+Cerro Colorado,2004,119.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F44
+Cerro Colorado,2005,90.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G44
+Cerro Colorado,2006,115.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H44
+Cerro Colorado,2007,98.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I44
+Cerro Colorado,2008,104.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J44
+Cerro Colorado,2009,93.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K44
+Cerro Colorado,2010,88.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L44
+Cerro Colorado,2011,94.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M44
+Cerro Colorado,2012,73.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N44
+Cerro Colorado,2013,73.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O44
+Cerro Colorado,2014,79.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P44
+Cerro Colorado,2015,74.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q44
+Cerro Colorado,2016,74.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R44
+Cerro Colorado,2017,66.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S44
+Cerro Colorado,2018,66.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T44
+Cerro Colorado,2019,71.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U44
+Cerro Colorado,2020,68.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V44
+Cerro Colorado,2021,57.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W44
+Cerro Colorado,2022,51.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X44
+Cerro Colorado,2023,35.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y44
+Cerro Colorado,2024,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z44
+Cerro Colorado,2025,0.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA44
+Otros / Others,2000,150.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B45
+Otros / Others,2001,160.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C45
+Otros / Others,2002,139.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D45
+Otros / Others,2003,161.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E45
+Otros / Others,2004,169.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F45
+Otros / Others,2005,168.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G45
+Otros / Others,2006,202.8,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H45
+Otros / Others,2007,224.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I45
+Otros / Others,2008,254.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J45
+Otros / Others,2009,242.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K45
+Otros / Others,2010,244.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L45
+Otros / Others,2011,237.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M45
+Otros / Others,2012,218.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N45
+Otros / Others,2013,211.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O45
+Otros / Others,2014,209.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P45
+Otros / Others,2015,168.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q45
+Otros / Others,2016,153.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R45
+Otros / Others,2017,143.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S45
+Otros / Others,2018,144.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T45
+Otros / Others,2019,166.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U45
+Otros / Others,2020,152.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V45
+Otros / Others,2021,147.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W45
+Otros / Others,2022,133.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X45
+Otros / Others,2023,144.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y45
+Otros / Others,2024,101.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z45
+Otros / Others,2025,98.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA45
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2000,4599.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,B47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2001,4739.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,C47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2002,4580.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,D47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2003,4904.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,E47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2004,5412.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,F47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2005,5320.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,G47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2006,5360.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,H47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2007,5565.7,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,I47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2008,5327.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,J47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2009,5394.3,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,K47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2010,5419.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,L47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2011,5262.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,M47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2012,5433.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,N47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2013,5776.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,O47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2014,5761.1,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,P47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2015,5771.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Q47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2016,5552.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,R47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2017,5503.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,S47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2018,5831.6,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,T47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2019,5787.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,U47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2020,5733.0,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,V47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2021,5624.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,W47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2022,5330.5,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,X47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2023,5250.4,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Y47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2024,5505.9,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,Z47
+TOTAL PRODUCCIÓN / TOTAL PRODUCTION,2025,5388.2,miles TM cobre fino,COCHILCO,Base-de-Datos-Anuario-de-Estadisticas-Cochilco-2000-2025.xlsx,Tabla 2.3,AA47

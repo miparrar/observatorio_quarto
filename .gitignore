@@ -11,4 +11,6 @@ _freeze/
 # Artefactos de render
 *_files/
 *.html
+!assets/perfil-navegacion.html
 *.knit.html
+__pycache__/

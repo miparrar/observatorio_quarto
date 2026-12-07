@@ -1,0 +1,53 @@
+### Participación en la producción {#producción-y-participación}
+
+```{r}
+comparacion_codelco <- datos_produccion_empresa(empresa_id)
+limite_brechas <- ceiling(max(abs(c(comparacion_codelco$mundo$brecha,
+                                    comparacion_codelco$chile$brecha)), na.rm = TRUE) / 5) * 5
+```
+
+::: {.columns .perfil-graficos-pareados}
+::: {.column width="50%"}
+
+```{r}
+grafico_cuota_produccion(comparacion_codelco$mundo,
+                        "Participación de Chile en la producción mundial", "Chile", "Mundo")
+```
+
+:::
+::: {.column width="50%"}
+
+```{r}
+grafico_cuota_produccion(comparacion_codelco$chile,
+                        paste("Participación de", nombres[[empresa_id]], "en Chile"), nombres[[empresa_id]], "Chile")
+```
+
+:::
+:::
+
+### Crecimiento relativo
+
+::: {.columns .perfil-graficos-pareados}
+::: {.column width="50%"}
+
+```{r}
+grafico_brecha_produccion(comparacion_codelco$mundo,
+                         "Chile frente al mundo", "Chile", "Mundo", limite_brechas)
+```
+
+:::
+::: {.column width="50%"}
+
+```{r}
+grafico_brecha_produccion(comparacion_codelco$chile,
+                         paste(nombres[[empresa_id]], "frente a Chile"), nombres[[empresa_id]], "Chile", limite_brechas)
+```
+
+:::
+:::
+
+### Ley del mineral en Chile
+
+```{r}
+grafico_ley_chile()
+```

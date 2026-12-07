@@ -1,0 +1,21 @@
+{
+  "archivo": "TG Codelco.xlsx",
+  "procedencia_local": "/home/mpr/Documents/observatorio_minero/data_raw/gabriel/TG Codelco.xlsx",
+  "fecha_incorporacion": "2026-12-06",
+  "sha256": "8d66dc2cba3d27603e95580884c60e9380ae8f486495a1be49cf9a34e990e715",
+  "hoja": "TG Todas las empresas",
+  "etiqueta_fuente": "TG Total economía sin minería",
+  "columna_anio": "A",
+  "columna_valor": "K",
+  "celdas_valores": "K2:K27",
+  "cobertura": [
+    1999,
+    2024
+  ],
+  "unidad_almacenada": "razón",
+  "presentacion": "porcentaje",
+  "tipo_dato": "Valor guardado en caché del Excel, vinculado a un libro externo TGnoMin.",
+  "limitacion": "Se reproduce la extracción de los valores almacenados, no el cálculo original de la tasa del libro externo. No se rellenan años sin dato.",
+  "derivado": "data/referencias/tg_industrial_1999_2024.csv",
+  "uso": "Referencia industrial del gráfico de tasas; no modifica las tasas de las empresas ni recalcula renta de la tierra."
+}

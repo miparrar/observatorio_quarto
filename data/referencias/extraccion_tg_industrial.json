@@ -1,0 +1,15 @@
+{
+  "fuente": "data_raw/referencias/TG Codelco.xlsx",
+  "sha256_fuente": "8d66dc2cba3d27603e95580884c60e9380ae8f486495a1be49cf9a34e990e715",
+  "hoja": "TG Todas las empresas",
+  "etiqueta_fuente": "TG Total economía sin minería",
+  "desde": 1999,
+  "hasta": 2024,
+  "observaciones": 26,
+  "unidad": "razón",
+  "conversion_presentacion": "valor * 100 para mostrar porcentaje",
+  "tipo_dato": "Valor guardado en caché del Excel, vinculado a un libro externo TGnoMin.",
+  "limitacion": "Se reproduce la extracción de los valores almacenados, no el cálculo original de la tasa del libro externo. No se rellenan años sin dato.",
+  "derivado": "tg_industrial_1999_2024.csv",
+  "sha256_derivado": "f46893b9bffec94b7c38c1aa3fc2e820270aa5fc81a1afe635ab74c15b20c583"
+}

@@ -1,9 +1,15 @@
 ---
-title: "Collahuasi · Perfil minero"
+title: "Collahuasi"
 toc: true
 toc-depth: 3
 toc-location: left
-toc-title: 'Bloques y gráficos'
+toc-title: 'Índice'
+body-classes: perfil-empresa
+include-after-body: ../assets/perfil-navegacion.html
+grid:
+  sidebar-width: 300px
+  body-width: 1000px
+  margin-width: 0px
 execute:
   echo: false
   warning: false
@@ -12,6 +18,7 @@ execute:
 
 ```{r}
 source("../R/presentacion_perfil.R")
+source("../R/produccion_codelco.R")
 empresa_id <- "collahuasi"
 ```
 
