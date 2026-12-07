@@ -660,8 +660,8 @@
       }
     },
     "dplyr": {
-      "Source": "any",
-      "Repository": "RSPM",
+      "Source": "CRAN",
+      "Repository": "https://packagemanager.posit.co/cran/latest",
       "description": {
         "Type": "Package",
         "Package": "dplyr",
@@ -907,8 +907,8 @@
       }
     },
     "highcharter": {
-      "Source": "any",
-      "Repository": "RSPM",
+      "Source": "CRAN",
+      "Repository": "https://packagemanager.posit.co/cran/latest",
       "description": {
         "Package": "highcharter",
         "Type": "Package",
@@ -1191,8 +1191,8 @@
       }
     },
     "knitr": {
-      "Source": "any",
-      "Repository": "RSPM",
+      "Source": "CRAN",
+      "Repository": "https://packagemanager.posit.co/cran/latest",
       "description": {
         "Package": "knitr",
         "Type": "Package",
@@ -1528,8 +1528,8 @@
       }
     },
     "progress": {
-      "Source": "any",
-      "Repository": "RSPM",
+      "Source": "CRAN",
+      "Repository": "https://packagemanager.posit.co/cran/latest",
       "description": {
         "Package": "progress",
         "Title": "Terminal Progress Bars",
@@ -1670,8 +1670,8 @@
       }
     },
     "readr": {
-      "Source": "any",
-      "Repository": "RSPM",
+      "Source": "CRAN",
+      "Repository": "https://packagemanager.posit.co/cran/latest",
       "description": {
         "Package": "readr",
         "Title": "Read Rectangular Text Data",
